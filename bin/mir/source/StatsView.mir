@@ -1,0 +1,726 @@
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Graphics,3,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Lang,5,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 7; @symbol_classdef = [StatsView,7,6,15]; @symbol_extends<0> = [WatchUi,7,24,31]; @symbol_extends<1> = [View,7,32,36]; ]
+class StatsView extends WatchUi.View {
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 7; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 9; @position = 16; @symbol_vardef = [_ctrl,9,16,21]; @symbol_type<0> = [MatchController,9,25,40]; ]
+    private
+    var _ctrl as MatchController;
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 11; @symbol_functiondef = [initialize,11,13,23]; @symbol_param<0> = [ctrl,11,24,28]; @symbol_param<0>_type<0> = [MatchController,11,32,47]; ]
+    function initialize(ctrl as MatchController) as Void {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_11_49_14_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 12 8 ]
+        symbol [ View %tmp.2 12 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 12 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 13 8 ]
+        %tmp.4 = lgetv %ctrl;
+        symbol [ ctrl %tmp.4 13 16 20 ];
+        symbol [ _ctrl ? 13 8 13 ];
+        putv self :_ctrl %tmp.4;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_11_49_14_4_stop:
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 16; @symbol_functiondef = [onLayout,16,13,21]; @symbol_param<0> = [dc,16,22,24]; @symbol_param<0>_type<0> = [Graphics,16,28,36]; @symbol_param<0>_type<1> = [Dc,16,37,39]; ]
+    function onLayout(dc as Graphics.Dc) as Void {
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 18; @symbol_functiondef = [onUpdate,18,13,21]; @symbol_param<0> = [dc,18,22,24]; @symbol_param<0>_type<0> = [Graphics,18,28,36]; @symbol_param<0>_type<1> = [Dc,18,37,39]; ]
+    function onUpdate(dc as Graphics.Dc) as Void {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 19 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 19 8 10 ];
+        symbol [ setColor %tmp.2 19 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 19 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.4 19 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_BLACK;
+        symbol [ Graphics %tmp.5 19 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 19 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 20 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 20 8 10 ];
+        symbol [ clear %tmp.8 20 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 22 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_stop" ]
+        %w.1 = local;
+        symbol [ w %w.1 22 12 13 ];
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 22 17 19 ];
+        symbol [ getWidth %tmp.10 22 20 28 ];
+        %tmp.10 = getv function %tmp.9 :getWidth;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        lputv %w.1 %tmp.11;
+        symbol [ w %w.1 22 12 13 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 23 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_stop" ]
+        %h.2 = local;
+        symbol [ h %h.2 23 12 13 ];
+        %tmp.12 = lgetv %dc;
+        symbol [ dc %tmp.12 23 17 19 ];
+        symbol [ getHeight %tmp.13 23 20 29 ];
+        %tmp.13 = getv function %tmp.12 :getHeight;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        lputv %h.2 %tmp.14;
+        symbol [ h %h.2 23 12 13 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 24 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_stop" ]
+        %cx.3 = local;
+        symbol [ cx %cx.3 24 12 14 ];
+        %tmp.15 = lgetv %w.1;
+        symbol [ w %tmp.15 24 17 18 ];
+        %tmp.16 = 2;
+        %tmp.17 = div %tmp.15 %tmp.16;
+        lputv %cx.3 %tmp.17;
+        symbol [ cx %cx.3 24 12 14 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 27 8 ]
+        %tmp.18 = lgetv %dc;
+        symbol [ dc %tmp.18 27 8 10 ];
+        symbol [ setColor %tmp.19 27 11 19 ];
+        %tmp.19 = getv function %tmp.18 :setColor;
+        %tmp.20 = 0xFFAA00;
+        symbol [ Graphics %tmp.21 27 30 38 ];
+        %tmp.21 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.22 27 39 50 ];
+        %tmp.22 = getv %tmp.21 :COLOR_BLACK;
+        invoke %tmp.18 %tmp.19(%tmp.20, %tmp.22);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 28 8 ]
+        %tmp.23 = lgetv %dc;
+        symbol [ dc %tmp.23 28 8 10 ];
+        symbol [ drawText %tmp.24 28 11 19 ];
+        %tmp.24 = getv function %tmp.23 :drawText;
+        %tmp.25 = lgetv %cx.3;
+        symbol [ cx %tmp.25 28 20 22 ];
+        %tmp.26 = 10;
+        symbol [ Graphics %tmp.27 28 28 36 ];
+        %tmp.27 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.28 28 37 47 ];
+        %tmp.28 = getv %tmp.27 :FONT_SMALL;
+        %tmp.29 = "LIVE STATS";
+        symbol [ Graphics %tmp.30 28 63 71 ];
+        %tmp.30 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.31 28 72 91 ];
+        %tmp.31 = getv %tmp.30 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.23 %tmp.24(%tmp.25, %tmp.26, %tmp.28, %tmp.29, %tmp.31);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 29 8 ]
+        %tmp.32 = lgetv %dc;
+        symbol [ dc %tmp.32 29 8 10 ];
+        symbol [ drawLine %tmp.33 29 11 19 ];
+        %tmp.33 = getv function %tmp.32 :drawLine;
+        %tmp.34 = 20;
+        %tmp.35 = 32;
+        %tmp.36 = lgetv %w.1;
+        symbol [ w %tmp.36 29 28 29 ];
+        %tmp.37 = 20;
+        %tmp.38 = sub %tmp.36 %tmp.37;
+        %tmp.39 = 32;
+        invoke %tmp.32 %tmp.33(%tmp.34, %tmp.35, %tmp.38, %tmp.39);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 32 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_stop" ]
+        %y.4 = local;
+        symbol [ y %y.4 32 12 13 ];
+        %tmp.40 = 40;
+        lputv %y.4 %tmp.40;
+        symbol [ y %y.4 32 12 13 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 33 8 ]
+        %tmp.41 = lgetv %dc;
+        symbol [ dc %tmp.41 33 8 10 ];
+        symbol [ setColor %tmp.42 33 11 19 ];
+        %tmp.42 = getv function %tmp.41 :setColor;
+        symbol [ Graphics %tmp.43 33 20 28 ];
+        %tmp.43 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.44 33 29 40 ];
+        %tmp.44 = getv %tmp.43 :COLOR_WHITE;
+        symbol [ Graphics %tmp.45 33 42 50 ];
+        %tmp.45 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.46 33 51 62 ];
+        %tmp.46 = getv %tmp.45 :COLOR_BLACK;
+        invoke %tmp.41 %tmp.42(%tmp.44, %tmp.46);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 34 8 ]
+        %tmp.47 = lgetv %dc;
+        symbol [ dc %tmp.47 34 8 10 ];
+        symbol [ drawText %tmp.48 34 11 19 ];
+        %tmp.48 = getv function %tmp.47 :drawText;
+        %tmp.49 = lgetv %cx.3;
+        symbol [ cx %tmp.49 34 20 22 ];
+        %tmp.50 = lgetv %y.4;
+        symbol [ y %tmp.50 34 24 25 ];
+        symbol [ Graphics %tmp.51 34 27 35 ];
+        %tmp.51 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.52 34 36 46 ];
+        %tmp.52 = getv %tmp.51 :FONT_SMALL;
+        %tmp.53 = "Set ";
+        symbol [ _ctrl %tmp.55 35 29 34 ];
+        %tmp.55 = getv ? :_ctrl;
+        symbol [ currentSet %tmp.56 35 35 45 ];
+        %tmp.56 = getv %tmp.55 :currentSet;
+        %tmp.57 = add %tmp.53 %tmp.56;
+        %tmp.58 = ":  ";
+        %tmp.59 = add %tmp.57 %tmp.58;
+        symbol [ _ctrl %tmp.61 35 56 61 ];
+        %tmp.61 = getv ? :_ctrl;
+        symbol [ pointsA %tmp.62 35 62 69 ];
+        %tmp.62 = getv %tmp.61 :pointsA;
+        %tmp.63 = add %tmp.59 %tmp.62;
+        %tmp.64 = " - ";
+        %tmp.65 = add %tmp.63 %tmp.64;
+        symbol [ _ctrl %tmp.67 35 80 85 ];
+        %tmp.67 = getv ? :_ctrl;
+        symbol [ pointsB %tmp.68 35 86 93 ];
+        %tmp.68 = getv %tmp.67 :pointsB;
+        %tmp.69 = add %tmp.65 %tmp.68;
+        symbol [ Graphics %tmp.70 36 20 28 ];
+        %tmp.70 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.71 36 29 48 ];
+        %tmp.71 = getv %tmp.70 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.47 %tmp.48(%tmp.49, %tmp.50, %tmp.52, %tmp.69, %tmp.71);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 37 8 ]
+        %tmp.72 = lgetv %y.4;
+        symbol [ y %tmp.72 37 8 9 ];
+        %tmp.73 = 22;
+        %tmp.74 = add %tmp.72 %tmp.73;
+        lputv %y.4 %tmp.74;
+        symbol [ y %y.4 37 8 9 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 40 8 ]
+        for @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_test @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_incr @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_init:
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_begin" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_end" ]
+        %i.5 = local;
+        symbol [ i %i.5 40 17 18 ];
+        %tmp.75 = 0;
+        lputv %i.5 %tmp.75;
+        symbol [ i %i.5 40 17 18 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_test:
+        %tmp.76 = lgetv %i.5;
+        symbol [ i %tmp.76 40 24 25 ];
+        symbol [ _ctrl %tmp.78 40 28 33 ];
+        %tmp.78 = getv ? :_ctrl;
+        symbol [ setHistory %tmp.79 40 34 44 ];
+        %tmp.79 = getv %tmp.78 :setHistory;
+        symbol [ size %tmp.80 40 45 49 ];
+        %tmp.80 = getv function %tmp.79 :size;
+        %tmp.81 = invoke %tmp.79 %tmp.80();
+        %tmp.82 = lt %tmp.76 %tmp.81;
+        bf %tmp.82 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_begin:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_58_49_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 41 12 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_58_49_8_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_58_49_8_stop" ]
+        %s.6 = local;
+        symbol [ s %s.6 41 16 17 ];
+        symbol [ _ctrl %tmp.84 41 20 25 ];
+        %tmp.84 = getv ? :_ctrl;
+        symbol [ setHistory %tmp.85 41 26 36 ];
+        %tmp.85 = getv %tmp.84 :setHistory;
+        %tmp.86 = lgetv %i.5;
+        symbol [ i %tmp.86 41 37 38 ];
+        %tmp.87 = agetv %tmp.85 %tmp.86;
+        %tmp.88 = as %tmp.87 SetStats;
+        symbol [ SetStats %tmp.88 41 43 51 ];
+        lputv %s.6 %tmp.88;
+        symbol [ s %s.6 41 16 17 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 42 12 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_58_49_8_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_58_49_8_stop" ]
+        %winStr.7 = local;
+        symbol [ winStr %winStr.7 42 16 22 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_begin:
+        %tmp.89 = lgetv %s.6;
+        symbol [ s %tmp.89 42 26 27 ];
+        symbol [ winner %tmp.90 42 28 34 ];
+        %tmp.90 = getv %tmp.89 :winner;
+        %tmp.91 = 1;
+        %tmp.92 = eq %tmp.90 %tmp.91;
+        bf %tmp.92 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_true:
+        %tmp.93 = " ✔A";
+        push %tmp.93;
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_else_false:
+        %tmp.94 = " ✔B";
+        push %tmp.94;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_end:
+        %tmp.95 = phi [%tmp.92 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_begin] [%tmp.93 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_true] [%tmp.94 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_else_false] [%tmp.95 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_end];
+        lputv %winStr.7 %tmp.95;
+        symbol [ winStr %winStr.7 42 16 22 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 43 12 ]
+        %tmp.96 = lgetv %dc;
+        symbol [ dc %tmp.96 43 12 14 ];
+        symbol [ setColor %tmp.97 43 15 23 ];
+        %tmp.97 = getv function %tmp.96 :setColor;
+        %tmp.98 = 0xAAAAAA;
+        symbol [ Graphics %tmp.99 43 34 42 ];
+        %tmp.99 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.100 43 43 54 ];
+        %tmp.100 = getv %tmp.99 :COLOR_BLACK;
+        invoke %tmp.96 %tmp.97(%tmp.98, %tmp.100);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 44 12 ]
+        %tmp.101 = lgetv %dc;
+        symbol [ dc %tmp.101 44 12 14 ];
+        symbol [ drawText %tmp.102 44 15 23 ];
+        %tmp.102 = getv function %tmp.101 :drawText;
+        %tmp.103 = lgetv %cx.3;
+        symbol [ cx %tmp.103 44 24 26 ];
+        %tmp.104 = lgetv %y.4;
+        symbol [ y %tmp.104 44 28 29 ];
+        symbol [ Graphics %tmp.105 44 31 39 ];
+        %tmp.105 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.106 44 40 49 ];
+        %tmp.106 = getv %tmp.105 :FONT_TINY;
+        %tmp.107 = "Set ";
+        %tmp.108 = lgetv %i.5;
+        symbol [ i %tmp.108 45 34 35 ];
+        %tmp.109 = 1;
+        %tmp.110 = add %tmp.108 %tmp.109;
+        %tmp.111 = add %tmp.107 %tmp.110;
+        %tmp.112 = ": ";
+        %tmp.113 = add %tmp.111 %tmp.112;
+        %tmp.114 = lgetv %s.6;
+        symbol [ s %tmp.114 45 48 49 ];
+        symbol [ pointsTeamA %tmp.115 45 50 61 ];
+        %tmp.115 = getv %tmp.114 :pointsTeamA;
+        %tmp.116 = add %tmp.113 %tmp.115;
+        %tmp.117 = "-";
+        %tmp.118 = add %tmp.116 %tmp.117;
+        %tmp.119 = lgetv %s.6;
+        symbol [ s %tmp.119 45 70 71 ];
+        symbol [ pointsTeamB %tmp.120 45 72 83 ];
+        %tmp.120 = getv %tmp.119 :pointsTeamB;
+        %tmp.121 = add %tmp.118 %tmp.120;
+        %tmp.122 = lgetv %winStr.7;
+        symbol [ winStr %tmp.122 45 86 92 ];
+        %tmp.123 = add %tmp.121 %tmp.122;
+        %tmp.124 = "  ";
+        %tmp.125 = add %tmp.123 %tmp.124;
+        symbol [ MatchController %tmp.127 46 31 46 ];
+        %tmp.127 = getv ? :MatchController;
+        symbol [ formatMs %tmp.128 46 47 55 ];
+        %tmp.128 = getv function %tmp.127 :formatMs;
+        %tmp.129 = lgetv %s.6;
+        symbol [ s %tmp.129 46 56 57 ];
+        symbol [ durationMs %tmp.130 46 58 68 ];
+        %tmp.130 = getv %tmp.129 :durationMs;
+        %tmp.131 = invoke %tmp.127 %tmp.128(%tmp.130);
+        %tmp.132 = add %tmp.125 %tmp.131;
+        symbol [ Graphics %tmp.133 47 24 32 ];
+        %tmp.133 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.134 47 33 52 ];
+        %tmp.134 = getv %tmp.133 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.101 %tmp.102(%tmp.103, %tmp.104, %tmp.106, %tmp.132, %tmp.134);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 48 12 ]
+        %tmp.135 = lgetv %y.4;
+        symbol [ y %tmp.135 48 12 13 ];
+        %tmp.136 = 18;
+        %tmp.137 = add %tmp.135 %tmp.136;
+        lputv %y.4 %tmp.137;
+        symbol [ y %y.4 48 12 13 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_58_49_8_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_incr:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 40 ]
+        %tmp.140 = lgetv %i.5;
+        symbol [ i %tmp.140 40 53 54 ];
+        %tmp.141 = add %tmp.140 1;
+        lputv %i.5 %tmp.141;
+        symbol [ i %i.5 40 53 54 ];
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_test;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 52 8 ]
+        %tmp.142 = lgetv %y.4;
+        symbol [ y %tmp.142 52 8 9 ];
+        %tmp.143 = 4;
+        %tmp.144 = add %tmp.142 %tmp.143;
+        lputv %y.4 %tmp.144;
+        symbol [ y %y.4 52 8 9 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 53 8 ]
+        %tmp.145 = lgetv %dc;
+        symbol [ dc %tmp.145 53 8 10 ];
+        symbol [ setColor %tmp.146 53 11 19 ];
+        %tmp.146 = getv function %tmp.145 :setColor;
+        %tmp.147 = 0x444444;
+        symbol [ Graphics %tmp.148 53 30 38 ];
+        %tmp.148 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.149 53 39 50 ];
+        %tmp.149 = getv %tmp.148 :COLOR_BLACK;
+        invoke %tmp.145 %tmp.146(%tmp.147, %tmp.149);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 54 8 ]
+        %tmp.150 = lgetv %dc;
+        symbol [ dc %tmp.150 54 8 10 ];
+        symbol [ drawLine %tmp.151 54 11 19 ];
+        %tmp.151 = getv function %tmp.150 :drawLine;
+        %tmp.152 = 20;
+        %tmp.153 = lgetv %y.4;
+        symbol [ y %tmp.153 54 24 25 ];
+        %tmp.154 = lgetv %w.1;
+        symbol [ w %tmp.154 54 27 28 ];
+        %tmp.155 = 20;
+        %tmp.156 = sub %tmp.154 %tmp.155;
+        %tmp.157 = lgetv %y.4;
+        symbol [ y %tmp.157 54 35 36 ];
+        invoke %tmp.150 %tmp.151(%tmp.152, %tmp.153, %tmp.156, %tmp.157);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 55 8 ]
+        %tmp.158 = lgetv %y.4;
+        symbol [ y %tmp.158 55 8 9 ];
+        %tmp.159 = 8;
+        %tmp.160 = add %tmp.158 %tmp.159;
+        lputv %y.4 %tmp.160;
+        symbol [ y %y.4 55 8 9 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 58 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_stop" ]
+        %items.8 = local;
+        symbol [ items %items.8 58 12 17 ];
+        %tmp.161 = newa 5;
+        %tmp.162 = newa 2;
+        %tmp.163 = "❤  Heart Rate";
+        %tmp.164 = dup %tmp.162;
+        %tmp.165 = aputv %tmp.164 0 %tmp.163;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_begin:
+        symbol [ _ctrl %tmp.167 59 30 35 ];
+        %tmp.167 = getv ? :_ctrl;
+        symbol [ heartRate %tmp.168 59 36 45 ];
+        %tmp.168 = getv %tmp.167 :heartRate;
+        %tmp.169 = 0;
+        %tmp.170 = gt %tmp.168 %tmp.169;
+        bf %tmp.170 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_true:
+        symbol [ _ctrl %tmp.172 59 52 57 ];
+        %tmp.172 = getv ? :_ctrl;
+        symbol [ heartRate %tmp.173 59 58 67 ];
+        %tmp.173 = getv %tmp.172 :heartRate;
+        symbol [ toString %tmp.174 59 68 76 ];
+        %tmp.174 = getv function %tmp.173 :toString;
+        %tmp.175 = invoke %tmp.173 %tmp.174();
+        %tmp.176 = " bpm";
+        %tmp.177 = add %tmp.175 %tmp.176;
+        push %tmp.177;
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_else_false:
+        %tmp.178 = "-- bpm";
+        push %tmp.178;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_end:
+        %tmp.179 = phi [%tmp.170 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_begin] [%tmp.177 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_true] [%tmp.178 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_else_false] [%tmp.179 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_end];
+        %tmp.180 = dup %tmp.165;
+        %tmp.181 = aputv %tmp.180 1 %tmp.179;
+        %tmp.182 = dup %tmp.161;
+        %tmp.183 = aputv %tmp.182 0 %tmp.181;
+        %tmp.184 = newa 2;
+        %tmp.185 = "↔  Distance";
+        %tmp.186 = dup %tmp.184;
+        %tmp.187 = aputv %tmp.186 0 %tmp.185;
+        symbol [ _ctrl %tmp.189 60 30 35 ];
+        %tmp.189 = getv ? :_ctrl;
+        symbol [ distanceM %tmp.190 60 36 45 ];
+        %tmp.190 = getv %tmp.189 :distanceM;
+        symbol [ format %tmp.191 60 46 52 ];
+        %tmp.191 = getv function %tmp.190 :format;
+        %tmp.192 = "%.0f";
+        %tmp.193 = invoke %tmp.190 %tmp.191(%tmp.192);
+        %tmp.194 = " m";
+        %tmp.195 = add %tmp.193 %tmp.194;
+        %tmp.196 = dup %tmp.187;
+        %tmp.197 = aputv %tmp.196 1 %tmp.195;
+        %tmp.198 = dup %tmp.183;
+        %tmp.199 = aputv %tmp.198 1 %tmp.197;
+        %tmp.200 = newa 2;
+        %tmp.201 = "🔥 Calories";
+        %tmp.202 = dup %tmp.200;
+        %tmp.203 = aputv %tmp.202 0 %tmp.201;
+        symbol [ _ctrl %tmp.205 61 29 34 ];
+        %tmp.205 = getv ? :_ctrl;
+        symbol [ calories %tmp.206 61 35 43 ];
+        %tmp.206 = getv %tmp.205 :calories;
+        symbol [ toString %tmp.207 61 44 52 ];
+        %tmp.207 = getv function %tmp.206 :toString;
+        %tmp.208 = invoke %tmp.206 %tmp.207();
+        %tmp.209 = " kcal";
+        %tmp.210 = add %tmp.208 %tmp.209;
+        %tmp.211 = dup %tmp.203;
+        %tmp.212 = aputv %tmp.211 1 %tmp.210;
+        %tmp.213 = dup %tmp.199;
+        %tmp.214 = aputv %tmp.213 2 %tmp.212;
+        %tmp.215 = newa 2;
+        %tmp.216 = "⏱  Match Time";
+        %tmp.217 = dup %tmp.215;
+        %tmp.218 = aputv %tmp.217 0 %tmp.216;
+        symbol [ MatchController %tmp.220 62 30 45 ];
+        %tmp.220 = getv ? :MatchController;
+        symbol [ formatMs %tmp.221 62 46 54 ];
+        %tmp.221 = getv function %tmp.220 :formatMs;
+        symbol [ _ctrl %tmp.223 62 55 60 ];
+        %tmp.223 = getv ? :_ctrl;
+        symbol [ elapsedMatchMs %tmp.224 62 61 75 ];
+        %tmp.224 = getv function %tmp.223 :elapsedMatchMs;
+        %tmp.225 = invoke %tmp.223 %tmp.224();
+        %tmp.226 = invoke %tmp.220 %tmp.221(%tmp.225);
+        %tmp.227 = dup %tmp.218;
+        %tmp.228 = aputv %tmp.227 1 %tmp.226;
+        %tmp.229 = dup %tmp.214;
+        %tmp.230 = aputv %tmp.229 3 %tmp.228;
+        %tmp.231 = newa 2;
+        %tmp.232 = "⏱  Set Time";
+        %tmp.233 = dup %tmp.231;
+        %tmp.234 = aputv %tmp.233 0 %tmp.232;
+        symbol [ MatchController %tmp.236 63 30 45 ];
+        %tmp.236 = getv ? :MatchController;
+        symbol [ formatMs %tmp.237 63 46 54 ];
+        %tmp.237 = getv function %tmp.236 :formatMs;
+        symbol [ _ctrl %tmp.239 63 55 60 ];
+        %tmp.239 = getv ? :_ctrl;
+        symbol [ elapsedSetMs %tmp.240 63 61 73 ];
+        %tmp.240 = getv function %tmp.239 :elapsedSetMs;
+        %tmp.241 = invoke %tmp.239 %tmp.240();
+        %tmp.242 = invoke %tmp.236 %tmp.237(%tmp.241);
+        %tmp.243 = dup %tmp.234;
+        %tmp.244 = aputv %tmp.243 1 %tmp.242;
+        %tmp.245 = dup %tmp.230;
+        %tmp.246 = aputv %tmp.245 4 %tmp.244;
+        lputv %items.8 %tmp.246;
+        symbol [ items %items.8 58 12 17 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 66 8 ]
+        for @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_test @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_incr @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_init:
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_begin" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_end" ]
+        %i.9 = local;
+        symbol [ i %i.9 66 17 18 ];
+        %tmp.247 = 0;
+        lputv %i.9 %tmp.247;
+        symbol [ i %i.9 66 17 18 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_test:
+        %tmp.248 = lgetv %i.9;
+        symbol [ i %tmp.248 66 24 25 ];
+        %tmp.249 = lgetv %items.8;
+        symbol [ items %tmp.249 66 28 33 ];
+        symbol [ size %tmp.250 66 34 38 ];
+        %tmp.250 = getv function %tmp.249 :size;
+        %tmp.251 = invoke %tmp.249 %tmp.250();
+        %tmp.252 = lt %tmp.248 %tmp.251;
+        bf %tmp.252 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_begin:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_47_73_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 67 12 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_47_73_8_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_47_73_8_stop" ]
+        %row.10 = local;
+        symbol [ row %row.10 67 16 19 ];
+        %tmp.253 = lgetv %items.8;
+        symbol [ items %tmp.253 67 22 27 ];
+        %tmp.254 = lgetv %i.9;
+        symbol [ i %tmp.254 67 28 29 ];
+        %tmp.255 = agetv %tmp.253 %tmp.254;
+        %tmp.256 = as %tmp.255 Array<String>;
+        symbol [ Array %tmp.256 67 34 39 ];
+        symbol [ String %tmp.256 67 40 46 ];
+        lputv %row.10 %tmp.256;
+        symbol [ row %row.10 67 16 19 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 68 12 ]
+        %tmp.257 = lgetv %dc;
+        symbol [ dc %tmp.257 68 12 14 ];
+        symbol [ setColor %tmp.258 68 15 23 ];
+        %tmp.258 = getv function %tmp.257 :setColor;
+        %tmp.259 = 0x888888;
+        symbol [ Graphics %tmp.260 68 34 42 ];
+        %tmp.260 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.261 68 43 54 ];
+        %tmp.261 = getv %tmp.260 :COLOR_BLACK;
+        invoke %tmp.257 %tmp.258(%tmp.259, %tmp.261);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 69 12 ]
+        %tmp.262 = lgetv %dc;
+        symbol [ dc %tmp.262 69 12 14 ];
+        symbol [ drawText %tmp.263 69 15 23 ];
+        %tmp.263 = getv function %tmp.262 :drawText;
+        %tmp.264 = 16;
+        %tmp.265 = lgetv %y.4;
+        symbol [ y %tmp.265 69 28 29 ];
+        symbol [ Graphics %tmp.266 69 31 39 ];
+        %tmp.266 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.267 69 40 49 ];
+        %tmp.267 = getv %tmp.266 :FONT_TINY;
+        %tmp.268 = lgetv %row.10;
+        symbol [ row %tmp.268 69 51 54 ];
+        %tmp.269 = 0;
+        %tmp.270 = agetv %tmp.268 %tmp.269;
+        symbol [ Graphics %tmp.271 69 59 67 ];
+        %tmp.271 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.272 69 68 85 ];
+        %tmp.272 = getv %tmp.271 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.262 %tmp.263(%tmp.264, %tmp.265, %tmp.267, %tmp.270, %tmp.272);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 70 12 ]
+        %tmp.273 = lgetv %dc;
+        symbol [ dc %tmp.273 70 12 14 ];
+        symbol [ setColor %tmp.274 70 15 23 ];
+        %tmp.274 = getv function %tmp.273 :setColor;
+        symbol [ Graphics %tmp.275 70 24 32 ];
+        %tmp.275 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.276 70 33 44 ];
+        %tmp.276 = getv %tmp.275 :COLOR_WHITE;
+        symbol [ Graphics %tmp.277 70 46 54 ];
+        %tmp.277 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.278 70 55 66 ];
+        %tmp.278 = getv %tmp.277 :COLOR_BLACK;
+        invoke %tmp.273 %tmp.274(%tmp.276, %tmp.278);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 71 12 ]
+        %tmp.279 = lgetv %dc;
+        symbol [ dc %tmp.279 71 12 14 ];
+        symbol [ drawText %tmp.280 71 15 23 ];
+        %tmp.280 = getv function %tmp.279 :drawText;
+        %tmp.281 = lgetv %w.1;
+        symbol [ w %tmp.281 71 24 25 ];
+        %tmp.282 = 16;
+        %tmp.283 = sub %tmp.281 %tmp.282;
+        %tmp.284 = lgetv %y.4;
+        symbol [ y %tmp.284 71 32 33 ];
+        symbol [ Graphics %tmp.285 71 35 43 ];
+        %tmp.285 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.286 71 44 53 ];
+        %tmp.286 = getv %tmp.285 :FONT_TINY;
+        %tmp.287 = lgetv %row.10;
+        symbol [ row %tmp.287 71 55 58 ];
+        %tmp.288 = 1;
+        %tmp.289 = agetv %tmp.287 %tmp.288;
+        symbol [ Graphics %tmp.290 71 63 71 ];
+        %tmp.290 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_RIGHT %tmp.291 71 72 90 ];
+        %tmp.291 = getv %tmp.290 :TEXT_JUSTIFY_RIGHT;
+        invoke %tmp.279 %tmp.280(%tmp.283, %tmp.284, %tmp.286, %tmp.289, %tmp.291);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 72 12 ]
+        %tmp.292 = lgetv %y.4;
+        symbol [ y %tmp.292 72 12 13 ];
+        %tmp.293 = 18;
+        %tmp.294 = add %tmp.292 %tmp.293;
+        lputv %y.4 %tmp.294;
+        symbol [ y %y.4 72 12 13 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_47_73_8_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_incr:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 66 ]
+        %tmp.297 = lgetv %i.9;
+        symbol [ i %tmp.297 66 42 43 ];
+        %tmp.298 = add %tmp.297 1;
+        lputv %i.9 %tmp.298;
+        symbol [ i %i.9 66 42 43 ];
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_test;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_66_8_73_8_for_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 76 8 ]
+        %tmp.299 = lgetv %dc;
+        symbol [ dc %tmp.299 76 8 10 ];
+        symbol [ setColor %tmp.300 76 11 19 ];
+        %tmp.300 = getv function %tmp.299 :setColor;
+        %tmp.301 = 0x444444;
+        symbol [ Graphics %tmp.302 76 30 38 ];
+        %tmp.302 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.303 76 39 50 ];
+        %tmp.303 = getv %tmp.302 :COLOR_BLACK;
+        invoke %tmp.299 %tmp.300(%tmp.301, %tmp.303);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 77 8 ]
+        %tmp.304 = lgetv %dc;
+        symbol [ dc %tmp.304 77 8 10 ];
+        symbol [ drawText %tmp.305 77 11 19 ];
+        %tmp.305 = getv function %tmp.304 :drawText;
+        %tmp.306 = lgetv %cx.3;
+        symbol [ cx %tmp.306 77 20 22 ];
+        %tmp.307 = lgetv %h.2;
+        symbol [ h %tmp.307 77 24 25 ];
+        %tmp.308 = 18;
+        %tmp.309 = sub %tmp.307 %tmp.308;
+        symbol [ Graphics %tmp.310 77 32 40 ];
+        %tmp.310 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.311 77 41 50 ];
+        %tmp.311 = getv %tmp.310 :FONT_TINY;
+        %tmp.312 = "BACK to return";
+        symbol [ Graphics %tmp.313 77 70 78 ];
+        %tmp.313 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.314 77 79 98 ];
+        %tmp.314 = getv %tmp.313 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.304 %tmp.305(%tmp.306, %tmp.309, %tmp.311, %tmp.312, %tmp.314);
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_18_49_78_4_stop:
+    }
+}
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 81; @symbol_classdef = [StatsDelegate,81,6,19]; @symbol_extends<0> = [WatchUi,81,28,35]; @symbol_extends<1> = [BehaviorDelegate,81,36,52]; ]
+class StatsDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 81; ]
+    <init> {
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 81; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 83; @position = 16; @symbol_vardef = [_view,83,16,21]; @symbol_type<0> = [StatsView,83,25,34]; ]
+    private
+    var _view as StatsView;
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 84; @position = 16; @symbol_vardef = [_ctrl,84,16,21]; @symbol_type<0> = [MatchController,84,25,40]; ]
+    private
+    var _ctrl as MatchController;
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 86; @symbol_functiondef = [initialize,86,13,23]; @symbol_param<0> = [view,86,24,28]; @symbol_param<0>_type<0> = [StatsView,86,32,41]; @symbol_param<1> = [ctrl,86,43,47]; @symbol_param<1>_type<0> = [MatchController,86,51,66]; ]
+    function initialize(view as StatsView, ctrl as MatchController) as Void {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_86_68_90_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 87 8 ]
+        symbol [ BehaviorDelegate %tmp.2 87 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 87 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 88 8 ]
+        %tmp.4 = lgetv %view;
+        symbol [ view %tmp.4 88 16 20 ];
+        symbol [ _view ? 88 8 13 ];
+        putv self :_view %tmp.4;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 89 8 ]
+        %tmp.5 = lgetv %ctrl;
+        symbol [ ctrl %tmp.5 89 16 20 ];
+        symbol [ _ctrl ? 89 8 13 ];
+        putv self :_ctrl %tmp.5;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_86_68_90_4_stop:
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 92; @symbol_functiondef = [onBack,92,13,19]; @symbol_return<0> = [Boolean,92,25,32]; ]
+    function onBack() as Boolean {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_92_33_95_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 93 8 ]
+        symbol [ WatchUi %tmp.1 93 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.2 93 16 23 ];
+        %tmp.2 = getv function %tmp.1 :popView;
+        symbol [ WatchUi %tmp.3 93 24 31 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.4 93 32 43 ];
+        %tmp.4 = getv %tmp.3 :SLIDE_RIGHT;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 94 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_92_33_95_4_stop:
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 97; @symbol_functiondef = [onSelect,97,13,21]; @symbol_return<0> = [Boolean,97,27,34]; ]
+    function onSelect() as Boolean {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_97_35_100_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 98 8 ]
+        symbol [ WatchUi %tmp.1 98 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.2 98 16 23 ];
+        %tmp.2 = getv function %tmp.1 :popView;
+        symbol [ WatchUi %tmp.3 98 24 31 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.4 98 32 43 ];
+        %tmp.4 = getv %tmp.3 :SLIDE_RIGHT;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 99 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_97_35_100_4_stop:
+    }
+}
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc"; @line = 3; ]
+<init> {
+}

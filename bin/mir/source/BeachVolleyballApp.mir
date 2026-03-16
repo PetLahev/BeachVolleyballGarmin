@@ -1,0 +1,107 @@
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Application,3,14,25]; ]
+import Toybox.Application;
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [WatchUi,5,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 7; @symbol_classdef = [BeachVolleyballApp,7,6,24]; @symbol_extends<0> = [Application,7,33,44]; @symbol_extends<1> = [AppBase,7,45,52]; ]
+class BeachVolleyballApp extends Application.AppBase {
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 7; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 9; @position = 16; @symbol_vardef = [_matchController,9,16,32]; @symbol_type<0> = [MatchController,9,36,51]; ]
+    private
+    var _matchController as MatchController;
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 11; @symbol_functiondef = [initialize,11,13,23]; ]
+    function initialize() as Void {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_11_26_14_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 12 8 ]
+        symbol [ AppBase %tmp.2 12 8 15 ];
+        %tmp.2 = getv ? :AppBase;
+        symbol [ initialize %tmp.3 12 16 26 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 13 8 ]
+        symbol [ MatchController %tmp.7 13 31 46 ];
+        %tmp.7 = getv ? :MatchController;
+        %tmp.4 = newc %tmp.7 ();
+        symbol [ _matchController ? 13 8 24 ];
+        putv self :_matchController %tmp.4;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_11_26_14_4_stop:
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 17; @symbol_functiondef = [onStart,17,13,20]; @symbol_param<0> = [state,17,21,26]; @symbol_param<0>_type<0> = [Dictionary,17,30,40]; ]
+    function onStart(state as Dictionary or Null) as Void {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_17_51_19_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 18 8 ]
+        symbol [ _matchController %tmp.2 18 8 24 ];
+        %tmp.2 = getv ? :_matchController;
+        symbol [ initSensors %tmp.3 18 25 36 ];
+        %tmp.3 = getv function %tmp.2 :initSensors;
+        invoke %tmp.2 %tmp.3();
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_17_51_19_4_stop:
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 22; @symbol_functiondef = [onStop,22,13,19]; @symbol_param<0> = [state,22,20,25]; @symbol_param<0>_type<0> = [Dictionary,22,29,39]; ]
+    function onStop(state as Dictionary or Null) as Void {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_22_50_25_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 23 8 ]
+        symbol [ _matchController %tmp.2 23 8 24 ];
+        %tmp.2 = getv ? :_matchController;
+        symbol [ stopSensors %tmp.3 23 25 36 ];
+        %tmp.3 = getv function %tmp.2 :stopSensors;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 24 8 ]
+        symbol [ _matchController %tmp.5 24 8 24 ];
+        %tmp.5 = getv ? :_matchController;
+        symbol [ saveSession %tmp.6 24 25 36 ];
+        %tmp.6 = getv function %tmp.5 :saveSession;
+        invoke %tmp.5 %tmp.6();
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_22_50_25_4_stop:
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 28; @symbol_functiondef = [getInitialView,28,13,27]; @symbol_return<0> = [Views,28,34,39]; @symbol_return<1> = [Views,28,45,50]; @symbol_return<2> = [InputDelegates,28,52,66]; ]
+    function getInitialView() as [Views] or [Views, InputDelegates] {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_28_68_33_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 30 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_28_68_33_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_28_68_33_4_stop" ]
+        %settingsView.1 = local;
+        symbol [ settingsView %settingsView.1 30 12 24 ];
+        symbol [ SettingsView %tmp.4 30 31 43 ];
+        %tmp.4 = getv ? :SettingsView;
+        symbol [ _matchController %tmp.6 30 44 60 ];
+        %tmp.6 = getv ? :_matchController;
+        %tmp.1 = newc %tmp.4 (%tmp.6);
+        lputv %settingsView.1 %tmp.1;
+        symbol [ settingsView %settingsView.1 30 12 24 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 31 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_28_68_33_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_28_68_33_4_stop" ]
+        %settingsDelegate.2 = local;
+        symbol [ settingsDelegate %settingsDelegate.2 31 12 28 ];
+        symbol [ SettingsDelegate %tmp.10 31 35 51 ];
+        %tmp.10 = getv ? :SettingsDelegate;
+        %tmp.11 = lgetv %settingsView.1;
+        symbol [ settingsView %tmp.11 31 52 64 ];
+        symbol [ _matchController %tmp.13 31 66 82 ];
+        %tmp.13 = getv ? :_matchController;
+        %tmp.7 = newc %tmp.10 (%tmp.11, %tmp.13);
+        lputv %settingsDelegate.2 %tmp.7;
+        symbol [ settingsDelegate %settingsDelegate.2 31 12 28 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc" 32 8 ]
+        %tmp.14 = newa 2;
+        %tmp.15 = lgetv %settingsView.1;
+        symbol [ settingsView %tmp.15 32 16 28 ];
+        %tmp.16 = dup %tmp.14;
+        %tmp.17 = aputv %tmp.16 0 %tmp.15;
+        %tmp.18 = lgetv %settingsDelegate.2;
+        symbol [ settingsDelegate %tmp.18 32 30 46 ];
+        %tmp.19 = dup %tmp.17;
+        %tmp.20 = aputv %tmp.19 1 %tmp.18;
+        ret %tmp.20;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_BeachVolleyballApp_mc_28_68_33_4_stop:
+    }
+}
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\BeachVolleyballApp.mc"; @line = 3; ]
+<init> {
+}

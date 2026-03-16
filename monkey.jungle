@@ -1,0 +1,8 @@
+project.manifest = manifest.xml
+
+# Source files
+base.sourcePath = source
+base.resourcePath = resources
+
+# Device-specific overrides (if needed)
+fenix7s.resourcePath = resources;resources/fenix7s
