@@ -167,6 +167,13 @@ class MatchController {
         currentServerA = config.firstServerA;
         currentServerB = config.firstServerB;
 
+        // mark the starting team as already having served ──
+        // so when they get serve back they correctly rotate to next player
+        teamAHasServed = (config.firstServeTeam == 1);
+        teamBHasServed = (config.firstServeTeam == 2);
+
+        serveTeam = config.firstServeTeam;
+
         matchStartTimeMs  = System.getTimer();
         currentSetStartMs = matchStartTimeMs;
         currentSetStats   = new SetStats();
@@ -345,6 +352,11 @@ class MatchController {
         teamBHasServed = false;
         currentServerA = config.firstServerA;
         currentServerB = config.firstServerB;
+        teamAHasServed = (config.firstServeTeam == 1);
+        teamBHasServed = (config.firstServeTeam == 2);
+
+        serveTeam = config.firstServeTeam;
+
         pendingSideChange = config.changeSideEachSet;
         sidesSwapped = !sidesSwapped;
         currentSetStats = new SetStats();
