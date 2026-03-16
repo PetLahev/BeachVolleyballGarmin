@@ -20,6 +20,7 @@ class MatchConfig {
     var pointsToWin   as Number = 21;   // Usually 21 (last set 15)
     var mustWinByTwo  as Boolean = true;
     var changeSideEvery as Number = 7;  // Change every N points within a set
+    var changeSideEveryTiebreak as Number = 5; // for tiebreak
     var changeSideEachSet as Boolean = true;
     var lastSetPoints  as Number = 15;  // Points for the deciding set    
 }
@@ -42,6 +43,8 @@ class MatchController {
     // ── Match state ────────────────────────────────────────────────────────
     var matchStarted   as Boolean = false;
     var matchFinished  as Boolean = false;
+    var setJustEnded as Boolean = false;
+    var setJustEndedWinner as Number = 0;
     var currentSet     as Number  = 1;
     var setsWonA       as Number  = 0;
     var setsWonB       as Number  = 0;
@@ -294,13 +297,28 @@ class MatchController {
         if (winner == 1) { setsWonA++; } else { setsWonB++; }
 
         var setsNeeded = (config.maxSets / 2) + 1;
-        if (setsWonA >= setsNeeded) {
-            endMatch(1);
-        } else if (setsWonB >= setsNeeded) {
-            endMatch(2);
+        if (setsWonA >= setsNeeded || setsWonB >= setsNeeded) {
+            setJustEnded = true;
+            setJustEndedWinner = winner;
+            matchWinner = setsWonA >= setsNeeded ? 1 : 2;
+        } else {
+            setJustEnded = true;
+            setJustEndedWinner = winner;
+            matchWinner = 0;
+        }
+    }
+
+    function confirmSetEnd() as Void {
+        if (!setJustEnded) { return; }
+        setJustEnded = false;
+
+        var setsNeeded = (config.maxSets / 2) + 1;
+        if (setsWonA >= setsNeeded || setsWonB >= setsNeeded) {
+            endMatch(matchWinner);
         } else {
             _startNewSet();
         }
+        WatchUi.requestUpdate();
     }
 
     private function _teamWonSet(myPts as Number, oppPts as Number, target as Number) as Boolean {
@@ -336,20 +354,32 @@ class MatchController {
 
     // ── Side change check ──────────────────────────────────────────────────
     private function _checkSideChange() as Void {
-        if (config.changeSideEvery <= 0) { return; }
+        var interval = (currentSet == config.maxSets)
+            ? config.changeSideEveryTiebreak
+            : config.changeSideEvery;
+
+        if (interval <= 0) { return; }
+
         var total = pointsA + pointsB;
-        // In the last set, also change at half of target
-        var halfTarget = pointsNeededThisSet() / 2;
         var shouldChange = false;
-        if (currentSet == config.maxSets && total == halfTarget) {
-            shouldChange = true;
-        } else if (total % config.changeSideEvery == 0 && total > 0) {
-            shouldChange = true;
+
+        if (currentSet == config.maxSets) {
+            // Tiebreak: change at every interval points AND at halfway
+            var halfTarget = config.lastSetPoints / 2;
+            if (total == halfTarget) {
+                shouldChange = true;
+            } else if (total % interval == 0 && total > 0) {
+                shouldChange = true;
+            }
+        } else {
+            if (total % interval == 0 && total > 0) {
+                shouldChange = true;
+            }
         }
+
         if (shouldChange) {
             sidesSwapped = !sidesSwapped;
             pendingSideChange = true;
-            // Buzz for 1 second
             if (Attention has :vibrate) {
                 Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
             }

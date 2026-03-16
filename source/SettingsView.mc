@@ -6,17 +6,18 @@ import Toybox.Lang;
 
 // ── Settings menu items ────────────────────────────────────────────────────
 enum SettingItem {
-    SETTING_MAX_SETS        = 0,
-    SETTING_POINTS_TO_WIN   = 1,
-    SETTING_LAST_SET_POINTS = 2,
-    SETTING_WIN_BY_TWO      = 3,
-    SETTING_CHANGE_SIDE_EVR = 4,
-    SETTING_CHANGE_SIDE_SET = 5,
-    SETTING_FIRST_SERVE     = 6,
-    SETTING_FIRST_SERVER_A  = 7,
-    SETTING_FIRST_SERVER_B  = 8,
-    SETTING_START_MATCH     = 9,
-    SETTING_COUNT           = 10
+    SETTING_MAX_SETS           = 0,
+    SETTING_POINTS_TO_WIN      = 1,
+    SETTING_LAST_SET_POINTS    = 2,
+    SETTING_WIN_BY_TWO         = 3,
+    SETTING_CHANGE_SIDE_EVR    = 4,
+    SETTING_CHANGE_SIDE_TIE    = 5,
+    SETTING_CHANGE_SIDE_SET    = 6,
+    SETTING_FIRST_SERVE        = 7,
+    SETTING_FIRST_SERVER_A     = 8,
+    SETTING_FIRST_SERVER_B     = 9,
+    SETTING_START_MATCH        = 10,
+    SETTING_COUNT              = 11
 }
 
 class SettingsView extends WatchUi.View {
@@ -78,6 +79,7 @@ class SettingsView extends WatchUi.View {
             "Last Set Pts:  " + cfg.lastSetPoints,
             "Win by 2:      " + (cfg.mustWinByTwo ? "Yes" : "No"),
             "Side chg/pts:  " + cfg.changeSideEvery,
+            "Side chg/tie:  " + cfg.changeSideEveryTiebreak,
             "Side chg/set:  " + (cfg.changeSideEachSet ? "Yes" : "No"),            
             "▶  START MATCH"
         ] as Array<String>;
@@ -136,6 +138,9 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
                 break;
             case SETTING_CHANGE_SIDE_EVR:
                 cfg.changeSideEvery = _cycleNum(cfg.changeSideEvery, 0, 15, 1);
+                break;
+            case SETTING_CHANGE_SIDE_TIE:
+                cfg.changeSideEveryTiebreak = _cycleNum(cfg.changeSideEveryTiebreak, 0, 15, 1);
                 break;
             case SETTING_CHANGE_SIDE_SET:
                 cfg.changeSideEachSet = !cfg.changeSideEachSet;

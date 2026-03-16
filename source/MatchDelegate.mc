@@ -24,6 +24,10 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
 
     // UP → Team A scores
     function onPreviousPage() as Boolean {
+        if (_ctrl.setJustEnded) {
+            _ctrl.confirmSetEnd();
+            return true;
+        }
         if (_ctrl.pendingSideChange) { return true; } // ignore during alert
         _ctrl.addPointA();
         return true;
@@ -31,6 +35,10 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
 
     // DOWN → Team B scores
     function onNextPage() as Boolean {
+        if (_ctrl.setJustEnded) {
+            _ctrl.confirmSetEnd();
+            return true;
+        }
         if (_ctrl.pendingSideChange) { return true; }
         _ctrl.addPointB();
         return true;

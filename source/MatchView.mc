@@ -41,10 +41,10 @@ class MatchView extends WatchUi.View {
             return;
         }
 
-        // if (_ctrl.pendingSideChange) {
-        //     _drawSideChangeAlert(dc, w, h, cx);
-        //     return;
-        // }
+        if (_ctrl.setJustEnded) {
+            _drawSetEndBanner(dc, w, h, cx);
+            return;
+        }
 
         // ── Row 1: Set X/Y centered at top ────────────────────────────────
         var setLabel = (_ctrl.pendingSideChange && (_ctrl.tickCount % 2 == 0))
@@ -61,7 +61,7 @@ class MatchView extends WatchUi.View {
                         : "M: " + MatchController.formatMs(_ctrl.elapsedMatchMs());
 
         dc.setColor(showingSet ? COLOR_AMBER : COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, 35, Graphics.FONT_TINY, timeStr, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, 35, Graphics.FONT_XTINY, timeStr, Graphics.TEXT_JUSTIFY_CENTER);
         
         // ── Row 3: Set pips ────────────────────────────────────────────────
         _drawSetPips(dc, cx, 67, _ctrl.setsWonA, _ctrl.setsWonB, _ctrl.config.maxSets);
@@ -128,8 +128,8 @@ class MatchView extends WatchUi.View {
 
         // Team labels
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx - 50, y + 80, Graphics.FONT_TINY, "TEAM A", Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawText(cx + 55, y + 80, Graphics.FONT_TINY, "TEAM B", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx - 50, y + 80, Graphics.FONT_XTINY, "TEAM A", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + 55, y + 80, Graphics.FONT_XTINY, "TEAM B", Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     // ── Serve indicator: glowing arc on serving side ───────────────────────
@@ -139,10 +139,10 @@ class MatchView extends WatchUi.View {
         dc.setPenWidth(4);
         if (_ctrl.serveTeam == 1) {
             dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-            dc.drawArc(cx, h/2, r, Graphics.ARC_COUNTER_CLOCKWISE, 100, 260);
+            dc.drawArc(cx, h/2, r, Graphics.ARC_COUNTER_CLOCKWISE, 150, 210);
         } else {
             dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-            dc.drawArc(cx, h/2, r, Graphics.ARC_CLOCKWISE, 80, 280);
+            dc.drawArc(cx, h/2, r, Graphics.ARC_CLOCKWISE, 30, 330);
         }
         dc.setPenWidth(1);
 
@@ -232,4 +232,21 @@ class MatchView extends WatchUi.View {
         _showSetTime = (mod == 10 || mod == 11);
         WatchUi.requestUpdate();
     }
+
+    private function _drawSetEndBanner(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
+        // Still draw the score underneath so it's visible
+        _drawScore(dc, cx, 78, w);
+        _drawSetPips(dc, cx, 46, _ctrl.setsWonA, _ctrl.setsWonB, _ctrl.config.maxSets);
+
+        // Semi-transparent banner at bottom
+        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.drawText(cx, 10, Graphics.FONT_TINY,
+            "SET " + (_ctrl.currentSet) + " OVER",
+            Graphics.TEXT_JUSTIFY_CENTER);
+
+        var winnerStr = (_ctrl.setJustEndedWinner == 1) ? "TEAM A WINS SET" : "TEAM B WINS SET";
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(cx, h - 50, Graphics.FONT_XTINY, winnerStr, Graphics.TEXT_JUSTIFY_CENTER);        
+    }
+
 }

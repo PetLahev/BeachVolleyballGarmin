@@ -16,1159 +16,1195 @@ enum SettingItem {
     SETTING_WIN_BY_TWO = 3,
     [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 13; @position = 4; @symbol_enumdec = [SETTING_CHANGE_SIDE_EVR,13,4,27]; ]
     SETTING_CHANGE_SIDE_EVR = 4,
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 14; @position = 4; @symbol_enumdec = [SETTING_CHANGE_SIDE_SET,14,4,27]; ]
-    SETTING_CHANGE_SIDE_SET = 5,
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 15; @position = 4; @symbol_enumdec = [SETTING_FIRST_SERVE,15,4,23]; ]
-    SETTING_FIRST_SERVE = 6,
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 16; @position = 4; @symbol_enumdec = [SETTING_FIRST_SERVER_A,16,4,26]; ]
-    SETTING_FIRST_SERVER_A = 7,
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 17; @position = 4; @symbol_enumdec = [SETTING_FIRST_SERVER_B,17,4,26]; ]
-    SETTING_FIRST_SERVER_B = 8,
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 18; @position = 4; @symbol_enumdec = [SETTING_START_MATCH,18,4,23]; ]
-    SETTING_START_MATCH = 9,
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 19; @position = 4; @symbol_enumdec = [SETTING_COUNT,19,4,17]; ]
-    SETTING_COUNT = 10
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 14; @position = 4; @symbol_enumdec = [SETTING_CHANGE_SIDE_TIE,14,4,27]; ]
+    SETTING_CHANGE_SIDE_TIE = 5,
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 15; @position = 4; @symbol_enumdec = [SETTING_CHANGE_SIDE_SET,15,4,27]; ]
+    SETTING_CHANGE_SIDE_SET = 6,
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 16; @position = 4; @symbol_enumdec = [SETTING_FIRST_SERVE,16,4,23]; ]
+    SETTING_FIRST_SERVE = 7,
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 17; @position = 4; @symbol_enumdec = [SETTING_FIRST_SERVER_A,17,4,26]; ]
+    SETTING_FIRST_SERVER_A = 8,
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 18; @position = 4; @symbol_enumdec = [SETTING_FIRST_SERVER_B,18,4,26]; ]
+    SETTING_FIRST_SERVER_B = 9,
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 19; @position = 4; @symbol_enumdec = [SETTING_START_MATCH,19,4,23]; ]
+    SETTING_START_MATCH = 10,
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 20; @position = 4; @symbol_enumdec = [SETTING_COUNT,20,4,17]; ]
+    SETTING_COUNT = 11
 }
-[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 22; @symbol_classdef = [SettingsView,22,6,18]; @symbol_extends<0> = [WatchUi,22,27,34]; @symbol_extends<1> = [View,22,35,39]; ]
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 23; @symbol_classdef = [SettingsView,23,6,18]; @symbol_extends<0> = [WatchUi,23,27,34]; @symbol_extends<1> = [View,23,35,39]; ]
 class SettingsView extends WatchUi.View {
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 22; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 23; ]
     <init> {
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 22; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 23; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 24; @position = 16; @symbol_vardef = [_ctrl,24,16,21]; @symbol_type<0> = [MatchController,24,25,40]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 25; @position = 16; @symbol_vardef = [_ctrl,25,16,21]; @symbol_type<0> = [MatchController,25,25,40]; ]
     private
     var _ctrl as MatchController;
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 25; @position = 16; @symbol_vardef = [_selectedItem,25,16,29]; @symbol_type<0> = [Number,25,33,39]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 26; @position = 16; @symbol_vardef = [_selectedItem,26,16,29]; @symbol_type<0> = [Number,26,33,39]; ]
     private
     var _selectedItem as Number = 0;
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 27; @symbol_functiondef = [initialize,27,13,23]; @symbol_param<0> = [ctrl,27,24,28]; @symbol_param<0>_type<0> = [MatchController,27,32,47]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 28; @symbol_functiondef = [initialize,28,13,23]; @symbol_param<0> = [ctrl,28,24,28]; @symbol_param<0>_type<0> = [MatchController,28,32,47]; ]
     function initialize(ctrl as MatchController) as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_27_49_30_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 28 8 ]
-        symbol [ View %tmp.2 28 8 12 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_28_49_31_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 29 8 ]
+        symbol [ View %tmp.2 29 8 12 ];
         %tmp.2 = getv ? :View;
-        symbol [ initialize %tmp.3 28 13 23 ];
+        symbol [ initialize %tmp.3 29 13 23 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 29 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 30 8 ]
         %tmp.4 = lgetv %ctrl;
-        symbol [ ctrl %tmp.4 29 16 20 ];
-        symbol [ _ctrl ? 29 8 13 ];
+        symbol [ ctrl %tmp.4 30 16 20 ];
+        symbol [ _ctrl ? 30 8 13 ];
         putv self :_ctrl %tmp.4;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_27_49_30_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_28_49_31_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 32; @symbol_functiondef = [onLayout,32,13,21]; @symbol_param<0> = [dc,32,22,24]; @symbol_param<0>_type<0> = [Graphics,32,28,36]; @symbol_param<0>_type<1> = [Dc,32,37,39]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 33; @symbol_functiondef = [onLayout,33,13,21]; @symbol_param<0> = [dc,33,22,24]; @symbol_param<0>_type<0> = [Graphics,33,28,36]; @symbol_param<0>_type<1> = [Dc,33,37,39]; ]
     function onLayout(dc as Graphics.Dc) as Void {
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 34; @symbol_functiondef = [onUpdate,34,13,21]; @symbol_param<0> = [dc,34,22,24]; @symbol_param<0>_type<0> = [Graphics,34,28,36]; @symbol_param<0>_type<1> = [Dc,34,37,39]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 35; @symbol_functiondef = [onUpdate,35,13,21]; @symbol_param<0> = [dc,35,22,24]; @symbol_param<0>_type<0> = [Graphics,35,28,36]; @symbol_param<0>_type<1> = [Dc,35,37,39]; ]
     function onUpdate(dc as Graphics.Dc) as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 35 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 36 8 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 35 8 10 ];
-        symbol [ setColor %tmp.2 35 11 19 ];
+        symbol [ dc %tmp.1 36 8 10 ];
+        symbol [ setColor %tmp.2 36 11 19 ];
         %tmp.2 = getv function %tmp.1 :setColor;
-        symbol [ Graphics %tmp.3 35 20 28 ];
+        symbol [ Graphics %tmp.3 36 20 28 ];
         %tmp.3 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.4 35 29 40 ];
+        symbol [ COLOR_BLACK %tmp.4 36 29 40 ];
         %tmp.4 = getv %tmp.3 :COLOR_BLACK;
-        symbol [ Graphics %tmp.5 35 42 50 ];
+        symbol [ Graphics %tmp.5 36 42 50 ];
         %tmp.5 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.6 35 51 62 ];
+        symbol [ COLOR_BLACK %tmp.6 36 51 62 ];
         %tmp.6 = getv %tmp.5 :COLOR_BLACK;
         invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 36 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 37 8 ]
         %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 36 8 10 ];
-        symbol [ clear %tmp.8 36 11 16 ];
+        symbol [ dc %tmp.7 37 8 10 ];
+        symbol [ clear %tmp.8 37 11 16 ];
         %tmp.8 = getv function %tmp.7 :clear;
         invoke %tmp.7 %tmp.8();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 38 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop" ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 39 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop" ]
         %w.1 = local;
-        symbol [ w %w.1 38 12 13 ];
+        symbol [ w %w.1 39 12 13 ];
         %tmp.9 = lgetv %dc;
-        symbol [ dc %tmp.9 38 16 18 ];
-        symbol [ getWidth %tmp.10 38 19 27 ];
+        symbol [ dc %tmp.9 39 16 18 ];
+        symbol [ getWidth %tmp.10 39 19 27 ];
         %tmp.10 = getv function %tmp.9 :getWidth;
         %tmp.11 = invoke %tmp.9 %tmp.10();
         lputv %w.1 %tmp.11;
-        symbol [ w %w.1 38 12 13 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 39 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop" ]
+        symbol [ w %w.1 39 12 13 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 40 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop" ]
         %h.2 = local;
-        symbol [ h %h.2 39 12 13 ];
+        symbol [ h %h.2 40 12 13 ];
         %tmp.12 = lgetv %dc;
-        symbol [ dc %tmp.12 39 16 18 ];
-        symbol [ getHeight %tmp.13 39 19 28 ];
+        symbol [ dc %tmp.12 40 16 18 ];
+        symbol [ getHeight %tmp.13 40 19 28 ];
         %tmp.13 = getv function %tmp.12 :getHeight;
         %tmp.14 = invoke %tmp.12 %tmp.13();
         lputv %h.2 %tmp.14;
-        symbol [ h %h.2 39 12 13 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 40 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop" ]
+        symbol [ h %h.2 40 12 13 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 41 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop" ]
         %cx.3 = local;
-        symbol [ cx %cx.3 40 12 14 ];
+        symbol [ cx %cx.3 41 12 14 ];
         %tmp.15 = lgetv %w.1;
-        symbol [ w %tmp.15 40 17 18 ];
+        symbol [ w %tmp.15 41 17 18 ];
         %tmp.16 = 2;
         %tmp.17 = div %tmp.15 %tmp.16;
         lputv %cx.3 %tmp.17;
-        symbol [ cx %cx.3 40 12 14 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 43 8 ]
+        symbol [ cx %cx.3 41 12 14 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 44 8 ]
         %tmp.18 = lgetv %dc;
-        symbol [ dc %tmp.18 43 8 10 ];
-        symbol [ setColor %tmp.19 43 11 19 ];
+        symbol [ dc %tmp.18 44 8 10 ];
+        symbol [ setColor %tmp.19 44 11 19 ];
         %tmp.19 = getv function %tmp.18 :setColor;
         %tmp.20 = 0xFFAA00;
-        symbol [ Graphics %tmp.21 43 30 38 ];
+        symbol [ Graphics %tmp.21 44 30 38 ];
         %tmp.21 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.22 43 39 50 ];
+        symbol [ COLOR_BLACK %tmp.22 44 39 50 ];
         %tmp.22 = getv %tmp.21 :COLOR_BLACK;
         invoke %tmp.18 %tmp.19(%tmp.20, %tmp.22);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 44 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 45 8 ]
         %tmp.23 = lgetv %dc;
-        symbol [ dc %tmp.23 44 8 10 ];
-        symbol [ drawText %tmp.24 44 11 19 ];
+        symbol [ dc %tmp.23 45 8 10 ];
+        symbol [ drawText %tmp.24 45 11 19 ];
         %tmp.24 = getv function %tmp.23 :drawText;
         %tmp.25 = lgetv %cx.3;
-        symbol [ cx %tmp.25 44 20 22 ];
+        symbol [ cx %tmp.25 45 20 22 ];
         %tmp.26 = 10;
-        symbol [ Graphics %tmp.27 44 28 36 ];
+        symbol [ Graphics %tmp.27 45 28 36 ];
         %tmp.27 = getm $.Toybox.Graphics;
-        symbol [ FONT_SMALL %tmp.28 44 37 47 ];
+        symbol [ FONT_SMALL %tmp.28 45 37 47 ];
         %tmp.28 = getv %tmp.27 :FONT_SMALL;
         %tmp.29 = "BEACH VOLLEYBALL";
-        symbol [ Graphics %tmp.30 44 69 77 ];
+        symbol [ Graphics %tmp.30 45 69 77 ];
         %tmp.30 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.31 44 78 97 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.31 45 78 97 ];
         %tmp.31 = getv %tmp.30 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.23 %tmp.24(%tmp.25, %tmp.26, %tmp.28, %tmp.29, %tmp.31);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 45 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 46 8 ]
         %tmp.32 = lgetv %dc;
-        symbol [ dc %tmp.32 45 8 10 ];
-        symbol [ drawText %tmp.33 45 11 19 ];
+        symbol [ dc %tmp.32 46 8 10 ];
+        symbol [ drawText %tmp.33 46 11 19 ];
         %tmp.33 = getv function %tmp.32 :drawText;
         %tmp.34 = lgetv %cx.3;
-        symbol [ cx %tmp.34 45 20 22 ];
+        symbol [ cx %tmp.34 46 20 22 ];
         %tmp.35 = 28;
-        symbol [ Graphics %tmp.36 45 28 36 ];
+        symbol [ Graphics %tmp.36 46 28 36 ];
         %tmp.36 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.37 45 37 46 ];
+        symbol [ FONT_TINY %tmp.37 46 37 46 ];
         %tmp.37 = getv %tmp.36 :FONT_TINY;
         %tmp.38 = "MATCH SETTINGS";
-        symbol [ Graphics %tmp.39 45 69 77 ];
+        symbol [ Graphics %tmp.39 46 69 77 ];
         %tmp.39 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.40 45 78 97 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.40 46 78 97 ];
         %tmp.40 = getv %tmp.39 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.32 %tmp.33(%tmp.34, %tmp.35, %tmp.37, %tmp.38, %tmp.40);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 48 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 49 8 ]
         %tmp.41 = lgetv %dc;
-        symbol [ dc %tmp.41 48 8 10 ];
-        symbol [ setColor %tmp.42 48 11 19 ];
+        symbol [ dc %tmp.41 49 8 10 ];
+        symbol [ setColor %tmp.42 49 11 19 ];
         %tmp.42 = getv function %tmp.41 :setColor;
         %tmp.43 = 0xFFAA00;
-        symbol [ Graphics %tmp.44 48 30 38 ];
+        symbol [ Graphics %tmp.44 49 30 38 ];
         %tmp.44 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.45 48 39 56 ];
+        symbol [ COLOR_TRANSPARENT %tmp.45 49 39 56 ];
         %tmp.45 = getv %tmp.44 :COLOR_TRANSPARENT;
         invoke %tmp.41 %tmp.42(%tmp.43, %tmp.45);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 49 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 50 8 ]
         %tmp.46 = lgetv %dc;
-        symbol [ dc %tmp.46 49 8 10 ];
-        symbol [ drawLine %tmp.47 49 11 19 ];
+        symbol [ dc %tmp.46 50 8 10 ];
+        symbol [ drawLine %tmp.47 50 11 19 ];
         %tmp.47 = getv function %tmp.46 :drawLine;
         %tmp.48 = 20;
         %tmp.49 = 46;
         %tmp.50 = lgetv %w.1;
-        symbol [ w %tmp.50 49 28 29 ];
+        symbol [ w %tmp.50 50 28 29 ];
         %tmp.51 = 20;
         %tmp.52 = sub %tmp.50 %tmp.51;
         %tmp.53 = 46;
         invoke %tmp.46 %tmp.47(%tmp.48, %tmp.49, %tmp.52, %tmp.53);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 51 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop" ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 52 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop" ]
         %cfg.4 = local;
-        symbol [ cfg %cfg.4 51 12 15 ];
-        symbol [ _ctrl %tmp.55 51 18 23 ];
+        symbol [ cfg %cfg.4 52 12 15 ];
+        symbol [ _ctrl %tmp.55 52 18 23 ];
         %tmp.55 = getv ? :_ctrl;
-        symbol [ config %tmp.56 51 24 30 ];
+        symbol [ config %tmp.56 52 24 30 ];
         %tmp.56 = getv %tmp.55 :config;
         lputv %cfg.4 %tmp.56;
-        symbol [ cfg %cfg.4 51 12 15 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 52 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop" ]
+        symbol [ cfg %cfg.4 52 12 15 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 53 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop" ]
         %items.5 = local;
-        symbol [ items %items.5 52 12 17 ];
+        symbol [ items %items.5 53 12 17 ];
         %tmp.57 = self;
-        symbol [ _buildItems %tmp.58 52 20 31 ];
+        symbol [ _buildItems %tmp.58 53 20 31 ];
         %tmp.58 = getv function %tmp.57 :_buildItems;
         %tmp.59 = lgetv %cfg.4;
-        symbol [ cfg %tmp.59 52 32 35 ];
+        symbol [ cfg %tmp.59 53 32 35 ];
         %tmp.60 = invoke %tmp.57 %tmp.58(%tmp.59);
         lputv %items.5 %tmp.60;
-        symbol [ items %items.5 52 12 17 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 53 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop" ]
+        symbol [ items %items.5 53 12 17 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 54 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop" ]
         %startY.6 = local;
-        symbol [ startY %startY.6 53 12 18 ];
+        symbol [ startY %startY.6 54 12 18 ];
         %tmp.61 = 52;
         lputv %startY.6 %tmp.61;
-        symbol [ startY %startY.6 53 12 18 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 54 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop" ]
+        symbol [ startY %startY.6 54 12 18 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 55 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop" ]
         %lineH.7 = local;
-        symbol [ lineH %lineH.7 54 12 17 ];
+        symbol [ lineH %lineH.7 55 12 17 ];
         %tmp.62 = 24;
         lputv %lineH.7 %tmp.62;
-        symbol [ lineH %lineH.7 54 12 17 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 56 8 ]
-        for @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_test @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_incr @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_init:
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_begin" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_end" ]
+        symbol [ lineH %lineH.7 55 12 17 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 57 8 ]
+        for @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_test @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_incr @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_init:
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_begin" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_end" ]
         %i.8 = local;
-        symbol [ i %i.8 56 17 18 ];
+        symbol [ i %i.8 57 17 18 ];
         %tmp.63 = 0;
         lputv %i.8 %tmp.63;
-        symbol [ i %i.8 56 17 18 ];
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_test:
+        symbol [ i %i.8 57 17 18 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_test:
         %tmp.64 = lgetv %i.8;
-        symbol [ i %tmp.64 56 24 25 ];
+        symbol [ i %tmp.64 57 24 25 ];
         %tmp.65 = lgetv %items.5;
-        symbol [ items %tmp.65 56 28 33 ];
-        symbol [ size %tmp.66 56 34 38 ];
+        symbol [ items %tmp.65 57 28 33 ];
+        symbol [ size %tmp.66 57 34 38 ];
         %tmp.66 = getv function %tmp.65 :size;
         %tmp.67 = invoke %tmp.65 %tmp.66();
         %tmp.68 = lt %tmp.64 %tmp.67;
-        bf %tmp.68 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_begin:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_47_68_8_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 57 12 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_47_68_8_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_47_68_8_stop" ]
+        bf %tmp.68 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_begin:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_47_69_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 58 12 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_47_69_8_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_47_69_8_stop" ]
         %y.9 = local;
-        symbol [ y %y.9 57 16 17 ];
+        symbol [ y %y.9 58 16 17 ];
         %tmp.69 = lgetv %startY.6;
-        symbol [ startY %tmp.69 57 20 26 ];
+        symbol [ startY %tmp.69 58 20 26 ];
         %tmp.70 = lgetv %i.8;
-        symbol [ i %tmp.70 57 29 30 ];
+        symbol [ i %tmp.70 58 29 30 ];
         %tmp.71 = lgetv %lineH.7;
-        symbol [ lineH %tmp.71 57 33 38 ];
+        symbol [ lineH %tmp.71 58 33 38 ];
         %tmp.72 = mul %tmp.70 %tmp.71;
         %tmp.73 = add %tmp.69 %tmp.72;
         lputv %y.9 %tmp.73;
-        symbol [ y %y.9 57 16 17 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 58 12 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_12_66_12_if_stmt:
+        symbol [ y %y.9 58 16 17 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 59 12 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_12_67_12_if_stmt:
         %tmp.74 = lgetv %i.8;
-        symbol [ i %tmp.74 58 16 17 ];
-        symbol [ _selectedItem %tmp.76 58 21 34 ];
+        symbol [ i %tmp.74 59 16 17 ];
+        symbol [ _selectedItem %tmp.76 59 21 34 ];
         %tmp.76 = getv ? :_selectedItem;
         %tmp.77 = eq %tmp.74 %tmp.76;
-        bf %tmp.77 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_12_66_12_if_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_12_66_12_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_36_62_12_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 59 16 ]
+        bf %tmp.77 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_12_67_12_if_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_12_67_12_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_36_63_12_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 60 16 ]
         %tmp.78 = lgetv %dc;
-        symbol [ dc %tmp.78 59 16 18 ];
-        symbol [ setColor %tmp.79 59 19 27 ];
+        symbol [ dc %tmp.78 60 16 18 ];
+        symbol [ setColor %tmp.79 60 19 27 ];
         %tmp.79 = getv function %tmp.78 :setColor;
-        symbol [ Graphics %tmp.80 59 28 36 ];
+        symbol [ Graphics %tmp.80 60 28 36 ];
         %tmp.80 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.81 59 37 48 ];
+        symbol [ COLOR_BLACK %tmp.81 60 37 48 ];
         %tmp.81 = getv %tmp.80 :COLOR_BLACK;
         %tmp.82 = 0xFFAA00;
         invoke %tmp.78 %tmp.79(%tmp.81, %tmp.82);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 60 16 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 61 16 ]
         %tmp.83 = lgetv %dc;
-        symbol [ dc %tmp.83 60 16 18 ];
-        symbol [ fillRectangle %tmp.84 60 19 32 ];
+        symbol [ dc %tmp.83 61 16 18 ];
+        symbol [ fillRectangle %tmp.84 61 19 32 ];
         %tmp.84 = getv function %tmp.83 :fillRectangle;
         %tmp.85 = 0;
         %tmp.86 = lgetv %y.9;
-        symbol [ y %tmp.86 60 36 37 ];
+        symbol [ y %tmp.86 61 36 37 ];
         %tmp.87 = 2;
         %tmp.88 = sub %tmp.86 %tmp.87;
         %tmp.89 = lgetv %w.1;
-        symbol [ w %tmp.89 60 43 44 ];
+        symbol [ w %tmp.89 61 43 44 ];
         %tmp.90 = lgetv %lineH.7;
-        symbol [ lineH %tmp.90 60 46 51 ];
+        symbol [ lineH %tmp.90 61 46 51 ];
         invoke %tmp.83 %tmp.84(%tmp.85, %tmp.88, %tmp.89, %tmp.90);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 61 16 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 62 16 ]
         %tmp.91 = lgetv %dc;
-        symbol [ dc %tmp.91 61 16 18 ];
-        symbol [ setColor %tmp.92 61 19 27 ];
+        symbol [ dc %tmp.91 62 16 18 ];
+        symbol [ setColor %tmp.92 62 19 27 ];
         %tmp.92 = getv function %tmp.91 :setColor;
-        symbol [ Graphics %tmp.93 61 28 36 ];
+        symbol [ Graphics %tmp.93 62 28 36 ];
         %tmp.93 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.94 61 37 48 ];
+        symbol [ COLOR_BLACK %tmp.94 62 37 48 ];
         %tmp.94 = getv %tmp.93 :COLOR_BLACK;
-        symbol [ Graphics %tmp.95 61 50 58 ];
+        symbol [ Graphics %tmp.95 62 50 58 ];
         %tmp.95 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.96 61 59 76 ];
+        symbol [ COLOR_TRANSPARENT %tmp.96 62 59 76 ];
         %tmp.96 = getv %tmp.95 :COLOR_TRANSPARENT;
         invoke %tmp.91 %tmp.92(%tmp.94, %tmp.96);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_36_62_12_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_12_66_12_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_12_66_12_if_false:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 62 19 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_19_66_12_if_stmt:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_36_63_12_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_12_67_12_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_12_67_12_if_false:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 63 19 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_19_67_12_if_stmt:
         %tmp.97 = lgetv %i.8;
-        symbol [ i %tmp.97 62 23 24 ];
-        symbol [ SETTING_START_MATCH %tmp.99 62 28 47 ];
+        symbol [ i %tmp.97 63 23 24 ];
+        symbol [ SETTING_START_MATCH %tmp.99 63 28 47 ];
         %tmp.99 = getv ? :SETTING_START_MATCH;
         %tmp.100 = eq %tmp.97 %tmp.99;
-        bf %tmp.100 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_19_66_12_if_else_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_19_66_12_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_49_64_12_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 63 16 ]
+        bf %tmp.100 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_19_67_12_if_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_19_67_12_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_49_65_12_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 64 16 ]
         %tmp.101 = lgetv %dc;
-        symbol [ dc %tmp.101 63 16 18 ];
-        symbol [ setColor %tmp.102 63 19 27 ];
+        symbol [ dc %tmp.101 64 16 18 ];
+        symbol [ setColor %tmp.102 64 19 27 ];
         %tmp.102 = getv function %tmp.101 :setColor;
         %tmp.103 = 0x00FF00;
-        symbol [ Graphics %tmp.104 63 38 46 ];
+        symbol [ Graphics %tmp.104 64 38 46 ];
         %tmp.104 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.105 63 47 64 ];
+        symbol [ COLOR_TRANSPARENT %tmp.105 64 47 64 ];
         %tmp.105 = getv %tmp.104 :COLOR_TRANSPARENT;
         invoke %tmp.101 %tmp.102(%tmp.103, %tmp.105);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_49_64_12_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_19_66_12_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_19_66_12_if_else_false:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_64_19_66_12_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 65 16 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_49_65_12_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_19_67_12_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_19_67_12_if_else_false:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_65_19_67_12_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 66 16 ]
         %tmp.106 = lgetv %dc;
-        symbol [ dc %tmp.106 65 16 18 ];
-        symbol [ setColor %tmp.107 65 19 27 ];
+        symbol [ dc %tmp.106 66 16 18 ];
+        symbol [ setColor %tmp.107 66 19 27 ];
         %tmp.107 = getv function %tmp.106 :setColor;
-        symbol [ Graphics %tmp.108 65 28 36 ];
+        symbol [ Graphics %tmp.108 66 28 36 ];
         %tmp.108 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.109 65 37 48 ];
+        symbol [ COLOR_WHITE %tmp.109 66 37 48 ];
         %tmp.109 = getv %tmp.108 :COLOR_WHITE;
-        symbol [ Graphics %tmp.110 65 50 58 ];
+        symbol [ Graphics %tmp.110 66 50 58 ];
         %tmp.110 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.111 65 59 76 ];
+        symbol [ COLOR_TRANSPARENT %tmp.111 66 59 76 ];
         %tmp.111 = getv %tmp.110 :COLOR_TRANSPARENT;
         invoke %tmp.106 %tmp.107(%tmp.109, %tmp.111);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_64_19_66_12_stop:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_62_19_66_12_if_end:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_58_12_66_12_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 67 12 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_65_19_67_12_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_63_19_67_12_if_end:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_59_12_67_12_if_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 68 12 ]
         %tmp.112 = lgetv %dc;
-        symbol [ dc %tmp.112 67 12 14 ];
-        symbol [ drawText %tmp.113 67 15 23 ];
+        symbol [ dc %tmp.112 68 12 14 ];
+        symbol [ drawText %tmp.113 68 15 23 ];
         %tmp.113 = getv function %tmp.112 :drawText;
         %tmp.114 = 10;
         %tmp.115 = lgetv %y.9;
-        symbol [ y %tmp.115 67 28 29 ];
-        symbol [ Graphics %tmp.116 67 31 39 ];
+        symbol [ y %tmp.115 68 28 29 ];
+        symbol [ Graphics %tmp.116 68 31 39 ];
         %tmp.116 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.117 67 40 49 ];
+        symbol [ FONT_TINY %tmp.117 68 40 49 ];
         %tmp.117 = getv %tmp.116 :FONT_TINY;
         %tmp.118 = lgetv %items.5;
-        symbol [ items %tmp.118 67 51 56 ];
+        symbol [ items %tmp.118 68 51 56 ];
         %tmp.119 = lgetv %i.8;
-        symbol [ i %tmp.119 67 57 58 ];
+        symbol [ i %tmp.119 68 57 58 ];
         %tmp.120 = agetv %tmp.118 %tmp.119;
-        symbol [ Graphics %tmp.121 67 61 69 ];
+        symbol [ Graphics %tmp.121 68 61 69 ];
         %tmp.121 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_LEFT %tmp.122 67 70 87 ];
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.122 68 70 87 ];
         %tmp.122 = getv %tmp.121 :TEXT_JUSTIFY_LEFT;
         invoke %tmp.112 %tmp.113(%tmp.114, %tmp.115, %tmp.117, %tmp.120, %tmp.122);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_47_68_8_stop:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_incr:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 56 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_47_69_8_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_incr:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 57 ]
         %tmp.125 = lgetv %i.8;
-        symbol [ i %tmp.125 56 42 43 ];
+        symbol [ i %tmp.125 57 42 43 ];
         %tmp.126 = add %tmp.125 1;
         lputv %i.8 %tmp.126;
-        symbol [ i %i.8 56 42 43 ];
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_test;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_56_8_68_8_for_end:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_34_49_69_4_stop:
+        symbol [ i %i.8 57 42 43 ];
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_test;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_57_8_69_8_for_end:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_35_49_70_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 71; @symbol_functiondef = [_buildItems,71,21,32]; @symbol_param<0> = [cfg,71,33,36]; @symbol_param<0>_type<0> = [MatchConfig,71,40,51]; @symbol_return<0> = [Array,71,56,61]; @symbol_return<1> = [String,71,62,68]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 72; @symbol_functiondef = [_buildItems,72,21,32]; @symbol_param<0> = [cfg,72,33,36]; @symbol_param<0>_type<0> = [MatchConfig,72,40,51]; @symbol_return<0> = [Array,72,56,61]; @symbol_return<1> = [String,72,62,68]; ]
     private
     function _buildItems(cfg as MatchConfig) as Array<String> {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_71_70_84_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 72 8 ]
-        %tmp.1 = newa 10 Array<String>;
-        symbol [ Array %tmp.1 83 13 18 ];
-        symbol [ String %tmp.1 83 19 25 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_72_70_86_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 73 8 ]
+        %tmp.1 = newa 11 Array<String>;
+        symbol [ Array %tmp.1 85 13 18 ];
+        symbol [ String %tmp.1 85 19 25 ];
         %tmp.2 = "First Serve:   ";
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_begin:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_begin:
         %tmp.3 = lgetv %cfg;
-        symbol [ cfg %tmp.3 73 33 36 ];
-        symbol [ firstServeTeam %tmp.4 73 37 51 ];
+        symbol [ cfg %tmp.3 74 33 36 ];
+        symbol [ firstServeTeam %tmp.4 74 37 51 ];
         %tmp.4 = getv %tmp.3 :firstServeTeam;
         %tmp.5 = 1;
         %tmp.6 = eq %tmp.4 %tmp.5;
-        bf %tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_else_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_true:
+        bf %tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_true:
         %tmp.7 = "Team A";
         push %tmp.7;
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_else_false:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_else_false:
         %tmp.8 = "Team B";
         push %tmp.8;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_end:
-        %tmp.9 = phi [%tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_begin] [%tmp.7 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_true] [%tmp.8 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_else_false] [%tmp.9 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_73_33_73_70_end];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_end:
+        %tmp.9 = phi [%tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_begin] [%tmp.7 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_true] [%tmp.8 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_else_false] [%tmp.9 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_74_33_74_70_end];
         %tmp.10 = add %tmp.2 %tmp.9;
         %tmp.11 = dup %tmp.1;
         %tmp.12 = aputv %tmp.11 0 %tmp.10;
         %tmp.13 = "A starts:      P";
         %tmp.14 = lgetv %cfg;
-        symbol [ cfg %tmp.14 74 33 36 ];
-        symbol [ firstServerA %tmp.15 74 37 49 ];
+        symbol [ cfg %tmp.14 75 33 36 ];
+        symbol [ firstServerA %tmp.15 75 37 49 ];
         %tmp.15 = getv %tmp.14 :firstServerA;
         %tmp.16 = add %tmp.13 %tmp.15;
         %tmp.17 = dup %tmp.12;
         %tmp.18 = aputv %tmp.17 1 %tmp.16;
         %tmp.19 = "B starts:      P";
         %tmp.20 = lgetv %cfg;
-        symbol [ cfg %tmp.20 75 33 36 ];
-        symbol [ firstServerB %tmp.21 75 37 49 ];
+        symbol [ cfg %tmp.20 76 33 36 ];
+        symbol [ firstServerB %tmp.21 76 37 49 ];
         %tmp.21 = getv %tmp.20 :firstServerB;
         %tmp.22 = add %tmp.19 %tmp.21;
         %tmp.23 = dup %tmp.18;
         %tmp.24 = aputv %tmp.23 2 %tmp.22;
         %tmp.25 = "Sets:          ";
         %tmp.26 = lgetv %cfg;
-        symbol [ cfg %tmp.26 76 32 35 ];
-        symbol [ maxSets %tmp.27 76 36 43 ];
+        symbol [ cfg %tmp.26 77 32 35 ];
+        symbol [ maxSets %tmp.27 77 36 43 ];
         %tmp.27 = getv %tmp.26 :maxSets;
         %tmp.28 = add %tmp.25 %tmp.27;
         %tmp.29 = dup %tmp.24;
         %tmp.30 = aputv %tmp.29 3 %tmp.28;
         %tmp.31 = "Pts/Set:       ";
         %tmp.32 = lgetv %cfg;
-        symbol [ cfg %tmp.32 77 32 35 ];
-        symbol [ pointsToWin %tmp.33 77 36 47 ];
+        symbol [ cfg %tmp.32 78 32 35 ];
+        symbol [ pointsToWin %tmp.33 78 36 47 ];
         %tmp.33 = getv %tmp.32 :pointsToWin;
         %tmp.34 = add %tmp.31 %tmp.33;
         %tmp.35 = dup %tmp.30;
         %tmp.36 = aputv %tmp.35 4 %tmp.34;
         %tmp.37 = "Last Set Pts:  ";
         %tmp.38 = lgetv %cfg;
-        symbol [ cfg %tmp.38 78 32 35 ];
-        symbol [ lastSetPoints %tmp.39 78 36 49 ];
+        symbol [ cfg %tmp.38 79 32 35 ];
+        symbol [ lastSetPoints %tmp.39 79 36 49 ];
         %tmp.39 = getv %tmp.38 :lastSetPoints;
         %tmp.40 = add %tmp.37 %tmp.39;
         %tmp.41 = dup %tmp.36;
         %tmp.42 = aputv %tmp.41 5 %tmp.40;
         %tmp.43 = "Win by 2:      ";
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_begin:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_begin:
         %tmp.44 = lgetv %cfg;
-        symbol [ cfg %tmp.44 79 33 36 ];
-        symbol [ mustWinByTwo %tmp.45 79 37 49 ];
+        symbol [ cfg %tmp.44 80 33 36 ];
+        symbol [ mustWinByTwo %tmp.45 80 37 49 ];
         %tmp.45 = getv %tmp.44 :mustWinByTwo;
-        bf %tmp.45 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_else_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_true:
+        bf %tmp.45 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_true:
         %tmp.46 = "Yes";
         push %tmp.46;
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_else_false:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_else_false:
         %tmp.47 = "No";
         push %tmp.47;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_end:
-        %tmp.48 = phi [%tmp.45 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_begin] [%tmp.46 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_true] [%tmp.47 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_else_false] [%tmp.48 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_79_33_79_60_end];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_end:
+        %tmp.48 = phi [%tmp.45 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_begin] [%tmp.46 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_true] [%tmp.47 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_else_false] [%tmp.48 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_80_33_80_60_end];
         %tmp.49 = add %tmp.43 %tmp.48;
         %tmp.50 = dup %tmp.42;
         %tmp.51 = aputv %tmp.50 6 %tmp.49;
         %tmp.52 = "Side chg/pts:  ";
         %tmp.53 = lgetv %cfg;
-        symbol [ cfg %tmp.53 80 32 35 ];
-        symbol [ changeSideEvery %tmp.54 80 36 51 ];
+        symbol [ cfg %tmp.53 81 32 35 ];
+        symbol [ changeSideEvery %tmp.54 81 36 51 ];
         %tmp.54 = getv %tmp.53 :changeSideEvery;
         %tmp.55 = add %tmp.52 %tmp.54;
         %tmp.56 = dup %tmp.51;
         %tmp.57 = aputv %tmp.56 7 %tmp.55;
-        %tmp.58 = "Side chg/set:  ";
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_begin:
+        %tmp.58 = "Side chg/tie:  ";
         %tmp.59 = lgetv %cfg;
-        symbol [ cfg %tmp.59 81 33 36 ];
-        symbol [ changeSideEachSet %tmp.60 81 37 54 ];
-        %tmp.60 = getv %tmp.59 :changeSideEachSet;
-        bf %tmp.60 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_else_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_true:
-        %tmp.61 = "Yes";
-        push %tmp.61;
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_else_false:
-        %tmp.62 = "No";
-        push %tmp.62;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_end:
-        %tmp.63 = phi [%tmp.60 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_begin] [%tmp.61 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_true] [%tmp.62 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_else_false] [%tmp.63 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_81_33_81_65_end];
-        %tmp.64 = add %tmp.58 %tmp.63;
-        %tmp.65 = dup %tmp.57;
-        %tmp.66 = aputv %tmp.65 8 %tmp.64;
-        %tmp.67 = "?  START MATCH";
-        %tmp.68 = dup %tmp.66;
-        %tmp.69 = aputv %tmp.68 9 %tmp.67;
-        ret %tmp.69;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_71_70_84_4_stop:
+        symbol [ cfg %tmp.59 82 32 35 ];
+        symbol [ changeSideEveryTiebreak %tmp.60 82 36 59 ];
+        %tmp.60 = getv %tmp.59 :changeSideEveryTiebreak;
+        %tmp.61 = add %tmp.58 %tmp.60;
+        %tmp.62 = dup %tmp.57;
+        %tmp.63 = aputv %tmp.62 8 %tmp.61;
+        %tmp.64 = "Side chg/set:  ";
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_begin:
+        %tmp.65 = lgetv %cfg;
+        symbol [ cfg %tmp.65 83 33 36 ];
+        symbol [ changeSideEachSet %tmp.66 83 37 54 ];
+        %tmp.66 = getv %tmp.65 :changeSideEachSet;
+        bf %tmp.66 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_true:
+        %tmp.67 = "Yes";
+        push %tmp.67;
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_else_false:
+        %tmp.68 = "No";
+        push %tmp.68;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_end:
+        %tmp.69 = phi [%tmp.66 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_begin] [%tmp.67 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_true] [%tmp.68 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_else_false] [%tmp.69 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_83_33_83_65_end];
+        %tmp.70 = add %tmp.64 %tmp.69;
+        %tmp.71 = dup %tmp.63;
+        %tmp.72 = aputv %tmp.71 9 %tmp.70;
+        %tmp.73 = "?  START MATCH";
+        %tmp.74 = dup %tmp.72;
+        %tmp.75 = aputv %tmp.74 10 %tmp.73;
+        ret %tmp.75;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_72_70_86_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 86; @symbol_functiondef = [getSelectedItem,86,13,28]; @symbol_return<0> = [Number,86,34,40]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 88; @symbol_functiondef = [getSelectedItem,88,13,28]; @symbol_return<0> = [Number,88,34,40]; ]
     function getSelectedItem() as Number {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_86_41_86_65_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 86 43 ]
-        symbol [ _selectedItem %tmp.2 86 50 63 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_88_41_88_65_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 88 43 ]
+        symbol [ _selectedItem %tmp.2 88 50 63 ];
         %tmp.2 = getv ? :_selectedItem;
         ret %tmp.2;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_86_41_86_65_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_88_41_88_65_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 87; @symbol_functiondef = [setSelectedItem,87,13,28]; @symbol_param<0> = [i,87,29,30]; @symbol_param<0>_type<0> = [Number,87,34,40]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 89; @symbol_functiondef = [setSelectedItem,89,13,28]; @symbol_param<0> = [i,89,29,30]; @symbol_param<0>_type<0> = [Number,89,34,40]; ]
     function setSelectedItem(i as Number) as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_87_50_91_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 88 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_50_93_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 90 8 ]
         %tmp.1 = lgetv %i;
-        symbol [ i %tmp.1 88 24 25 ];
-        symbol [ _selectedItem ? 88 8 21 ];
+        symbol [ i %tmp.1 90 24 25 ];
+        symbol [ _selectedItem ? 90 8 21 ];
         putv self :_selectedItem %tmp.1;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 89 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_8_89_68_if_stmt:
-        symbol [ _selectedItem %tmp.3 89 12 25 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 91 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_91_8_91_68_if_stmt:
+        symbol [ _selectedItem %tmp.3 91 12 25 ];
         %tmp.3 = getv ? :_selectedItem;
         %tmp.4 = 0;
         %tmp.5 = lt %tmp.3 %tmp.4;
-        bf %tmp.5 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_8_89_68_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_8_89_68_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_31_89_68_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 89 33 ]
-        symbol [ SETTING_COUNT %tmp.7 89 49 62 ];
+        bf %tmp.5 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_91_8_91_68_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_91_8_91_68_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_91_31_91_68_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 91 33 ]
+        symbol [ SETTING_COUNT %tmp.7 91 49 62 ];
         %tmp.7 = getv ? :SETTING_COUNT;
         %tmp.8 = 1;
         %tmp.9 = sub %tmp.7 %tmp.8;
-        symbol [ _selectedItem ? 89 33 46 ];
+        symbol [ _selectedItem ? 91 33 46 ];
         putv self :_selectedItem %tmp.9;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_31_89_68_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_8_89_68_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_8_89_68_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 90 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_90_8_90_65_if_stmt:
-        symbol [ _selectedItem %tmp.11 90 12 25 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_91_31_91_68_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_91_8_91_68_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_91_8_91_68_if_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 92 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_92_8_92_65_if_stmt:
+        symbol [ _selectedItem %tmp.11 92 12 25 ];
         %tmp.11 = getv ? :_selectedItem;
-        symbol [ SETTING_COUNT %tmp.13 90 29 42 ];
+        symbol [ SETTING_COUNT %tmp.13 92 29 42 ];
         %tmp.13 = getv ? :SETTING_COUNT;
         %tmp.14 = gte %tmp.11 %tmp.13;
-        bf %tmp.14 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_90_8_90_65_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_90_8_90_65_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_90_44_90_65_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 90 46 ]
+        bf %tmp.14 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_92_8_92_65_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_92_8_92_65_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_92_44_92_65_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 92 46 ]
         %tmp.15 = 0;
-        symbol [ _selectedItem ? 90 46 59 ];
+        symbol [ _selectedItem ? 92 46 59 ];
         putv self :_selectedItem %tmp.15;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_90_44_90_65_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_90_8_90_65_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_90_8_90_65_if_end:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_87_50_91_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_92_44_92_65_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_92_8_92_65_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_92_8_92_65_if_end:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_89_50_93_4_stop:
     }
 }
-[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 94; @symbol_classdef = [SettingsDelegate,94,6,22]; @symbol_extends<0> = [WatchUi,94,31,38]; @symbol_extends<1> = [BehaviorDelegate,94,39,55]; ]
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 96; @symbol_classdef = [SettingsDelegate,96,6,22]; @symbol_extends<0> = [WatchUi,96,31,38]; @symbol_extends<1> = [BehaviorDelegate,96,39,55]; ]
 class SettingsDelegate extends WatchUi.BehaviorDelegate {
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 94; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 96; ]
     <init> {
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 94; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 96; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 96; @position = 16; @symbol_vardef = [_view,96,16,21]; @symbol_type<0> = [SettingsView,96,25,37]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 98; @position = 16; @symbol_vardef = [_view,98,16,21]; @symbol_type<0> = [SettingsView,98,25,37]; ]
     private
     var _view as SettingsView;
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 97; @position = 16; @symbol_vardef = [_ctrl,97,16,21]; @symbol_type<0> = [MatchController,97,25,40]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 99; @position = 16; @symbol_vardef = [_ctrl,99,16,21]; @symbol_type<0> = [MatchController,99,25,40]; ]
     private
     var _ctrl as MatchController;
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 99; @symbol_functiondef = [initialize,99,13,23]; @symbol_param<0> = [view,99,24,28]; @symbol_param<0>_type<0> = [SettingsView,99,32,44]; @symbol_param<1> = [ctrl,99,46,50]; @symbol_param<1>_type<0> = [MatchController,99,54,69]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 101; @symbol_functiondef = [initialize,101,13,23]; @symbol_param<0> = [view,101,24,28]; @symbol_param<0>_type<0> = [SettingsView,101,32,44]; @symbol_param<1> = [ctrl,101,46,50]; @symbol_param<1>_type<0> = [MatchController,101,54,69]; ]
     function initialize(view as SettingsView, ctrl as MatchController) as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_99_71_103_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 100 8 ]
-        symbol [ BehaviorDelegate %tmp.2 100 8 24 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_101_71_105_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 102 8 ]
+        symbol [ BehaviorDelegate %tmp.2 102 8 24 ];
         %tmp.2 = getv ? :BehaviorDelegate;
-        symbol [ initialize %tmp.3 100 25 35 ];
+        symbol [ initialize %tmp.3 102 25 35 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 101 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 103 8 ]
         %tmp.4 = lgetv %view;
-        symbol [ view %tmp.4 101 16 20 ];
-        symbol [ _view ? 101 8 13 ];
+        symbol [ view %tmp.4 103 16 20 ];
+        symbol [ _view ? 103 8 13 ];
         putv self :_view %tmp.4;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 102 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 104 8 ]
         %tmp.5 = lgetv %ctrl;
-        symbol [ ctrl %tmp.5 102 16 20 ];
-        symbol [ _ctrl ? 102 8 13 ];
+        symbol [ ctrl %tmp.5 104 16 20 ];
+        symbol [ _ctrl ? 104 8 13 ];
         putv self :_ctrl %tmp.5;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_99_71_103_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_101_71_105_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 106; @symbol_functiondef = [onPreviousPage,106,13,27]; @symbol_return<0> = [Boolean,106,33,40]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 108; @symbol_functiondef = [onPreviousPage,108,13,27]; @symbol_return<0> = [Boolean,108,33,40]; ]
     function onPreviousPage() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_106_41_110_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 107 8 ]
-        symbol [ _view %tmp.2 107 8 13 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_108_41_112_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 109 8 ]
+        symbol [ _view %tmp.2 109 8 13 ];
         %tmp.2 = getv ? :_view;
-        symbol [ setSelectedItem %tmp.3 107 14 29 ];
+        symbol [ setSelectedItem %tmp.3 109 14 29 ];
         %tmp.3 = getv function %tmp.2 :setSelectedItem;
-        symbol [ _view %tmp.5 107 30 35 ];
+        symbol [ _view %tmp.5 109 30 35 ];
         %tmp.5 = getv ? :_view;
-        symbol [ getSelectedItem %tmp.6 107 36 51 ];
+        symbol [ getSelectedItem %tmp.6 109 36 51 ];
         %tmp.6 = getv function %tmp.5 :getSelectedItem;
         %tmp.7 = invoke %tmp.5 %tmp.6();
         %tmp.8 = 1;
         %tmp.9 = sub %tmp.7 %tmp.8;
         invoke %tmp.2 %tmp.3(%tmp.9);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 108 8 ]
-        symbol [ WatchUi %tmp.10 108 8 15 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 110 8 ]
+        symbol [ WatchUi %tmp.10 110 8 15 ];
         %tmp.10 = getm $.Toybox.WatchUi;
-        symbol [ requestUpdate %tmp.11 108 16 29 ];
+        symbol [ requestUpdate %tmp.11 110 16 29 ];
         %tmp.11 = getv function %tmp.10 :requestUpdate;
         invoke %tmp.10 %tmp.11();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 109 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 111 8 ]
         %tmp.12 = true;
         ret %tmp.12;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_106_41_110_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_108_41_112_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 113; @symbol_functiondef = [onNextPage,113,13,23]; @symbol_return<0> = [Boolean,113,29,36]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 115; @symbol_functiondef = [onNextPage,115,13,23]; @symbol_return<0> = [Boolean,115,29,36]; ]
     function onNextPage() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_113_37_117_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 114 8 ]
-        symbol [ _view %tmp.2 114 8 13 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_115_37_119_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 116 8 ]
+        symbol [ _view %tmp.2 116 8 13 ];
         %tmp.2 = getv ? :_view;
-        symbol [ setSelectedItem %tmp.3 114 14 29 ];
+        symbol [ setSelectedItem %tmp.3 116 14 29 ];
         %tmp.3 = getv function %tmp.2 :setSelectedItem;
-        symbol [ _view %tmp.5 114 30 35 ];
+        symbol [ _view %tmp.5 116 30 35 ];
         %tmp.5 = getv ? :_view;
-        symbol [ getSelectedItem %tmp.6 114 36 51 ];
+        symbol [ getSelectedItem %tmp.6 116 36 51 ];
         %tmp.6 = getv function %tmp.5 :getSelectedItem;
         %tmp.7 = invoke %tmp.5 %tmp.6();
         %tmp.8 = 1;
         %tmp.9 = add %tmp.7 %tmp.8;
         invoke %tmp.2 %tmp.3(%tmp.9);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 115 8 ]
-        symbol [ WatchUi %tmp.10 115 8 15 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 117 8 ]
+        symbol [ WatchUi %tmp.10 117 8 15 ];
         %tmp.10 = getm $.Toybox.WatchUi;
-        symbol [ requestUpdate %tmp.11 115 16 29 ];
+        symbol [ requestUpdate %tmp.11 117 16 29 ];
         %tmp.11 = getv function %tmp.10 :requestUpdate;
         invoke %tmp.10 %tmp.11();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 116 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 118 8 ]
         %tmp.12 = true;
         ret %tmp.12;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_113_37_117_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_115_37_119_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 120; @symbol_functiondef = [onSelect,120,13,21]; @symbol_return<0> = [Boolean,120,27,34]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 122; @symbol_functiondef = [onSelect,122,13,21]; @symbol_return<0> = [Boolean,122,27,34]; ]
     function onSelect() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_120_35_161_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 121 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_120_35_161_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_120_35_161_4_stop" ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_122_35_166_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 123 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_122_35_166_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_122_35_166_4_stop" ]
         %item.1 = local;
-        symbol [ item %item.1 121 12 16 ];
-        symbol [ _view %tmp.2 121 19 24 ];
+        symbol [ item %item.1 123 12 16 ];
+        symbol [ _view %tmp.2 123 19 24 ];
         %tmp.2 = getv ? :_view;
-        symbol [ getSelectedItem %tmp.3 121 25 40 ];
+        symbol [ getSelectedItem %tmp.3 123 25 40 ];
         %tmp.3 = getv function %tmp.2 :getSelectedItem;
         %tmp.4 = invoke %tmp.2 %tmp.3();
         lputv %item.1 %tmp.4;
-        symbol [ item %item.1 121 12 16 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 122 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_120_35_161_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_120_35_161_4_stop" ]
+        symbol [ item %item.1 123 12 16 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 124 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_122_35_166_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_122_35_166_4_stop" ]
         %cfg.2 = local;
-        symbol [ cfg %cfg.2 122 12 15 ];
-        symbol [ _ctrl %tmp.6 122 19 24 ];
+        symbol [ cfg %cfg.2 124 12 15 ];
+        symbol [ _ctrl %tmp.6 124 19 24 ];
         %tmp.6 = getv ? :_ctrl;
-        symbol [ config %tmp.7 122 25 31 ];
+        symbol [ config %tmp.7 124 25 31 ];
         %tmp.7 = getv %tmp.6 :config;
         lputv %cfg.2 %tmp.7;
-        symbol [ cfg %cfg.2 122 12 15 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 124 8 ]
+        symbol [ cfg %cfg.2 124 12 15 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 126 8 ]
         %tmp.8 = lgetv %item.1;
-        symbol [ item %tmp.8 124 16 20 ];
+        symbol [ item %tmp.8 126 16 20 ];
         push %tmp.8;
-        switch %tmp.8 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtBegin:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 125 12 ]
+        switch %tmp.8 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtBegin:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 127 12 ]
         %tmp.9 = dup %tmp.8;
-        symbol [ SETTING_MAX_SETS %tmp.11 125 17 33 ];
+        symbol [ SETTING_MAX_SETS %tmp.11 127 17 33 ];
         %tmp.11 = getv ? :SETTING_MAX_SETS;
         %tmp.12 = getv function %tmp.9 :equals;
         %tmp.13 = invoke %tmp.9 %tmp.12 (%tmp.11);
-        bt %tmp.13 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_125_12_127_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 128 12 ]
+        bt %tmp.13 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_127_12_129_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 130 12 ]
         %tmp.14 = dup %tmp.8;
-        symbol [ SETTING_POINTS_TO_WIN %tmp.16 128 17 38 ];
+        symbol [ SETTING_POINTS_TO_WIN %tmp.16 130 17 38 ];
         %tmp.16 = getv ? :SETTING_POINTS_TO_WIN;
         %tmp.17 = getv function %tmp.14 :equals;
         %tmp.18 = invoke %tmp.14 %tmp.17 (%tmp.16);
-        bt %tmp.18 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_128_12_130_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 131 12 ]
+        bt %tmp.18 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_130_12_132_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 133 12 ]
         %tmp.19 = dup %tmp.8;
-        symbol [ SETTING_LAST_SET_POINTS %tmp.21 131 17 40 ];
+        symbol [ SETTING_LAST_SET_POINTS %tmp.21 133 17 40 ];
         %tmp.21 = getv ? :SETTING_LAST_SET_POINTS;
         %tmp.22 = getv function %tmp.19 :equals;
         %tmp.23 = invoke %tmp.19 %tmp.22 (%tmp.21);
-        bt %tmp.23 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_131_12_133_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 134 12 ]
+        bt %tmp.23 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_133_12_135_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 136 12 ]
         %tmp.24 = dup %tmp.8;
-        symbol [ SETTING_WIN_BY_TWO %tmp.26 134 17 35 ];
+        symbol [ SETTING_WIN_BY_TWO %tmp.26 136 17 35 ];
         %tmp.26 = getv ? :SETTING_WIN_BY_TWO;
         %tmp.27 = getv function %tmp.24 :equals;
         %tmp.28 = invoke %tmp.24 %tmp.27 (%tmp.26);
-        bt %tmp.28 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_134_12_136_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 137 12 ]
+        bt %tmp.28 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_136_12_138_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 139 12 ]
         %tmp.29 = dup %tmp.8;
-        symbol [ SETTING_CHANGE_SIDE_EVR %tmp.31 137 17 40 ];
+        symbol [ SETTING_CHANGE_SIDE_EVR %tmp.31 139 17 40 ];
         %tmp.31 = getv ? :SETTING_CHANGE_SIDE_EVR;
         %tmp.32 = getv function %tmp.29 :equals;
         %tmp.33 = invoke %tmp.29 %tmp.32 (%tmp.31);
-        bt %tmp.33 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_137_12_139_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 140 12 ]
+        bt %tmp.33 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_139_12_141_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 142 12 ]
         %tmp.34 = dup %tmp.8;
-        symbol [ SETTING_CHANGE_SIDE_SET %tmp.36 140 17 40 ];
-        %tmp.36 = getv ? :SETTING_CHANGE_SIDE_SET;
+        symbol [ SETTING_CHANGE_SIDE_TIE %tmp.36 142 17 40 ];
+        %tmp.36 = getv ? :SETTING_CHANGE_SIDE_TIE;
         %tmp.37 = getv function %tmp.34 :equals;
         %tmp.38 = invoke %tmp.34 %tmp.37 (%tmp.36);
-        bt %tmp.38 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_140_12_142_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 143 12 ]
+        bt %tmp.38 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_142_12_144_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 145 12 ]
         %tmp.39 = dup %tmp.8;
-        symbol [ SETTING_FIRST_SERVE %tmp.41 143 17 36 ];
-        %tmp.41 = getv ? :SETTING_FIRST_SERVE;
+        symbol [ SETTING_CHANGE_SIDE_SET %tmp.41 145 17 40 ];
+        %tmp.41 = getv ? :SETTING_CHANGE_SIDE_SET;
         %tmp.42 = getv function %tmp.39 :equals;
         %tmp.43 = invoke %tmp.39 %tmp.42 (%tmp.41);
-        bt %tmp.43 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_143_12_148_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 149 12 ]
+        bt %tmp.43 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_12_147_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 148 12 ]
         %tmp.44 = dup %tmp.8;
-        symbol [ SETTING_FIRST_SERVER_A %tmp.46 149 17 39 ];
-        %tmp.46 = getv ? :SETTING_FIRST_SERVER_A;
+        symbol [ SETTING_FIRST_SERVE %tmp.46 148 17 36 ];
+        %tmp.46 = getv ? :SETTING_FIRST_SERVE;
         %tmp.47 = getv function %tmp.44 :equals;
         %tmp.48 = invoke %tmp.44 %tmp.47 (%tmp.46);
-        bt %tmp.48 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_12_151_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 152 12 ]
+        bt %tmp.48 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_148_12_153_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 154 12 ]
         %tmp.49 = dup %tmp.8;
-        symbol [ SETTING_FIRST_SERVER_B %tmp.51 152 17 39 ];
-        %tmp.51 = getv ? :SETTING_FIRST_SERVER_B;
+        symbol [ SETTING_FIRST_SERVER_A %tmp.51 154 17 39 ];
+        %tmp.51 = getv ? :SETTING_FIRST_SERVER_A;
         %tmp.52 = getv function %tmp.49 :equals;
         %tmp.53 = invoke %tmp.49 %tmp.52 (%tmp.51);
-        bt %tmp.53 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_152_12_154_21_switchCase;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 155 12 ]
+        bt %tmp.53 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_154_12_156_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 157 12 ]
         %tmp.54 = dup %tmp.8;
-        symbol [ SETTING_START_MATCH %tmp.56 155 17 36 ];
-        %tmp.56 = getv ? :SETTING_START_MATCH;
+        symbol [ SETTING_FIRST_SERVER_B %tmp.56 157 17 39 ];
+        %tmp.56 = getv ? :SETTING_FIRST_SERVER_B;
         %tmp.57 = getv function %tmp.54 :equals;
         %tmp.58 = invoke %tmp.54 %tmp.57 (%tmp.56);
-        bt %tmp.58 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_12_157_27_switchCase;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtDefault:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_defaultCodeBegin;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_125_12_127_21_switchCase:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 126 16 ]
-        %tmp.59 = lgetv %cfg.2;
-        symbol [ cfg %tmp.59 126 16 19 ];
-        %tmp.60 = self;
-        symbol [ _cycle %tmp.61 126 30 36 ];
-        %tmp.61 = getv function %tmp.60 :_cycle;
-        %tmp.62 = lgetv %cfg.2;
-        symbol [ cfg %tmp.62 126 37 40 ];
-        symbol [ maxSets %tmp.63 126 41 48 ];
-        %tmp.63 = getv %tmp.62 :maxSets;
-        %tmp.64 = newa 3;
-        %tmp.65 = 1;
-        %tmp.66 = dup %tmp.64;
-        %tmp.67 = aputv %tmp.66 0 %tmp.65;
-        %tmp.68 = 3;
-        %tmp.69 = dup %tmp.67;
-        %tmp.70 = aputv %tmp.69 1 %tmp.68;
-        %tmp.71 = 5;
-        %tmp.72 = dup %tmp.70;
-        %tmp.73 = aputv %tmp.72 2 %tmp.71;
-        %tmp.74 = invoke %tmp.60 %tmp.61(%tmp.63, %tmp.73);
-        symbol [ maxSets ? 126 20 27 ];
-        putv %tmp.59 :maxSets %tmp.74;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 127 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_128_12_130_21_switchCase:
+        bt %tmp.58 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_157_12_159_21_switchCase;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 160 12 ]
+        %tmp.59 = dup %tmp.8;
+        symbol [ SETTING_START_MATCH %tmp.61 160 17 36 ];
+        %tmp.61 = getv ? :SETTING_START_MATCH;
+        %tmp.62 = getv function %tmp.59 :equals;
+        %tmp.63 = invoke %tmp.59 %tmp.62 (%tmp.61);
+        bt %tmp.63 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_160_12_162_27_switchCase;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtDefault:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_defaultCodeBegin;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_127_12_129_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 128 16 ]
+        %tmp.64 = lgetv %cfg.2;
+        symbol [ cfg %tmp.64 128 16 19 ];
+        %tmp.65 = self;
+        symbol [ _cycle %tmp.66 128 30 36 ];
+        %tmp.66 = getv function %tmp.65 :_cycle;
+        %tmp.67 = lgetv %cfg.2;
+        symbol [ cfg %tmp.67 128 37 40 ];
+        symbol [ maxSets %tmp.68 128 41 48 ];
+        %tmp.68 = getv %tmp.67 :maxSets;
+        %tmp.69 = newa 3;
+        %tmp.70 = 1;
+        %tmp.71 = dup %tmp.69;
+        %tmp.72 = aputv %tmp.71 0 %tmp.70;
+        %tmp.73 = 3;
+        %tmp.74 = dup %tmp.72;
+        %tmp.75 = aputv %tmp.74 1 %tmp.73;
+        %tmp.76 = 5;
+        %tmp.77 = dup %tmp.75;
+        %tmp.78 = aputv %tmp.77 2 %tmp.76;
+        %tmp.79 = invoke %tmp.65 %tmp.66(%tmp.68, %tmp.78);
+        symbol [ maxSets ? 128 20 27 ];
+        putv %tmp.64 :maxSets %tmp.79;
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 129 16 ]
-        %tmp.75 = lgetv %cfg.2;
-        symbol [ cfg %tmp.75 129 16 19 ];
-        %tmp.76 = self;
-        symbol [ _cycleNum %tmp.77 129 34 43 ];
-        %tmp.77 = getv function %tmp.76 :_cycleNum;
-        %tmp.78 = lgetv %cfg.2;
-        symbol [ cfg %tmp.78 129 44 47 ];
-        symbol [ pointsToWin %tmp.79 129 48 59 ];
-        %tmp.79 = getv %tmp.78 :pointsToWin;
-        %tmp.80 = 15;
-        %tmp.81 = 25;
-        %tmp.82 = 1;
-        %tmp.83 = invoke %tmp.76 %tmp.77(%tmp.79, %tmp.80, %tmp.81, %tmp.82);
-        symbol [ pointsToWin ? 129 20 31 ];
-        putv %tmp.75 :pointsToWin %tmp.83;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 130 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_131_12_133_21_switchCase:
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_130_12_132_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 131 16 ]
+        %tmp.80 = lgetv %cfg.2;
+        symbol [ cfg %tmp.80 131 16 19 ];
+        %tmp.81 = self;
+        symbol [ _cycleNum %tmp.82 131 34 43 ];
+        %tmp.82 = getv function %tmp.81 :_cycleNum;
+        %tmp.83 = lgetv %cfg.2;
+        symbol [ cfg %tmp.83 131 44 47 ];
+        symbol [ pointsToWin %tmp.84 131 48 59 ];
+        %tmp.84 = getv %tmp.83 :pointsToWin;
+        %tmp.85 = 15;
+        %tmp.86 = 25;
+        %tmp.87 = 1;
+        %tmp.88 = invoke %tmp.81 %tmp.82(%tmp.84, %tmp.85, %tmp.86, %tmp.87);
+        symbol [ pointsToWin ? 131 20 31 ];
+        putv %tmp.80 :pointsToWin %tmp.88;
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 132 16 ]
-        %tmp.84 = lgetv %cfg.2;
-        symbol [ cfg %tmp.84 132 16 19 ];
-        %tmp.85 = self;
-        symbol [ _cycleNum %tmp.86 132 36 45 ];
-        %tmp.86 = getv function %tmp.85 :_cycleNum;
-        %tmp.87 = lgetv %cfg.2;
-        symbol [ cfg %tmp.87 132 46 49 ];
-        symbol [ lastSetPoints %tmp.88 132 50 63 ];
-        %tmp.88 = getv %tmp.87 :lastSetPoints;
-        %tmp.89 = 11;
-        %tmp.90 = 21;
-        %tmp.91 = 1;
-        %tmp.92 = invoke %tmp.85 %tmp.86(%tmp.88, %tmp.89, %tmp.90, %tmp.91);
-        symbol [ lastSetPoints ? 132 20 33 ];
-        putv %tmp.84 :lastSetPoints %tmp.92;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 133 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_134_12_136_21_switchCase:
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_133_12_135_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 134 16 ]
+        %tmp.89 = lgetv %cfg.2;
+        symbol [ cfg %tmp.89 134 16 19 ];
+        %tmp.90 = self;
+        symbol [ _cycleNum %tmp.91 134 36 45 ];
+        %tmp.91 = getv function %tmp.90 :_cycleNum;
+        %tmp.92 = lgetv %cfg.2;
+        symbol [ cfg %tmp.92 134 46 49 ];
+        symbol [ lastSetPoints %tmp.93 134 50 63 ];
+        %tmp.93 = getv %tmp.92 :lastSetPoints;
+        %tmp.94 = 11;
+        %tmp.95 = 21;
+        %tmp.96 = 1;
+        %tmp.97 = invoke %tmp.90 %tmp.91(%tmp.93, %tmp.94, %tmp.95, %tmp.96);
+        symbol [ lastSetPoints ? 134 20 33 ];
+        putv %tmp.89 :lastSetPoints %tmp.97;
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 135 16 ]
-        %tmp.93 = lgetv %cfg.2;
-        symbol [ cfg %tmp.93 135 16 19 ];
-        %tmp.94 = lgetv %cfg.2;
-        symbol [ cfg %tmp.94 135 36 39 ];
-        symbol [ mustWinByTwo %tmp.95 135 40 52 ];
-        %tmp.95 = getv %tmp.94 :mustWinByTwo;
-        %tmp.96 = not %tmp.95;
-        symbol [ mustWinByTwo ? 135 20 32 ];
-        putv %tmp.93 :mustWinByTwo %tmp.96;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 136 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_137_12_139_21_switchCase:
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_136_12_138_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 137 16 ]
+        %tmp.98 = lgetv %cfg.2;
+        symbol [ cfg %tmp.98 137 16 19 ];
+        %tmp.99 = lgetv %cfg.2;
+        symbol [ cfg %tmp.99 137 36 39 ];
+        symbol [ mustWinByTwo %tmp.100 137 40 52 ];
+        %tmp.100 = getv %tmp.99 :mustWinByTwo;
+        %tmp.101 = not %tmp.100;
+        symbol [ mustWinByTwo ? 137 20 32 ];
+        putv %tmp.98 :mustWinByTwo %tmp.101;
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 138 16 ]
-        %tmp.97 = lgetv %cfg.2;
-        symbol [ cfg %tmp.97 138 16 19 ];
-        %tmp.98 = self;
-        symbol [ _cycleNum %tmp.99 138 38 47 ];
-        %tmp.99 = getv function %tmp.98 :_cycleNum;
-        %tmp.100 = lgetv %cfg.2;
-        symbol [ cfg %tmp.100 138 48 51 ];
-        symbol [ changeSideEvery %tmp.101 138 52 67 ];
-        %tmp.101 = getv %tmp.100 :changeSideEvery;
-        %tmp.102 = 0;
-        %tmp.103 = 15;
-        %tmp.104 = 1;
-        %tmp.105 = invoke %tmp.98 %tmp.99(%tmp.101, %tmp.102, %tmp.103, %tmp.104);
-        symbol [ changeSideEvery ? 138 20 35 ];
-        putv %tmp.97 :changeSideEvery %tmp.105;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 139 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_140_12_142_21_switchCase:
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_139_12_141_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 140 16 ]
+        %tmp.102 = lgetv %cfg.2;
+        symbol [ cfg %tmp.102 140 16 19 ];
+        %tmp.103 = self;
+        symbol [ _cycleNum %tmp.104 140 38 47 ];
+        %tmp.104 = getv function %tmp.103 :_cycleNum;
+        %tmp.105 = lgetv %cfg.2;
+        symbol [ cfg %tmp.105 140 48 51 ];
+        symbol [ changeSideEvery %tmp.106 140 52 67 ];
+        %tmp.106 = getv %tmp.105 :changeSideEvery;
+        %tmp.107 = 0;
+        %tmp.108 = 15;
+        %tmp.109 = 1;
+        %tmp.110 = invoke %tmp.103 %tmp.104(%tmp.106, %tmp.107, %tmp.108, %tmp.109);
+        symbol [ changeSideEvery ? 140 20 35 ];
+        putv %tmp.102 :changeSideEvery %tmp.110;
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 141 16 ]
-        %tmp.106 = lgetv %cfg.2;
-        symbol [ cfg %tmp.106 141 16 19 ];
-        %tmp.107 = lgetv %cfg.2;
-        symbol [ cfg %tmp.107 141 41 44 ];
-        symbol [ changeSideEachSet %tmp.108 141 45 62 ];
-        %tmp.108 = getv %tmp.107 :changeSideEachSet;
-        %tmp.109 = not %tmp.108;
-        symbol [ changeSideEachSet ? 141 20 37 ];
-        putv %tmp.106 :changeSideEachSet %tmp.109;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 142 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_143_12_148_21_switchCase:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 144 16 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_144_16_147_16_if_stmt:
-        %tmp.110 = lgetv %cfg.2;
-        symbol [ cfg %tmp.110 144 20 23 ];
-        %tmp.112 = const :firstServeTeam;
-        symbol [ firstServeTeam %tmp.112 144 29 43 const ];
-        %tmp.113 = canhazplz %tmp.110 %tmp.112;
-        bf %tmp.113 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_144_16_147_16_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_144_16_147_16_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_144_45_147_16_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 145 20 ]
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_142_12_144_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 143 16 ]
+        %tmp.111 = lgetv %cfg.2;
+        symbol [ cfg %tmp.111 143 16 19 ];
+        %tmp.112 = self;
+        symbol [ _cycleNum %tmp.113 143 46 55 ];
+        %tmp.113 = getv function %tmp.112 :_cycleNum;
         %tmp.114 = lgetv %cfg.2;
-        symbol [ cfg %tmp.114 145 20 23 ];
-        %tmp.115 = as %tmp.114 { (interface { var firstServeTeam; }) };
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_begin:
-        %tmp.116 = lgetv %cfg.2;
-        symbol [ cfg %tmp.116 145 42 45 ];
-        %tmp.117 = as %tmp.116 { (interface { var firstServeTeam; }) };
-        symbol [ firstServeTeam %tmp.118 145 46 60 ];
-        %tmp.118 = getv %tmp.117 :firstServeTeam;
-        %tmp.119 = 1;
-        %tmp.120 = eq %tmp.118 %tmp.119;
-        bf %tmp.120 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_else_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_true:
-        %tmp.121 = 2;
-        push %tmp.121;
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_else_false:
-        %tmp.122 = 1;
-        push %tmp.122;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_end:
-        %tmp.123 = phi [%tmp.120 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_begin] [%tmp.121 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_true] [%tmp.122 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_else_false] [%tmp.123 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_41_145_73_end];
-        symbol [ firstServeTeam ? 145 24 38 ];
-        putv %tmp.115 :firstServeTeam %tmp.123;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 146 20 ]
-        symbol [ _ctrl %tmp.124 146 20 25 ];
-        %tmp.124 = getv self :_ctrl;
-        %tmp.125 = lgetv %cfg.2;
-        symbol [ cfg %tmp.125 146 38 41 ];
-        %tmp.126 = as %tmp.125 { (interface { var firstServeTeam; }) };
-        symbol [ firstServeTeam %tmp.127 146 42 56 ];
-        %tmp.127 = getv %tmp.126 :firstServeTeam;
-        symbol [ serveTeam ? 146 26 35 ];
-        putv %tmp.124 :serveTeam %tmp.127;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_144_45_147_16_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_144_16_147_16_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_144_16_147_16_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 148 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_12_151_21_switchCase:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 150 16 ]
+        symbol [ cfg %tmp.114 143 56 59 ];
+        symbol [ changeSideEveryTiebreak %tmp.115 143 60 83 ];
+        %tmp.115 = getv %tmp.114 :changeSideEveryTiebreak;
+        %tmp.116 = 0;
+        %tmp.117 = 15;
+        %tmp.118 = 1;
+        %tmp.119 = invoke %tmp.112 %tmp.113(%tmp.115, %tmp.116, %tmp.117, %tmp.118);
+        symbol [ changeSideEveryTiebreak ? 143 20 43 ];
+        putv %tmp.111 :changeSideEveryTiebreak %tmp.119;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 144 16 ]
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_145_12_147_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 146 16 ]
+        %tmp.120 = lgetv %cfg.2;
+        symbol [ cfg %tmp.120 146 16 19 ];
+        %tmp.121 = lgetv %cfg.2;
+        symbol [ cfg %tmp.121 146 41 44 ];
+        symbol [ changeSideEachSet %tmp.122 146 45 62 ];
+        %tmp.122 = getv %tmp.121 :changeSideEachSet;
+        %tmp.123 = not %tmp.122;
+        symbol [ changeSideEachSet ? 146 20 37 ];
+        putv %tmp.120 :changeSideEachSet %tmp.123;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 147 16 ]
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_148_12_153_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 149 16 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_16_152_16_if_stmt:
+        %tmp.124 = lgetv %cfg.2;
+        symbol [ cfg %tmp.124 149 20 23 ];
+        %tmp.126 = const :firstServeTeam;
+        symbol [ firstServeTeam %tmp.126 149 29 43 const ];
+        %tmp.127 = canhazplz %tmp.124 %tmp.126;
+        bf %tmp.127 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_16_152_16_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_16_152_16_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_45_152_16_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 150 20 ]
         %tmp.128 = lgetv %cfg.2;
-        symbol [ cfg %tmp.128 150 16 19 ];
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_begin:
-        %tmp.129 = lgetv %cfg.2;
-        symbol [ cfg %tmp.129 150 36 39 ];
-        symbol [ firstServerA %tmp.130 150 40 52 ];
-        %tmp.130 = getv %tmp.129 :firstServerA;
-        %tmp.131 = 1;
-        %tmp.132 = eq %tmp.130 %tmp.131;
-        bf %tmp.132 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_else_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_true:
-        %tmp.133 = 2;
-        push %tmp.133;
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_else_false:
-        %tmp.134 = 1;
-        push %tmp.134;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_end:
-        %tmp.135 = phi [%tmp.132 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_begin] [%tmp.133 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_true] [%tmp.134 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_else_false] [%tmp.135 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_35_150_65_end];
-        symbol [ firstServerA ? 150 20 32 ];
-        putv %tmp.128 :firstServerA %tmp.135;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 151 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_152_12_154_21_switchCase:
+        symbol [ cfg %tmp.128 150 20 23 ];
+        %tmp.129 = as %tmp.128 { (interface { var firstServeTeam; }) };
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_begin:
+        %tmp.130 = lgetv %cfg.2;
+        symbol [ cfg %tmp.130 150 42 45 ];
+        %tmp.131 = as %tmp.130 { (interface { var firstServeTeam; }) };
+        symbol [ firstServeTeam %tmp.132 150 46 60 ];
+        %tmp.132 = getv %tmp.131 :firstServeTeam;
+        %tmp.133 = 1;
+        %tmp.134 = eq %tmp.132 %tmp.133;
+        bf %tmp.134 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_true:
+        %tmp.135 = 2;
+        push %tmp.135;
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_else_false:
+        %tmp.136 = 1;
+        push %tmp.136;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_end:
+        %tmp.137 = phi [%tmp.134 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_begin] [%tmp.135 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_true] [%tmp.136 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_else_false] [%tmp.137 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_150_41_150_73_end];
+        symbol [ firstServeTeam ? 150 24 38 ];
+        putv %tmp.129 :firstServeTeam %tmp.137;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 151 20 ]
+        symbol [ _ctrl %tmp.138 151 20 25 ];
+        %tmp.138 = getv self :_ctrl;
+        %tmp.139 = lgetv %cfg.2;
+        symbol [ cfg %tmp.139 151 38 41 ];
+        %tmp.140 = as %tmp.139 { (interface { var firstServeTeam; }) };
+        symbol [ firstServeTeam %tmp.141 151 42 56 ];
+        %tmp.141 = getv %tmp.140 :firstServeTeam;
+        symbol [ serveTeam ? 151 26 35 ];
+        putv %tmp.138 :serveTeam %tmp.141;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_45_152_16_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_16_152_16_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_149_16_152_16_if_end:
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 153 16 ]
-        %tmp.136 = lgetv %cfg.2;
-        symbol [ cfg %tmp.136 153 16 19 ];
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_begin:
-        %tmp.137 = lgetv %cfg.2;
-        symbol [ cfg %tmp.137 153 36 39 ];
-        symbol [ firstServerB %tmp.138 153 40 52 ];
-        %tmp.138 = getv %tmp.137 :firstServerB;
-        %tmp.139 = 1;
-        %tmp.140 = eq %tmp.138 %tmp.139;
-        bf %tmp.140 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_else_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_true:
-        %tmp.141 = 2;
-        push %tmp.141;
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_else_false:
-        %tmp.142 = 1;
-        push %tmp.142;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_end:
-        %tmp.143 = phi [%tmp.140 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_begin] [%tmp.141 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_true] [%tmp.142 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_else_false] [%tmp.143 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_153_35_153_65_end];
-        symbol [ firstServerB ? 153 20 32 ];
-        putv %tmp.136 :firstServerB %tmp.143;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 154 16 ]
-        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_12_157_27_switchCase:
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_154_12_156_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 155 16 ]
+        %tmp.142 = lgetv %cfg.2;
+        symbol [ cfg %tmp.142 155 16 19 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_begin:
+        %tmp.143 = lgetv %cfg.2;
+        symbol [ cfg %tmp.143 155 36 39 ];
+        symbol [ firstServerA %tmp.144 155 40 52 ];
+        %tmp.144 = getv %tmp.143 :firstServerA;
+        %tmp.145 = 1;
+        %tmp.146 = eq %tmp.144 %tmp.145;
+        bf %tmp.146 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_true:
+        %tmp.147 = 2;
+        push %tmp.147;
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_else_false:
+        %tmp.148 = 1;
+        push %tmp.148;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_end:
+        %tmp.149 = phi [%tmp.146 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_begin] [%tmp.147 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_true] [%tmp.148 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_else_false] [%tmp.149 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_155_35_155_65_end];
+        symbol [ firstServerA ? 155 20 32 ];
+        putv %tmp.142 :firstServerA %tmp.149;
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 156 16 ]
-        %tmp.144 = self;
-        symbol [ _startMatch %tmp.145 156 16 27 ];
-        %tmp.145 = getv function %tmp.144 :_startMatch;
-        invoke %tmp.144 %tmp.145();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 157 16 ]
-        %tmp.146 = true;
-        ret %tmp.146;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_defaultCodeBegin:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_124_8_158_8_switchStmtEnd:
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_157_12_159_21_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 158 16 ]
+        %tmp.150 = lgetv %cfg.2;
+        symbol [ cfg %tmp.150 158 16 19 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_begin:
+        %tmp.151 = lgetv %cfg.2;
+        symbol [ cfg %tmp.151 158 36 39 ];
+        symbol [ firstServerB %tmp.152 158 40 52 ];
+        %tmp.152 = getv %tmp.151 :firstServerB;
+        %tmp.153 = 1;
+        %tmp.154 = eq %tmp.152 %tmp.153;
+        bf %tmp.154 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_else_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_true:
+        %tmp.155 = 2;
+        push %tmp.155;
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_else_false:
+        %tmp.156 = 1;
+        push %tmp.156;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_end:
+        %tmp.157 = phi [%tmp.154 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_begin] [%tmp.155 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_true] [%tmp.156 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_else_false] [%tmp.157 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_158_35_158_65_end];
+        symbol [ firstServerB ? 158 20 32 ];
+        putv %tmp.150 :firstServerB %tmp.157;
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 159 16 ]
+        goto break @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_160_12_162_27_switchCase:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 161 16 ]
+        %tmp.158 = self;
+        symbol [ _startMatch %tmp.159 161 16 27 ];
+        %tmp.159 = getv function %tmp.158 :_startMatch;
+        invoke %tmp.158 %tmp.159();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 162 16 ]
+        %tmp.160 = true;
+        ret %tmp.160;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_defaultCodeBegin:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_126_8_163_8_switchStmtEnd:
         pop;
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 159 8 ]
-        symbol [ WatchUi %tmp.147 159 8 15 ];
-        %tmp.147 = getm $.Toybox.WatchUi;
-        symbol [ requestUpdate %tmp.148 159 16 29 ];
-        %tmp.148 = getv function %tmp.147 :requestUpdate;
-        invoke %tmp.147 %tmp.148();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 160 8 ]
-        %tmp.149 = true;
-        ret %tmp.149;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_120_35_161_4_stop:
-    }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 164; @symbol_functiondef = [onBack,164,13,19]; @symbol_return<0> = [Boolean,164,25,32]; ]
-    function onBack() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_164_33_167_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 164 8 ]
+        symbol [ WatchUi %tmp.161 164 8 15 ];
+        %tmp.161 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.162 164 16 29 ];
+        %tmp.162 = getv function %tmp.161 :requestUpdate;
+        invoke %tmp.161 %tmp.162();
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 165 8 ]
-        symbol [ WatchUi %tmp.1 165 8 15 ];
+        %tmp.163 = true;
+        ret %tmp.163;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_122_35_166_4_stop:
+    }
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 169; @symbol_functiondef = [onBack,169,13,19]; @symbol_return<0> = [Boolean,169,25,32]; ]
+    function onBack() as Boolean {
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_33_172_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 170 8 ]
+        symbol [ WatchUi %tmp.1 170 8 15 ];
         %tmp.1 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.2 165 16 23 ];
+        symbol [ popView %tmp.2 170 16 23 ];
         %tmp.2 = getv function %tmp.1 :popView;
-        symbol [ WatchUi %tmp.3 165 24 31 ];
+        symbol [ WatchUi %tmp.3 170 24 31 ];
         %tmp.3 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_DOWN %tmp.4 165 32 42 ];
+        symbol [ SLIDE_DOWN %tmp.4 170 32 42 ];
         %tmp.4 = getv %tmp.3 :SLIDE_DOWN;
         invoke %tmp.1 %tmp.2(%tmp.4);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 166 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 171 8 ]
         %tmp.5 = true;
         ret %tmp.5;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_164_33_167_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_33_172_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 169; @symbol_functiondef = [_startMatch,169,21,32]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 174; @symbol_functiondef = [_startMatch,174,21,32]; ]
     private
     function _startMatch() as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_43_174_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 170 8 ]
-        symbol [ _ctrl %tmp.2 170 8 13 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_174_43_179_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 175 8 ]
+        symbol [ _ctrl %tmp.2 175 8 13 ];
         %tmp.2 = getv ? :_ctrl;
-        symbol [ startMatch %tmp.3 170 14 24 ];
+        symbol [ startMatch %tmp.3 175 14 24 ];
         %tmp.3 = getv function %tmp.2 :startMatch;
         invoke %tmp.2 %tmp.3();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 171 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_43_174_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_43_174_4_stop" ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 176 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_174_43_179_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_174_43_179_4_stop" ]
         %matchView.1 = local;
-        symbol [ matchView %matchView.1 171 12 21 ];
-        symbol [ MatchView %tmp.7 171 32 41 ];
+        symbol [ matchView %matchView.1 176 12 21 ];
+        symbol [ MatchView %tmp.7 176 32 41 ];
         %tmp.7 = getv ? :MatchView;
-        symbol [ _ctrl %tmp.9 171 42 47 ];
+        symbol [ _ctrl %tmp.9 176 42 47 ];
         %tmp.9 = getv ? :_ctrl;
         %tmp.4 = newc %tmp.7 (%tmp.9);
         lputv %matchView.1 %tmp.4;
-        symbol [ matchView %matchView.1 171 12 21 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 172 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_43_174_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_43_174_4_stop" ]
+        symbol [ matchView %matchView.1 176 12 21 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 177 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_174_43_179_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_174_43_179_4_stop" ]
         %matchDelegate.2 = local;
-        symbol [ matchDelegate %matchDelegate.2 172 12 25 ];
-        symbol [ MatchDelegate %tmp.13 172 32 45 ];
+        symbol [ matchDelegate %matchDelegate.2 177 12 25 ];
+        symbol [ MatchDelegate %tmp.13 177 32 45 ];
         %tmp.13 = getv ? :MatchDelegate;
         %tmp.14 = lgetv %matchView.1;
-        symbol [ matchView %tmp.14 172 46 55 ];
-        symbol [ _ctrl %tmp.16 172 57 62 ];
+        symbol [ matchView %tmp.14 177 46 55 ];
+        symbol [ _ctrl %tmp.16 177 57 62 ];
         %tmp.16 = getv ? :_ctrl;
         %tmp.10 = newc %tmp.13 (%tmp.14, %tmp.16);
         lputv %matchDelegate.2 %tmp.10;
-        symbol [ matchDelegate %matchDelegate.2 172 12 25 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 173 8 ]
-        symbol [ WatchUi %tmp.17 173 8 15 ];
+        symbol [ matchDelegate %matchDelegate.2 177 12 25 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 178 8 ]
+        symbol [ WatchUi %tmp.17 178 8 15 ];
         %tmp.17 = getm $.Toybox.WatchUi;
-        symbol [ pushView %tmp.18 173 16 24 ];
+        symbol [ pushView %tmp.18 178 16 24 ];
         %tmp.18 = getv function %tmp.17 :pushView;
         %tmp.19 = lgetv %matchView.1;
-        symbol [ matchView %tmp.19 173 25 34 ];
+        symbol [ matchView %tmp.19 178 25 34 ];
         %tmp.20 = lgetv %matchDelegate.2;
-        symbol [ matchDelegate %tmp.20 173 36 49 ];
-        symbol [ WatchUi %tmp.21 173 51 58 ];
+        symbol [ matchDelegate %tmp.20 178 36 49 ];
+        symbol [ WatchUi %tmp.21 178 51 58 ];
         %tmp.21 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_UP %tmp.22 173 59 67 ];
+        symbol [ SLIDE_UP %tmp.22 178 59 67 ];
         %tmp.22 = getv %tmp.21 :SLIDE_UP;
         invoke %tmp.17 %tmp.18(%tmp.19, %tmp.20, %tmp.22);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_169_43_174_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_174_43_179_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 177; @symbol_functiondef = [_cycle,177,21,27]; @symbol_param<0> = [current,177,28,35]; @symbol_param<0>_type<0> = [Number,177,39,45]; @symbol_param<1> = [options,177,47,54]; @symbol_param<1>_type<0> = [Array,177,58,63]; @symbol_param<1>_type<1> = [Number,177,64,70]; @symbol_return<0> = [Number,177,76,82]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 182; @symbol_functiondef = [_cycle,182,21,27]; @symbol_param<0> = [current,182,28,35]; @symbol_param<0>_type<0> = [Number,182,39,45]; @symbol_param<1> = [options,182,47,54]; @symbol_param<1>_type<0> = [Array,182,58,63]; @symbol_param<1>_type<1> = [Number,182,64,70]; @symbol_return<0> = [Number,182,76,82]; ]
     private
     function _cycle(current as Number, options as Array<Number>) as Number {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_177_83_184_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 178 8 ]
-        for @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_test @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_incr @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_init:
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_begin" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_end" ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_182_83_189_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 183 8 ]
+        for @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_test @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_incr @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_init:
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_begin" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_end" ]
         %i.1 = local;
-        symbol [ i %i.1 178 17 18 ];
+        symbol [ i %i.1 183 17 18 ];
         %tmp.1 = 0;
         lputv %i.1 %tmp.1;
-        symbol [ i %i.1 178 17 18 ];
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_test:
+        symbol [ i %i.1 183 17 18 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_test:
         %tmp.2 = lgetv %i.1;
-        symbol [ i %tmp.2 178 24 25 ];
+        symbol [ i %tmp.2 183 24 25 ];
         %tmp.3 = lgetv %options;
-        symbol [ options %tmp.3 178 28 35 ];
-        symbol [ size %tmp.4 178 36 40 ];
+        symbol [ options %tmp.3 183 28 35 ];
+        symbol [ size %tmp.4 183 36 40 ];
         %tmp.4 = getv function %tmp.3 :size;
         %tmp.5 = invoke %tmp.3 %tmp.4();
         %tmp.6 = lt %tmp.2 %tmp.5;
-        bf %tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_begin:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_49_182_8_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 179 12 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_179_12_181_12_if_stmt:
+        bf %tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_begin:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_49_187_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 184 12 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_184_12_186_12_if_stmt:
         %tmp.7 = lgetv %options;
-        symbol [ options %tmp.7 179 16 23 ];
+        symbol [ options %tmp.7 184 16 23 ];
         %tmp.8 = lgetv %i.1;
-        symbol [ i %tmp.8 179 24 25 ];
+        symbol [ i %tmp.8 184 24 25 ];
         %tmp.9 = agetv %tmp.7 %tmp.8;
         %tmp.10 = lgetv %current;
-        symbol [ current %tmp.10 179 30 37 ];
+        symbol [ current %tmp.10 184 30 37 ];
         %tmp.11 = eq %tmp.9 %tmp.10;
-        bf %tmp.11 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_179_12_181_12_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_179_12_181_12_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_179_39_181_12_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 180 16 ]
+        bf %tmp.11 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_184_12_186_12_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_184_12_186_12_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_184_39_186_12_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 185 16 ]
         %tmp.12 = lgetv %options;
-        symbol [ options %tmp.12 180 23 30 ];
+        symbol [ options %tmp.12 185 23 30 ];
         %tmp.13 = lgetv %i.1;
-        symbol [ i %tmp.13 180 32 33 ];
+        symbol [ i %tmp.13 185 32 33 ];
         %tmp.14 = 1;
         %tmp.15 = add %tmp.13 %tmp.14;
         %tmp.16 = lgetv %options;
-        symbol [ options %tmp.16 180 41 48 ];
-        symbol [ size %tmp.17 180 49 53 ];
+        symbol [ options %tmp.16 185 41 48 ];
+        symbol [ size %tmp.17 185 49 53 ];
         %tmp.17 = getv function %tmp.16 :size;
         %tmp.18 = invoke %tmp.16 %tmp.17();
         %tmp.19 = mod %tmp.15 %tmp.18;
         %tmp.20 = agetv %tmp.12 %tmp.19;
         ret %tmp.20;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_179_39_181_12_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_179_12_181_12_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_179_12_181_12_if_end:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_49_182_8_stop:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_incr:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 178 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_184_39_186_12_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_184_12_186_12_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_184_12_186_12_if_end:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_49_187_8_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_incr:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 183 ]
         %tmp.23 = lgetv %i.1;
-        symbol [ i %tmp.23 178 44 45 ];
+        symbol [ i %tmp.23 183 44 45 ];
         %tmp.24 = add %tmp.23 1;
         lputv %i.1 %tmp.24;
-        symbol [ i %i.1 178 44 45 ];
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_test;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_178_8_182_8_for_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 183 8 ]
+        symbol [ i %i.1 183 44 45 ];
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_test;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_183_8_187_8_for_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 188 8 ]
         %tmp.25 = lgetv %options;
-        symbol [ options %tmp.25 183 15 22 ];
+        symbol [ options %tmp.25 188 15 22 ];
         %tmp.26 = 0;
         %tmp.27 = agetv %tmp.25 %tmp.26;
         ret %tmp.27;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_177_83_184_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_182_83_189_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 187; @symbol_functiondef = [_cycleNum,187,21,30]; @symbol_param<0> = [current,187,31,38]; @symbol_param<0>_type<0> = [Number,187,42,48]; @symbol_param<1> = [min,187,50,53]; @symbol_param<1>_type<0> = [Number,187,57,63]; @symbol_param<2> = [max,187,65,68]; @symbol_param<2>_type<0> = [Number,187,72,78]; @symbol_param<3> = [step,187,80,84]; @symbol_param<3>_type<0> = [Number,187,88,94]; @symbol_return<0> = [Number,187,99,105]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 192; @symbol_functiondef = [_cycleNum,192,21,30]; @symbol_param<0> = [current,192,31,38]; @symbol_param<0>_type<0> = [Number,192,42,48]; @symbol_param<1> = [min,192,50,53]; @symbol_param<1>_type<0> = [Number,192,57,63]; @symbol_param<2> = [max,192,65,68]; @symbol_param<2>_type<0> = [Number,192,72,78]; @symbol_param<3> = [step,192,80,84]; @symbol_param<3>_type<0> = [Number,192,88,94]; @symbol_return<0> = [Number,192,99,105]; ]
     private
     function _cycleNum(current as Number, min as Number, max as Number, step as Number) as Number {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_187_106_191_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 188 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_187_106_191_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_187_106_191_4_stop" ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_192_106_196_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 193 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_192_106_196_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_192_106_196_4_stop" ]
         %next.1 = local;
-        symbol [ next %next.1 188 12 16 ];
+        symbol [ next %next.1 193 12 16 ];
         %tmp.1 = lgetv %current;
-        symbol [ current %tmp.1 188 19 26 ];
+        symbol [ current %tmp.1 193 19 26 ];
         %tmp.2 = lgetv %step;
-        symbol [ step %tmp.2 188 29 33 ];
+        symbol [ step %tmp.2 193 29 33 ];
         %tmp.3 = add %tmp.1 %tmp.2;
         lputv %next.1 %tmp.3;
-        symbol [ next %next.1 188 12 16 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 189 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_189_8_189_38_if_stmt:
+        symbol [ next %next.1 193 12 16 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 194 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_194_8_194_38_if_stmt:
         %tmp.4 = lgetv %next.1;
-        symbol [ next %tmp.4 189 12 16 ];
+        symbol [ next %tmp.4 194 12 16 ];
         %tmp.5 = lgetv %max;
-        symbol [ max %tmp.5 189 19 22 ];
+        symbol [ max %tmp.5 194 19 22 ];
         %tmp.6 = gt %tmp.4 %tmp.5;
-        bf %tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_189_8_189_38_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_189_8_189_38_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_189_24_189_38_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 189 26 ]
+        bf %tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_194_8_194_38_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_194_8_194_38_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_194_24_194_38_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 194 26 ]
         %tmp.7 = lgetv %min;
-        symbol [ min %tmp.7 189 33 36 ];
+        symbol [ min %tmp.7 194 33 36 ];
         ret %tmp.7;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_189_24_189_38_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_189_8_189_38_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_189_8_189_38_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 190 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_194_24_194_38_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_194_8_194_38_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_194_8_194_38_if_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc" 195 8 ]
         %tmp.8 = lgetv %next.1;
-        symbol [ next %tmp.8 190 15 19 ];
+        symbol [ next %tmp.8 195 15 19 ];
         ret %tmp.8;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_187_106_191_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_SettingsView_mc_192_106_196_4_stop:
     }
 }
 [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\SettingsView.mc"; @line = 3; ]
