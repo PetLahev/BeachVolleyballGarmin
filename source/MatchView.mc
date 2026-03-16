@@ -8,6 +8,8 @@ import Toybox.Math;
 class MatchView extends WatchUi.View {
 
     private var _ctrl as MatchController;
+    private var _showSetTime as Boolean = false;
+    private var _timeToggleCount as Number = 0;
 
     // Colors
     private const COLOR_BG        = 0x000000; // Graphics.COLOR_BLACK;
@@ -39,40 +41,53 @@ class MatchView extends WatchUi.View {
             return;
         }
 
-        if (_ctrl.pendingSideChange) {
-            _drawSideChangeAlert(dc, w, h, cx);
-            return;
-        }
+        // if (_ctrl.pendingSideChange) {
+        //     _drawSideChangeAlert(dc, w, h, cx);
+        //     return;
+        // }
 
-        // ── Row 1 (y≈10): Match timer | Set timer ─────────────────────────
-        dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(10,  10, Graphics.FONT_TINY, "MATCH", Graphics.TEXT_JUSTIFY_LEFT);
-        dc.drawText(w-10, 10, Graphics.FONT_TINY, "SET",   Graphics.TEXT_JUSTIFY_RIGHT);
+        // ── Row 1: Set X/Y centered at top ────────────────────────────────
+        var setLabel = (_ctrl.pendingSideChange && (_ctrl.tickCount % 2 == 0))
+                        ? "CHANGE SIDES!"
+                        : "SET " + _ctrl.currentSet + "/" + _ctrl.config.maxSets;
+        dc.setColor(_ctrl.pendingSideChange ? COLOR_RED : COLOR_AMBER, COLOR_BG);
+        dc.drawText(cx, 10, Graphics.FONT_TINY, setLabel, Graphics.TEXT_JUSTIFY_CENTER);
 
-        var matchT = MatchController.formatMs(_ctrl.elapsedMatchMs());
-        var setT   = MatchController.formatMs(_ctrl.elapsedSetMs());
+        // ── Row 2: Single timer, alternates every 10s ─────────────────────
+        var mod = _ctrl.tickCount % 12;
+        var showingSet = (mod == 10 || mod == 11);
+        var timeStr = showingSet
+                        ? "S: " + MatchController.formatMs(_ctrl.elapsedSetMs())
+                        : "M: " + MatchController.formatMs(_ctrl.elapsedMatchMs());
 
-        dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(10,  22, Graphics.FONT_TINY, matchT, Graphics.TEXT_JUSTIFY_LEFT);
-        dc.drawText(w-10, 22, Graphics.FONT_TINY, setT,   Graphics.TEXT_JUSTIFY_RIGHT);
+        dc.setColor(showingSet ? COLOR_AMBER : COLOR_GRAY, COLOR_BG);
+        dc.drawText(cx, 35, Graphics.FONT_TINY, timeStr, Graphics.TEXT_JUSTIFY_CENTER);
+        
+        // ── Row 3: Set pips ────────────────────────────────────────────────
+        _drawSetPips(dc, cx, 67, _ctrl.setsWonA, _ctrl.setsWonB, _ctrl.config.maxSets);
 
-        // ── Row 2 (y≈44): Set score ────────────────────────────────────────
-        dc.setColor(COLOR_AMBER, COLOR_BG);
-        dc.drawText(cx, 44, Graphics.FONT_TINY, "SET " + _ctrl.currentSet + "/" + _ctrl.config.maxSets,
-                    Graphics.TEXT_JUSTIFY_CENTER);
-        _drawSetPips(dc, cx, 60, _ctrl.setsWonA, _ctrl.setsWonB, _ctrl.config.maxSets);
-
-        // ── Row 3 (y≈80): Main score ───────────────────────────────────────
+        // ── Row 4 (y≈80): Main score ───────────────────────────────────────
         _drawScore(dc, cx, 78, w);
 
         // ── Serve indicator arc ────────────────────────────────────────────
         _drawServeArc(dc, w, h, cx);
-
-        // ── Row 4 (y≈148): Sensor data grid ───────────────────────────────
-        _drawSensorRow(dc, cx, 148, w, h);
-
+        
+        // ── Row 5: Timers below set label ─────────────────────────────────
+        // ── Heart rate at bottom ───────────────────────────────────────────        
+        var hrStr = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + " bpm" : "-- bpm";
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(cx + 10, h - 50, Graphics.FONT_TINY, hrStr, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.setColor(COLOR_RED, COLOR_BG);
+        var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
+        if (heartImg != null) {
+            dc.drawBitmap(cx - 43, h - 43, heartImg);
+        } else {
+            // Fallback — draw red HR text so we know image failed to load
+            dc.setColor(COLOR_RED, COLOR_BG);
+            dc.drawText(cx - 48, h - 50, Graphics.FONT_TINY, "HR", Graphics.TEXT_JUSTIFY_LEFT);
+        }
         // ── Footer: side indicator ─────────────────────────────────────────
-        _drawSideIndicator(dc, cx, h - 20);
+        // _drawSideIndicator(dc, cx, h - 60);
     }
 
     // ── Set pip dots (●/○) ─────────────────────────────────────────────────
@@ -101,76 +116,39 @@ class MatchView extends WatchUi.View {
 
         // Team A (left side)
         dc.setColor(COLOR_GREEN, COLOR_BG);
-        dc.drawText(cx - 30, y, Graphics.FONT_NUMBER_HOT, pA, Graphics.TEXT_JUSTIFY_RIGHT);
+        dc.drawText(cx - 10, y, Graphics.FONT_NUMBER_HOT, pA, Graphics.TEXT_JUSTIFY_RIGHT);
 
         // Divider
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, y + 8, Graphics.FONT_LARGE, ":", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, y + 26, Graphics.FONT_LARGE, ":", Graphics.TEXT_JUSTIFY_CENTER);
 
         // Team B (right side)
         dc.setColor(COLOR_RED, COLOR_BG);
-        dc.drawText(cx + 30, y, Graphics.FONT_NUMBER_HOT, pB, Graphics.TEXT_JUSTIFY_LEFT);
+        dc.drawText(cx + 10, y, Graphics.FONT_NUMBER_HOT, pB, Graphics.TEXT_JUSTIFY_LEFT);
 
         // Team labels
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx - 60, y + 52, Graphics.FONT_TINY, "TEAM A", Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawText(cx + 60, y + 52, Graphics.FONT_TINY, "TEAM B", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx - 50, y + 80, Graphics.FONT_TINY, "TEAM A", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + 55, y + 80, Graphics.FONT_TINY, "TEAM B", Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     // ── Serve indicator: glowing arc on serving side ───────────────────────
     private function _drawServeArc(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
         var r = 114;
+        var playerLabel = "P" + (_ctrl.serveTeam == 1 ? _ctrl.currentServerA : _ctrl.currentServerB).toString();
         dc.setPenWidth(4);
         if (_ctrl.serveTeam == 1) {
-            // Left arc = Team A serving
             dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-            dc.drawArc(cx, h/2, r, Graphics.ARC_COUNTER_CLOCKWISE, 120, 240);
+            dc.drawArc(cx, h/2, r, Graphics.ARC_COUNTER_CLOCKWISE, 100, 260);
         } else {
-            // Right arc = Team B serving
             dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-            dc.drawArc(cx, h/2, r, Graphics.ARC_CLOCKWISE, 120, 240);
+            dc.drawArc(cx, h/2, r, Graphics.ARC_CLOCKWISE, 80, 280);
         }
         dc.setPenWidth(1);
 
-        // Serve label
         var serveX = (_ctrl.serveTeam == 1) ? 24 : w - 24;
         dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-        dc.drawText(serveX, h/2 - 8, Graphics.FONT_TINY, "SRV", Graphics.TEXT_JUSTIFY_CENTER);
-    }
-
-    // ── Sensor data row ────────────────────────────────────────────────────
-    private function _drawSensorRow(dc as Graphics.Dc, cx as Number, y as Number,
-                                     w as Number, h as Number) as Void {
-        dc.setPenWidth(1);
-        // Horizontal divider above sensor row
-        dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawLine(30, y - 4, w - 30, y - 4);
-
-        // Heart rate
-        var hrStr = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() : "--";
-        _drawSensorCell(dc, cx/2 - 12, y, "♥", hrStr, "bpm", COLOR_RED);
-
-        // Distance
-        var distStr = (_ctrl.distanceM >= 1000.0f)
-            ? ((_ctrl.distanceM / 1000.0f).format("%.1f"))
-            : _ctrl.distanceM.format("%.0f");
-        var distUnit = (_ctrl.distanceM >= 1000.0f) ? "km" : "m";
-        _drawSensorCell(dc, cx + 2, y, "↔", distStr, distUnit, COLOR_BLUE);
-
-        // Calories
-        var calStr = _ctrl.calories.toString();
-        _drawSensorCell(dc, cx + cx/2 + 14, y, "🔥", calStr, "kcal", COLOR_AMBER);
-    }
-
-    private function _drawSensorCell(dc as Graphics.Dc, x as Number, y as Number,
-                                      icon as String, value as String, unit as String,
-                                      color as Number) as Void {
-        dc.setColor(color, COLOR_BG);
-        dc.drawText(x, y, Graphics.FONT_TINY, icon, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(x, y + 16, Graphics.FONT_SMALL, value, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(x, y + 34, Graphics.FONT_TINY, unit, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(serveX, h/2 - 8, Graphics.FONT_TINY, playerLabel, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     // ── Side indicator at bottom ───────────────────────────────────────────
@@ -185,7 +163,7 @@ class MatchView extends WatchUi.View {
     }
 
     // ── Side change alert overlay ──────────────────────────────────────────
-    private function _drawSideChangeAlert(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
+    private function _drawSideChangeAlert(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {        
         dc.setColor(0xFFAA00, COLOR_BG);
         dc.fillRectangle(20, 60, w - 40, h - 120);
         dc.setColor(COLOR_BG, Graphics.COLOR_TRANSPARENT);
@@ -244,5 +222,14 @@ class MatchView extends WatchUi.View {
 
         dc.setColor(COLOR_GRAY, COLOR_BG);
         dc.drawText(cx, h - 22, Graphics.FONT_TINY, "Saved to Garmin Connect", Graphics.TEXT_JUSTIFY_CENTER);
+    }
+
+    function onTimerTick() as Void {
+        _timeToggleCount++;
+        // Every 10 seconds switch to set time for 2 seconds
+        // Timer ticks every 1s, so: show set time on counts 10 and 11, then back
+        var mod = _timeToggleCount % 12;
+        _showSetTime = (mod == 10 || mod == 11);
+        WatchUi.requestUpdate();
     }
 }

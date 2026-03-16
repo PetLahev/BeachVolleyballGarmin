@@ -37,12 +37,7 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
     }
 
     // SELECT → acknowledge side change OR open sub-view
-    function onSelect() as Boolean {
-        if (_ctrl.pendingSideChange) {
-            _ctrl.acknowledgedSideChange();
-            WatchUi.requestUpdate();
-            return true;
-        }
+    function onSelect() as Boolean {        
         if (_ctrl.matchFinished) {
             // Pop back to settings for a new game
             WatchUi.popView(WatchUi.SLIDE_DOWN);

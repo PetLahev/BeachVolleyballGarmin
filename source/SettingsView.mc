@@ -13,8 +13,10 @@ enum SettingItem {
     SETTING_CHANGE_SIDE_EVR = 4,
     SETTING_CHANGE_SIDE_SET = 5,
     SETTING_FIRST_SERVE     = 6,
-    SETTING_START_MATCH     = 7,
-    SETTING_COUNT           = 8
+    SETTING_FIRST_SERVER_A  = 7,
+    SETTING_FIRST_SERVER_B  = 8,
+    SETTING_START_MATCH     = 9,
+    SETTING_COUNT           = 10
 }
 
 class SettingsView extends WatchUi.View {
@@ -68,13 +70,15 @@ class SettingsView extends WatchUi.View {
 
     private function _buildItems(cfg as MatchConfig) as Array<String> {
         return [
+            "First Serve:   " + (cfg.firstServeTeam == 1 ? "Team A" : "Team B"),  // see note below
+            "A starts:      P" + cfg.firstServerA,
+            "B starts:      P" + cfg.firstServerB,
             "Sets:          " + cfg.maxSets,
             "Pts/Set:       " + cfg.pointsToWin,
             "Last Set Pts:  " + cfg.lastSetPoints,
             "Win by 2:      " + (cfg.mustWinByTwo ? "Yes" : "No"),
             "Side chg/pts:  " + cfg.changeSideEvery,
-            "Side chg/set:  " + (cfg.changeSideEachSet ? "Yes" : "No"),
-            "First Serve:   " + (cfg.firstServeTeam == 1 ? "Team A" : "Team B"),  // see note below
+            "Side chg/set:  " + (cfg.changeSideEachSet ? "Yes" : "No"),            
             "▶  START MATCH"
         ] as Array<String>;
     }
@@ -141,6 +145,12 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
                     cfg.firstServeTeam = (cfg.firstServeTeam == 1) ? 2 : 1;
                     _ctrl.serveTeam = cfg.firstServeTeam;
                 }
+                break;
+            case SETTING_FIRST_SERVER_A:
+                cfg.firstServerA = (cfg.firstServerA == 1) ? 2 : 1;
+                break;
+            case SETTING_FIRST_SERVER_B:
+                cfg.firstServerB = (cfg.firstServerB == 1) ? 2 : 1;
                 break;
             case SETTING_START_MATCH:
                 _startMatch();

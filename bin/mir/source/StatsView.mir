@@ -249,11 +249,11 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_beg
         %tmp.92 = eq %tmp.90 %tmp.91;
         bf %tmp.92 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_else_false;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_true:
-        %tmp.93 = " ✔A";
+        %tmp.93 = " ?A";
         push %tmp.93;
         goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_end;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_else_false:
-        %tmp.94 = " ✔B";
+        %tmp.94 = " ?B";
         push %tmp.94;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_end:
         %tmp.95 = phi [%tmp.92 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_begin] [%tmp.93 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_true] [%tmp.94 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_else_false] [%tmp.95 @C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_42_25_42_51_end];
@@ -386,7 +386,7 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_40_8_49_8_for_e
         symbol [ items %items.8 58 12 17 ];
         %tmp.161 = newa 5;
         %tmp.162 = newa 2;
-        %tmp.163 = "❤  Heart Rate";
+        %tmp.163 = "?  Heart Rate";
         %tmp.164 = dup %tmp.162;
         %tmp.165 = aputv %tmp.164 0 %tmp.163;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_begin:
@@ -419,7 +419,7 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_end
         %tmp.182 = dup %tmp.161;
         %tmp.183 = aputv %tmp.182 0 %tmp.181;
         %tmp.184 = newa 2;
-        %tmp.185 = "↔  Distance";
+        %tmp.185 = "?  Distance";
         %tmp.186 = dup %tmp.184;
         %tmp.187 = aputv %tmp.186 0 %tmp.185;
         symbol [ _ctrl %tmp.189 60 30 35 ];
@@ -437,7 +437,7 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_end
         %tmp.198 = dup %tmp.183;
         %tmp.199 = aputv %tmp.198 1 %tmp.197;
         %tmp.200 = newa 2;
-        %tmp.201 = "🔥 Calories";
+        %tmp.201 = "? Calories";
         %tmp.202 = dup %tmp.200;
         %tmp.203 = aputv %tmp.202 0 %tmp.201;
         symbol [ _ctrl %tmp.205 61 29 34 ];
@@ -454,7 +454,7 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_end
         %tmp.213 = dup %tmp.199;
         %tmp.214 = aputv %tmp.213 2 %tmp.212;
         %tmp.215 = newa 2;
-        %tmp.216 = "⏱  Match Time";
+        %tmp.216 = "?  Match Time";
         %tmp.217 = dup %tmp.215;
         %tmp.218 = aputv %tmp.217 0 %tmp.216;
         symbol [ MatchController %tmp.220 62 30 45 ];
@@ -472,7 +472,7 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_59_30_59_90_end
         %tmp.229 = dup %tmp.214;
         %tmp.230 = aputv %tmp.229 3 %tmp.228;
         %tmp.231 = newa 2;
-        %tmp.232 = "⏱  Set Time";
+        %tmp.232 = "?  Set Time";
         %tmp.233 = dup %tmp.231;
         %tmp.234 = aputv %tmp.233 0 %tmp.232;
         symbol [ MatchController %tmp.236 63 30 45 ];

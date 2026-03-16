@@ -9,16 +9,19 @@ import Toybox.Timer;
 import Toybox.Math;
 import Toybox.System;
 import Toybox.UserProfile;
+import Toybox.Attention;
 
 // ── Match configuration ────────────────────────────────────────────────────
 class MatchConfig {
+    var firstServeTeam  as Number  = 1;
+    var firstServerA as Number = 1; // who starts serving for team A
+    var firstServerB as Number = 1; // who starts serving for team B
     var maxSets       as Number = 3;    // 1, 3 or 5
     var pointsToWin   as Number = 21;   // Usually 21 (last set 15)
     var mustWinByTwo  as Boolean = true;
     var changeSideEvery as Number = 7;  // Change every N points within a set
     var changeSideEachSet as Boolean = true;
-    var lastSetPoints  as Number = 15;  // Points for the deciding set
-    var firstServeTeam  as Number  = 1;
+    var lastSetPoints  as Number = 15;  // Points for the deciding set    
 }
 
 // ── Per-set statistics ─────────────────────────────────────────────────────
@@ -45,9 +48,14 @@ class MatchController {
     var pointsA        as Number  = 0;
     var pointsB        as Number  = 0;
     var serveTeam      as Number  = 1;  // 1=Team A, 2=Team B
+    var currentServerA as Number = 1; // current server for team A
+    var currentServerB as Number = 1; // current server for team B
+    var teamAHasServed as Boolean = false;
+    var teamBHasServed as Boolean = false;
     var sidesSwapped   as Boolean = false;
-    var setHistory     as Array   = [];  // Array of SetStats
+    var setHistory     as Array   = [];  // Array of SetStats    
     var currentSetStats as SetStats;
+    private var _history as Array = []; // for the correct undo functionality
 
     // ── Match timer ────────────────────────────────────────────────────────
     var matchStartTimeMs  as Number = 0;
@@ -69,6 +77,7 @@ class MatchController {
     // ── Pending notifications ──────────────────────────────────────────────
     var pendingSideChange as Boolean = false;
     var matchWinner       as Number  = 0; // 0=none,1=A,2=B
+    var tickCount         as Number = 0;
 
     function initialize() {
         config = new MatchConfig();
@@ -150,6 +159,10 @@ class MatchController {
         setHistory     = [];
         distanceM      = 0.0f;
         matchWinner    = 0;
+        teamAHasServed = false;
+        teamBHasServed = false;
+        currentServerA = config.firstServerA;
+        currentServerB = config.firstServerB;
 
         matchStartTimeMs  = System.getTimer();
         currentSetStartMs = matchStartTimeMs;
@@ -164,6 +177,11 @@ class MatchController {
     }
 
     function onTimerTick() as Void {
+        tickCount++;
+        // Auto-clear side change notification after few seconds
+        if (pendingSideChange && tickCount % 4 == 0) {
+            pendingSideChange = false;
+        }
         WatchUi.requestUpdate();
     }
 
@@ -178,18 +196,38 @@ class MatchController {
     // SCORING
     // ══════════════════════════════════════════════════════════════════════
 
-    function addPointA() as Void {
+    function addPointA() as Void {        
         if (!matchStarted || matchFinished) { return; }
+        _pushHistory();
         pointsA++;
+        if (serveTeam != 1) {
+            // Team A is getting serve back
+            if (teamAHasServed) {
+                // They've served before in this set — rotate player
+                currentServerA = (currentServerA == 1) ? 2 : 1;
+            }
+            // First time they get serve — keep config.firstServerA as is
+        }
+        teamAHasServed = true;
         serveTeam = 1;
         _checkSetEnd();
         _checkSideChange();
         WatchUi.requestUpdate();
     }
 
-    function addPointB() as Void {
+    function addPointB() as Void {        
         if (!matchStarted || matchFinished) { return; }
+        _pushHistory();
         pointsB++;
+        if (serveTeam != 2) {
+            // Team B is getting serve back
+            if (teamBHasServed) {
+                // They've served before in this set — rotate player
+                currentServerB = (currentServerB == 1) ? 2 : 1;
+            }
+            // First time they get serve — keep config.firstServerB as is
+        }
+        teamBHasServed = true;
         serveTeam = 2;
         _checkSetEnd();
         _checkSideChange();
@@ -198,12 +236,38 @@ class MatchController {
 
     function undoLastPoint() as Void {
         if (!matchStarted || matchFinished) { return; }
-        if (serveTeam == 1 && pointsA > 0) {
-            pointsA--;
-        } else if (serveTeam == 2 && pointsB > 0) {
-            pointsB--;
-        }
+        if (_history.size() == 0) { return; }
+
+        // Pop last state
+        var prev = _history[_history.size() - 1];
+        _history = _history.slice(0, _history.size() - 1);
+
+        pointsA        = prev[:pointsA];
+        pointsB        = prev[:pointsB];
+        serveTeam      = prev[:serveTeam];
+        currentServerA = prev[:currentServerA];
+        currentServerB = prev[:currentServerB];
+        teamAHasServed  = prev[:teamAHasServed];
+        teamBHasServed  = prev[:teamBHasServed];
+
         WatchUi.requestUpdate();
+    }
+
+    // Call this at the START of addPointA and addPointB
+    private function _pushHistory() as Void {
+        _history.add({
+            :pointsA       => pointsA,
+            :pointsB       => pointsB,
+            :serveTeam     => serveTeam,
+            :currentServerA => currentServerA,
+            :currentServerB => currentServerB,
+            :teamAHasServed => teamAHasServed,
+            :teamBHasServed => teamBHasServed
+        });
+        // Keep only last 10 states to save memory
+        if (_history.size() > 10) {
+            _history = _history.slice(1, null);
+        }
     }
 
     // ── Determine points needed to win this set ────────────────────────────
@@ -259,6 +323,10 @@ class MatchController {
         currentSet++;
         pointsA = 0;
         pointsB = 0;
+        teamAHasServed = false;
+        teamBHasServed = false;
+        currentServerA = config.firstServerA;
+        currentServerB = config.firstServerB;
         pendingSideChange = config.changeSideEachSet;
         sidesSwapped = !sidesSwapped;
         currentSetStats = new SetStats();
@@ -281,6 +349,10 @@ class MatchController {
         if (shouldChange) {
             sidesSwapped = !sidesSwapped;
             pendingSideChange = true;
+            // Buzz for 1 second
+            if (Attention has :vibrate) {
+                Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
+            }
         }
     }
 
@@ -318,12 +390,12 @@ class MatchController {
             _fitField_score = _session.createField(
                 "score", 0,
                 FitContributor.DATA_TYPE_STRING,
-                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION }
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 15 }
             );
             _fitField_sets = _session.createField(
                 "sets", 1,
                 FitContributor.DATA_TYPE_STRING,
-                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION }
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 15 }
             );
             _session.start();
         }
