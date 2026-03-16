@@ -633,24 +633,25 @@
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="216" parent="globals/SettingsDelegate" pc="268446524" symbol="onSelect"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="218" parent="globals/SettingsDelegate" pc="268446527" symbol="onSelect"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="219" parent="globals/SettingsDelegate" pc="268446538" symbol="onSelect"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="15" parent="globals/Rez/Layouts" pc="268446540" symbol="MainLayout"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="16" parent="globals/Rez/Layouts" pc="268446551" symbol="MainLayout"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="17" parent="globals/Rez/Layouts" pc="268446635" symbol="MainLayout"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="19" parent="globals/Rez/Layouts" pc="268446671" symbol="MainLayout"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="17" parent="globals/Rez/Layouts" pc="268446540" symbol="MainLayout"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="18" parent="globals/Rez/Layouts" pc="268446551" symbol="MainLayout"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="19" parent="globals/Rez/Layouts" pc="268446635" symbol="MainLayout"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="21" parent="globals/Rez/Layouts" pc="268446671" symbol="MainLayout"/>
 </pcToLineNum>
 <symbolTable>
 <entry id="105" method="true" symbol="stopSensors"/>
-<entry field="true" id="159" symbol="SetsString"/>
+<entry field="true" id="161" symbol="SetsString"/>
 <entry id="8388639" module="true" symbol="Graphics"/>
 <entry id="118" method="true" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
+<entry field="true" id="121" symbol="DistanceIcon"/>
 <entry id="116" method="true" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
 <entry field="true" id="41" symbol="lastSetPoints"/>
 <entry field="true" id="57" symbol="&lt;globals/MatchController/&lt;&gt;_fitField_score&gt;"/>
-<entry field="true" id="161" symbol="StartMatch"/>
+<entry field="true" id="163" symbol="StartMatch"/>
 <entry field="true" id="44" symbol="pointsToWin"/>
-<entry field="true" id="135" symbol="HrLabel"/>
-<entry field="true" id="160" symbol="SideChangeAtPoints"/>
-<entry field="true" id="129" symbol="ChangeSide"/>
+<entry field="true" id="137" symbol="HrLabel"/>
+<entry field="true" id="162" symbol="SideChangeAtPoints"/>
+<entry field="true" id="131" symbol="ChangeSide"/>
 <entry field="true" id="88" symbol="matchWinner"/>
 <entry id="2" module="true" symbol="globals/MatchController/&lt;statics&gt;"/>
 <entry field="true" id="115" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_ctrl&gt;"/>
@@ -658,27 +659,27 @@
 <entry field="true" id="92" symbol="pointsA"/>
 <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
 <entry field="true" id="113" symbol="&lt;globals/MatchDelegate/&lt;&gt;_ctrl&gt;"/>
-<entry field="true" id="172" symbol="YesString"/>
-<entry field="true" id="140" symbol="MatchTimeLabel"/>
+<entry field="true" id="174" symbol="YesString"/>
+<entry field="true" id="142" symbol="MatchTimeLabel"/>
 <entry field="true" id="8388731" symbol="startTime"/>
-<entry field="true" id="153" symbol="ScoreString"/>
+<entry field="true" id="155" symbol="ScoreString"/>
 <entry id="8388638" module="true" symbol="ActivityRecording"/>
 <entry id="34" method="true" symbol="onTimerTick"/>
-<entry id="123" method="true" symbol="MainLayout"/>
-<entry field="true" id="143" symbol="NumberOfSets"/>
-<entry field="true" id="148" symbol="PointsDifferenceOf2"/>
-<entry field="true" id="169" symbol="TeamString"/>
+<entry id="125" method="true" symbol="MainLayout"/>
+<entry field="true" id="145" symbol="NumberOfSets"/>
+<entry field="true" id="150" symbol="PointsDifferenceOf2"/>
+<entry field="true" id="171" symbol="TeamString"/>
 <entry id="17" object="true" symbol="StatsView"/>
 <entry id="110" method="true" symbol="formatMs"/>
-<entry field="true" id="125" symbol="AppVersion"/>
+<entry field="true" id="127" symbol="AppVersion"/>
 <entry field="true" id="112" symbol="&lt;globals/StatsDelegate/&lt;&gt;_view&gt;"/>
-<entry field="true" id="133" symbol="EndMatch"/>
+<entry field="true" id="135" symbol="EndMatch"/>
 <entry field="true" id="91" symbol="pendingSideChange"/>
 <entry field="true" id="8388890" symbol="sport"/>
 <entry field="true" id="8388737" symbol="calories"/>
 <entry id="22" method="true" symbol="&lt;globals/StatsView/&lt;&gt;_drawLabelValue&gt;"/>
-<entry field="true" id="165" symbol="TeamB"/>
-<entry field="true" id="162" symbol="TeamA"/>
+<entry field="true" id="167" symbol="TeamB"/>
+<entry field="true" id="164" symbol="TeamA"/>
 <entry field="true" id="43" symbol="mustWinByTwo"/>
 <entry field="true" id="75" symbol="currentServerB"/>
 <entry field="true" id="74" symbol="currentServerA"/>
@@ -692,13 +693,13 @@
 <entry field="true" id="8388611" module="true" symbol="Toybox"/>
 <entry id="90" method="true" symbol="onSensorData"/>
 <entry id="53" method="true" symbol="getSelectedItem"/>
-<entry id="173" symbol="end_match"/>
+<entry id="175" symbol="end_match"/>
 <entry field="true" id="21" symbol="&lt;globals/StatsView/&lt;&gt;_ctrl&gt;"/>
 <entry id="27" method="true" symbol="&lt;globals/MatchView/&lt;&gt;_drawSetEndBanner&gt;"/>
 <entry id="8" object="true" symbol="InMatchMenuDelegate"/>
 <entry field="true" id="52" symbol="&lt;globals/SettingsView/&lt;&gt;_selectedItem&gt;"/>
 <entry id="25" method="true" symbol="&lt;globals/MatchView/&lt;&gt;_drawScore&gt;"/>
-<entry field="true" id="124" symbol="AppName"/>
+<entry field="true" id="126" symbol="AppName"/>
 <entry field="true" id="102" symbol="setsWonB"/>
 <entry field="true" id="101" symbol="setsWonA"/>
 <entry field="true" id="45" symbol="durationMs"/>
@@ -708,7 +709,7 @@
 <entry id="12" object="true" symbol="MatchView"/>
 <entry id="8389345" symbol="rezId"/>
 <entry field="true" id="67" symbol="_updateTimer"/>
-<entry field="true" id="134" symbol="HeartRateLabel"/>
+<entry field="true" id="136" symbol="HeartRateLabel"/>
 <entry field="true" id="50" symbol="&lt;globals/SettingsView/&lt;&gt;_ctrl&gt;"/>
 <entry field="true" id="32" symbol="&lt;globals/MatchView/&lt;&gt;_showSetTime&gt;"/>
 <entry id="8388648" module="true" symbol="WatchUi"/>
@@ -716,37 +717,37 @@
 <entry id="49" method="true" symbol="&lt;globals/SettingsView/&lt;&gt;_buildItems&gt;"/>
 <entry id="7" object="true" symbol="BeachVolleyballApp"/>
 <entry id="8389081" method="true" symbol="onBack"/>
-<entry field="true" id="142" symbol="NoString"/>
+<entry field="true" id="144" symbol="NoString"/>
 <entry field="true" id="100" symbol="setJustEndedWinner"/>
 <entry id="94" method="true" symbol="pointsNeededThisSet"/>
-<entry field="true" id="168" symbol="TeamFirstServe"/>
-<entry field="true" id="127" symbol="BpmUnit"/>
+<entry field="true" id="170" symbol="TeamFirstServe"/>
+<entry field="true" id="129" symbol="BpmUnit"/>
 <entry id="9" object="true" symbol="MatchConfig"/>
-<entry field="true" id="151" symbol="Quit"/>
+<entry field="true" id="153" symbol="Quit"/>
 <entry id="10" object="true" symbol="MatchController"/>
 <entry id="3" module="true" symbol="globals/Rez"/>
 <entry id="82" method="true" symbol="endMatch"/>
 <entry id="63" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry field="true" id="122" symbol="id_monkey"/>
+<entry field="true" id="124" symbol="id_monkey"/>
 <entry id="13" object="true" symbol="SetStats"/>
 <entry field="true" id="62" symbol="&lt;globals/MatchController/&lt;&gt;_session&gt;"/>
 <entry id="8389124" method="true" symbol="onUpdate"/>
 <entry field="true" id="8389065" symbol="locY"/>
 <entry field="true" id="8389064" symbol="locX"/>
-<entry field="true" id="128" symbol="CaloriesLabel"/>
+<entry field="true" id="130" symbol="CaloriesLabel"/>
 <entry id="30" method="true" symbol="&lt;globals/MatchView/&lt;&gt;_drawSideIndicator&gt;"/>
-<entry field="true" id="144" symbol="OverCapital"/>
+<entry field="true" id="146" symbol="OverCapital"/>
 <entry id="64" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry field="true" id="131" symbol="ContinueHint"/>
+<entry field="true" id="133" symbol="ContinueHint"/>
 <entry field="true" id="78" symbol="currentSetStats"/>
 <entry id="8388771" module="true" object="true" symbol="Drawables"/>
 <entry field="true" id="36" symbol="changeSideEvery"/>
-<entry field="true" id="137" symbol="LiveStats"/>
+<entry field="true" id="139" symbol="LiveStats"/>
 <entry id="8389079" method="true" symbol="onPreviousPage"/>
 <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
 <entry id="55" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
 <entry field="true" id="108" symbol="tickCount"/>
-<entry field="true" id="157" symbol="SetTime"/>
+<entry field="true" id="159" symbol="SetTime"/>
 <entry id="8389850" symbol="count"/>
 <entry id="8389122" method="true" symbol="onLayout"/>
 <entry field="true" id="8389063" symbol="identifier"/>
@@ -756,27 +757,27 @@
 <entry id="8389936" symbol="nativeNum"/>
 <entry field="true" id="99" symbol="setJustEnded"/>
 <entry id="81" method="true" symbol="elapsedSetMs"/>
-<entry field="true" id="167" symbol="TeamBWins"/>
+<entry field="true" id="169" symbol="TeamBWins"/>
 <entry field="true" id="38" symbol="firstServeTeam"/>
-<entry field="true" id="138" symbol="MatchMenu"/>
+<entry field="true" id="140" symbol="MatchMenu"/>
 <entry id="56" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry field="true" id="136" symbol="LastSetPoints"/>
+<entry field="true" id="138" symbol="LastSetPoints"/>
 <entry id="60" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
-<entry field="true" id="147" symbol="PlayerAbrv"/>
+<entry field="true" id="149" symbol="PlayerAbrv"/>
 <entry field="true" id="103" symbol="sidesSwapped"/>
 <entry id="4" module="true" symbol="globals/Rez/Drawables"/>
 <entry id="16" object="true" symbol="StatsDelegate"/>
 <entry field="true" id="77" symbol="currentSetStartMs"/>
-<entry field="true" id="152" symbol="SavedToGarmin"/>
-<entry field="true" id="120" symbol="HeartIcon"/>
-<entry field="true" id="149" symbol="PointsPerSets"/>
+<entry field="true" id="154" symbol="SavedToGarmin"/>
+<entry field="true" id="122" symbol="HeartIcon"/>
+<entry field="true" id="151" symbol="PointsPerSets"/>
 <entry field="true" id="97" symbol="serveTeam"/>
-<entry field="true" id="154" symbol="SetCapital"/>
+<entry field="true" id="156" symbol="SetCapital"/>
 <entry id="29" method="true" symbol="&lt;globals/MatchView/&lt;&gt;_drawSideChangeAlert&gt;"/>
 <entry id="70" method="true" symbol="addPointB"/>
 <entry id="69" method="true" symbol="addPointA"/>
 <entry id="8388644" module="true" symbol="System"/>
-<entry field="true" id="146" symbol="Player2Abrv"/>
+<entry field="true" id="148" symbol="Player2Abrv"/>
 <entry field="true" id="87" symbol="matchStarted"/>
 <entry id="8389619" method="true" symbol="onSelect"/>
 <entry field="true" id="98" symbol="setHistory"/>
@@ -785,27 +786,28 @@
 <entry field="true" id="24" symbol="&lt;globals/MatchView/&lt;&gt;_ctrl&gt;"/>
 <entry id="14" object="true" symbol="SettingsDelegate"/>
 <entry id="26" method="true" symbol="&lt;globals/MatchView/&lt;&gt;_drawServeArc&gt;"/>
-<entry field="true" id="132" symbol="DistanceLabel"/>
+<entry field="true" id="134" symbol="DistanceLabel"/>
 <entry field="true" id="59" symbol="&lt;globals/MatchController/&lt;&gt;_history&gt;"/>
 <entry id="8388640" module="true" symbol="Lang"/>
-<entry field="true" id="156" symbol="SetOver"/>
-<entry id="174" symbol="new_match"/>
-<entry field="true" id="121" symbol="LauncherIcon"/>
-<entry field="true" id="130" symbol="ChangeSidePerSet"/>
+<entry field="true" id="158" symbol="SetOver"/>
+<entry id="176" symbol="new_match"/>
+<entry field="true" id="123" symbol="LauncherIcon"/>
+<entry field="true" id="132" symbol="ChangeSidePerSet"/>
 <entry id="8388610" symbol="statics"/>
 <entry id="8388643" module="true" symbol="Sensor"/>
 <entry field="true" id="58" symbol="&lt;globals/MatchController/&lt;&gt;_fitField_sets&gt;"/>
 <entry id="11" object="true" symbol="MatchDelegate"/>
 <entry id="8389350" module="true" symbol="globals"/>
 <entry field="true" id="107" symbol="teamBHasServed"/>
-<entry field="true" id="163" symbol="TeamAPlayerStarts"/>
+<entry field="true" id="165" symbol="TeamAPlayerStarts"/>
 <entry id="66" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_teamWonSet&gt;"/>
-<entry field="true" id="150" symbol="PointsString"/>
+<entry field="true" id="152" symbol="PointsString"/>
 <entry id="8388770" module="true" object="true" symbol="Strings"/>
 <entry id="61" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_recordSetEnd&gt;"/>
+<entry field="true" id="120" symbol="CaloriesIcon"/>
 <entry field="true" id="8388960" symbol="heartRate"/>
 <entry id="51" method="true" symbol="&lt;globals/SettingsView/&lt;&gt;_drawScrollDots&gt;"/>
-<entry field="true" id="155" symbol="SetLabel"/>
+<entry field="true" id="157" symbol="SetLabel"/>
 <entry id="8388702" method="true" symbol="initialize"/>
 <entry id="68" method="true" symbol="acknowledgedSideChange"/>
 <entry id="8389279" method="true" symbol="onStart"/>
@@ -816,9 +818,9 @@
 <entry id="104" method="true" symbol="startMatch"/>
 <entry field="true" id="8388892" symbol="name"/>
 <entry id="8388641" module="true" symbol="Math"/>
-<entry field="true" id="126" symbol="BackToReturn"/>
+<entry field="true" id="128" symbol="BackToReturn"/>
 <entry id="8389280" method="true" symbol="getInitialView"/>
-<entry field="true" id="164" symbol="TeamAWins"/>
+<entry field="true" id="166" symbol="TeamAWins"/>
 <entry id="8389281" method="true" symbol="onStop"/>
 <entry field="true" id="40" symbol="firstServerB"/>
 <entry field="true" id="39" symbol="firstServerA"/>
@@ -826,7 +828,7 @@
 <entry id="65" method="true" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
 <entry id="8389847" symbol="mesgType"/>
 <entry id="117" method="true" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
-<entry field="true" id="171" symbol="WonString"/>
+<entry field="true" id="173" symbol="WonString"/>
 <entry id="54" method="true" symbol="setSelectedItem"/>
 <entry field="true" id="85" symbol="matchFinished"/>
 <entry id="8388646" module="true" object="true" symbol="Timer"/>
@@ -834,18 +836,18 @@
 <entry field="true" id="95" symbol="positionAccumM"/>
 <entry id="8388636" module="true" symbol="Attention"/>
 <entry id="96" method="true" symbol="saveSession"/>
-<entry field="true" id="141" symbol="NewMatch"/>
+<entry field="true" id="143" symbol="NewMatch"/>
 <entry id="83" method="true" symbol="initSensors"/>
-<entry field="true" id="166" symbol="TeamBPlayerStarts"/>
+<entry field="true" id="168" symbol="TeamBPlayerStarts"/>
 <entry id="8388642" module="true" symbol="Position"/>
 <entry id="15" object="true" symbol="SettingsView"/>
 <entry field="true" id="106" symbol="teamAHasServed"/>
 <entry field="true" id="18" symbol="&lt;globals/BeachVolleyballApp/&lt;&gt;_matchController&gt;"/>
 <entry id="73" method="true" symbol="confirmSetEnd"/>
-<entry field="true" id="139" symbol="MatchTime"/>
-<entry field="true" id="158" symbol="SetTimeLabel"/>
-<entry field="true" id="170" symbol="TiebreakSideChangeAtPoints"/>
-<entry field="true" id="145" symbol="Player1Abrv"/>
+<entry field="true" id="141" symbol="MatchTime"/>
+<entry field="true" id="160" symbol="SetTimeLabel"/>
+<entry field="true" id="172" symbol="TiebreakSideChangeAtPoints"/>
+<entry field="true" id="147" symbol="Player1Abrv"/>
 <entry field="true" id="48" symbol="winner"/>
 <entry id="23" method="true" symbol="&lt;globals/StatsView/&lt;&gt;_drawStatRow&gt;"/>
 <entry field="true" id="47" symbol="pointsTeamB"/>
@@ -1054,11 +1056,13 @@
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="YesString"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="PointsPerSets"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="NumberOfSets"/>
+<annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CaloriesIcon"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="OverCapital"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="PointsDifferenceOf2"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="StartMatch"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ScoreString"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="SetTime"/>
+<annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DistanceIcon"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="SetTimeLabel"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="TeamBWins"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="SetOver"/>
@@ -1105,8 +1109,8 @@
 <dataEntry label="globals/MatchDelegate" offset="1680" parentId="globals" symbolId="MatchDelegate" type="class"/>
 <dataEntry label="globals/SettingsDelegate" offset="1787" parentId="globals" symbolId="SettingsDelegate" type="class"/>
 <dataEntry label="globals/Rez/Drawables" offset="1912" parentId="Rez" symbolId="Drawables" type="module"/>
-<dataEntry label="globals/Rez/Layouts" offset="1965" parentId="Rez" symbolId="Layouts" type="module"/>
-<dataEntry label="globals/Rez/Strings" offset="2000" parentId="Rez" symbolId="Strings" type="module"/>
+<dataEntry label="globals/Rez/Layouts" offset="1983" parentId="Rez" symbolId="Layouts" type="module"/>
+<dataEntry label="globals/Rez/Strings" offset="2018" parentId="Rez" symbolId="Strings" type="module"/>
 </dataEntryOffsetMappings>
 <functions>
 <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="BeachVolleyballApp" startPc="268435460">

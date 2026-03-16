@@ -432,12 +432,12 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_48_8_56_8_for_e
         %tmp.180 = getv ? :Rez;
         symbol [ Drawables %tmp.181 65 48 57 ];
         %tmp.181 = getv %tmp.180 :Drawables;
-        symbol [ HeartIcon %tmp.182 65 58 67 ];
-        %tmp.182 = getv %tmp.181 :HeartIcon;
+        symbol [ CaloriesIcon %tmp.182 65 58 70 ];
+        %tmp.182 = getv %tmp.181 :CaloriesIcon;
         %tmp.183 = invoke %tmp.177 %tmp.178(%tmp.182);
         %tmp.184 = as %tmp.183 WatchUi.BitmapResource;
-        symbol [ WatchUi %tmp.184 65 72 79 ];
-        symbol [ BitmapResource %tmp.184 65 80 94 ];
+        symbol [ WatchUi %tmp.184 65 75 82 ];
+        symbol [ BitmapResource %tmp.184 65 83 97 ];
         lputv %calImg.9 %tmp.184;
         symbol [ calImg %calImg.9 65 12 18 ];
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 66 8 ]
@@ -452,12 +452,12 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_StatsView_mc_48_8_56_8_for_e
         %tmp.188 = getv ? :Rez;
         symbol [ Drawables %tmp.189 66 48 57 ];
         %tmp.189 = getv %tmp.188 :Drawables;
-        symbol [ HeartIcon %tmp.190 66 58 67 ];
-        %tmp.190 = getv %tmp.189 :HeartIcon;
+        symbol [ DistanceIcon %tmp.190 66 58 70 ];
+        %tmp.190 = getv %tmp.189 :DistanceIcon;
         %tmp.191 = invoke %tmp.185 %tmp.186(%tmp.190);
         %tmp.192 = as %tmp.191 WatchUi.BitmapResource;
-        symbol [ WatchUi %tmp.192 66 72 79 ];
-        symbol [ BitmapResource %tmp.192 66 80 94 ];
+        symbol [ WatchUi %tmp.192 66 75 82 ];
+        symbol [ BitmapResource %tmp.192 66 83 97 ];
         lputv %distImg.10 %tmp.192;
         symbol [ distImg %distImg.10 66 12 19 ];
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\StatsView.mc" 68 8 ]

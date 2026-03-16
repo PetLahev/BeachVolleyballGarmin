@@ -62,8 +62,8 @@ class StatsView extends WatchUi.View {
 
         // ── 3-5. Sensor stats (icon + value on same line) ──────────
         var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
-        var calImg   = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
-        var distImg  = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
+        var calImg   = WatchUi.loadResource(Rez.Drawables.CaloriesIcon) as WatchUi.BitmapResource;
+        var distImg  = WatchUi.loadResource(Rez.Drawables.DistanceIcon) as WatchUi.BitmapResource;
 
         var calStr  = _ctrl.calories.toString() + " kcal";
         var distStr = (_ctrl.distanceM >= 1000.0f)
