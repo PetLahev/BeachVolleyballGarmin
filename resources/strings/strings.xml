@@ -1,8 +1,49 @@
 <strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
-    <string id="AppName">BeachVolleyballGarmin</string>
+    <string id="AppName">BeachVolleyball</string>
+    <string id="AppVersion">1.0.0</string>
+    <string id="StartMatch">Start Match</string>
+    <string id="TeamFirstServe">Team First serve</string>
+    <string id="TeamA">Team A</string>
+    <string id="TeamB">Team B</string>
+    <string id="TeamAPlayerStarts">Team A starts</string>
+    <string id="TeamBPlayerStarts">Team B starts</string>
+    <string id="NumberOfSets">Number of Sets</string>
+    <string id="PointsPerSets">Points per Set</string>
+    <string id="LastSetPoints">Last Set Points</string>
+    <string id="PointsDifferenceOf2">Win by 2</string>
+    <string id="SideChangeAtPoints">Side change every</string>
+    <string id="TiebreakSideChangeAtPoints">Tiebreak side chg</string>
+    <string id="ChangeSidePerSet">Side chg per set</string>
+    <string id="Quit">Quit</string>
+    <string id="MatchMenu">Match Menu</string>
+    <string id="EndMatch">End Match</string>
+    <string id="NewMatch">New Match</string>
+    <string id="ChangeSide">CHANGE SIDES!</string>    
+    <string id="WonString">WON!</string>
+    <string id="TeamAWins">TEAM A WINS SET</string>
+    <string id="TeamBWins">TEAM B WINS SET</string>
+    <string id="SavedToGarmin">Saved to Garmin Connect</string>
+    <string id="MatchTime">M:</string>
+    <string id="SetTime">S:</string>
+    <string id="SetLabel">SET</string>
+    <string id="ContinueHint">UP or DOWN to continue</string>
+    <string id="SetOver">SET OVER</string>
+    <string id="BpmUnit">bpm</string>
+    <string id="HrLabel">HR</string>
+    <string id="LiveStats">LIVE STATS</string>
+    <string id="MatchTimeLabel">Match Time</string>
+    <string id="SetTimeLabel">Set Time</string>
+    <string id="DistanceLabel">Distance</string>
+    <string id="CaloriesLabel">Calories</string>
+    <string id="HeartRateLabel">Heart Rate</string>
+    <string id="BackToReturn">BACK to return</string>
 
-    <string id="prompt">Click the menu button</string>
-
-    <string id="menu_label_1">Item 1</string>
-    <string id="menu_label_2">Item 2</string>
+    <string id="YesString">Yes</string>
+    <string id="NoString">No</string>
+    <string id="PointsString"> pts</string>
+    <string id="SetCapital">SET</string>
+    <string id="OverCapital">OVER</string>    
+    <string id="SetsString">sets</string>
+    <string id="ScoreString">score</string>
+            
 </strings>

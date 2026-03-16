@@ -1,0 +1,49 @@
+<resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">BeachVolleyball</string>
+    <string id="AppVersion">1.0.0</string>
+    <string id="StartMatch">Začít zápas</string>
+    <string id="TeamFirstServe">První servirující tým</string>
+    <string id="TeamA">Tým A</string>
+    <string id="TeamB">Tým B</string>
+    <string id="TeamAPlayerStarts">Tým A - první servírující hráč</string>
+    <string id="TeamBPlayerStarts">Tým B - první servírující hráč</string>
+    <string id="NumberOfSets">Počet setů</string>
+    <string id="PointsPerSets">Počet bodů v setu</string>
+    <string id="LastSetPoints">Počet bodů tiebrak</string>
+    <string id="PointsDifferenceOf2">Vítěství o 2 body</string>
+    <string id="SideChangeAtPoints">Změna stran každých</string>
+    <string id="TiebreakSideChangeAtPoints">Změna stran - tiebreak</string>
+    <string id="ChangeSidePerSet">Změna stran po setu</string>
+    <string id="Quit">Ukončit</string>
+    <string id="MatchMenu">Match Menu</string>
+    <string id="EndMatch">Ukončit Zápas</string>
+    <string id="NewMatch">Nový zápas</string>
+    <string id="ChangeSide">ZMĚNA STRAN!</string>    
+    <string id="WonString">VYHRÁL!</string>
+    <string id="TeamAWins">TÝM A ZVÍTĚZIL SET</string>
+    <string id="TeamBWins">TÝM b ZVÍTĚZIL SET</string>
+    <string id="SavedToGarmin">Uloženo do Garmin Connect</string>
+    <string id="MatchTime">M:</string>
+    <string id="SetTime">S:</string>
+    <string id="SetLabel">SET</string>
+    <string id="ContinueHint">UP nebo DOWN pro pokračování</string>
+    <string id="SetOver">KONEC SETU</string>
+    <string id="BpmUnit">bpm</string>
+    <string id="HrLabel">HR</string>
+    <string id="LiveStats">STATISTIKY</string>
+    <string id="MatchTimeLabel">Čas zápasu</string>
+    <string id="SetTimeLabel">Čas setu</string>
+    <string id="DistanceLabel">Distance</string>
+    <string id="CaloriesLabel">Kalorie</string>
+    <string id="HeartRateLabel">Srdeční tep</string>
+    <string id="BackToReturn">BACK to return</string>
+
+    <string id="YesString">Ano</string>
+    <string id="NoString">Ne</string>
+    <string id="PointsString"> bodů</string>
+    <string id="SetCapital">SET</string>
+    <string id="OverCapital">SKONČIL</string>    
+    <string id="SetsString">sety</string>
+    <string id="ScoreString">skóre</string>
+            
+</resources>

@@ -80,12 +80,12 @@ class SettingsView extends WatchUi.View {
         }
         else {
             dc.setColor(labelColor, COLOR_BG);
-            dc.drawText(textX, labelY, Graphics.FONT_SMALL, item[0], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.drawText(textX, labelY, Graphics.FONT_XTINY, item[0], Graphics.TEXT_JUSTIFY_LEFT);
         }
 
         // Value
         dc.setColor(COLOR_AMBER, COLOR_BG);
-        dc.drawText(textX, valueY, Graphics.FONT_LARGE, item[1], Graphics.TEXT_JUSTIFY_LEFT);
+        dc.drawText(textX, valueY, Graphics.FONT_SMALL, item[1], Graphics.TEXT_JUSTIFY_LEFT);
 
         // ── Peek of next item at bottom ────────────────────────────────
         if (_selectedItem < SETTING_COUNT - 1) {
@@ -93,10 +93,10 @@ class SettingsView extends WatchUi.View {
             dc.setColor(0x333333, COLOR_BG);
             dc.drawLine(textX, 168, w - 20, 168);
             dc.setColor(COLOR_GRAY, COLOR_BG);
-            dc.drawText(textX, 172, Graphics.FONT_TINY, nextItem[0], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.drawText(textX, 172, Graphics.FONT_XTINY, nextItem[0], Graphics.TEXT_JUSTIFY_LEFT);
             if (nextItem[1].length() > 0) {
                 dc.setColor(0x555555, COLOR_BG);
-                dc.drawText(textX, 190, Graphics.FONT_TINY, nextItem[1], Graphics.TEXT_JUSTIFY_LEFT);
+                dc.drawText(textX, 190, Graphics.FONT_XTINY, nextItem[1], Graphics.TEXT_JUSTIFY_LEFT);
             }
         }
 
@@ -107,18 +107,18 @@ class SettingsView extends WatchUi.View {
     // Returns array of [label, value] pairs for each setting
     private function _buildItems(cfg as MatchConfig) as Array {
         return [
-            ["Start Match",       ""],
-            ["Team First serve",  cfg.firstServeTeam == 1 ? "Team A" : "Team B"],
-            ["Team A starts",     "P" + cfg.firstServerA.toString()],
-            ["Team B starts",     "P" + cfg.firstServerB.toString()],
-            ["Number of Sets",    cfg.maxSets.toString()],
-            ["Points per Set",    cfg.pointsToWin.toString()],
-            ["Last Set Points",   cfg.lastSetPoints.toString()],
-            ["Win by 2",          cfg.mustWinByTwo ? "Yes" : "No"],
-            ["Side change every", cfg.changeSideEvery.toString() + " pts"],
-            ["Tiebreak side chg", cfg.changeSideEveryTiebreak.toString() + " pts"],
-            ["Side chg per set",  cfg.changeSideEachSet ? "Yes" : "No"],
-            ["Quit",              ""]
+            [WatchUi.loadResource(Rez.Strings.StartMatch) as String, ""],
+            [WatchUi.loadResource(Rez.Strings.TeamFirstServe) as String,  cfg.firstServeTeam == 1 ? WatchUi.loadResource(Rez.Strings.TeamA) as String : WatchUi.loadResource(Rez.Strings.TeamB) as String],
+            [WatchUi.loadResource(Rez.Strings.TeamAPlayerStarts) as String, "P" + cfg.firstServerA.toString()],
+            [WatchUi.loadResource(Rez.Strings.TeamBPlayerStarts) as String, "P" + cfg.firstServerB.toString()],
+            [WatchUi.loadResource(Rez.Strings.NumberOfSets) as String,  cfg.maxSets.toString()],
+            [WatchUi.loadResource(Rez.Strings.PointsPerSets) as String, cfg.pointsToWin.toString()],
+            [WatchUi.loadResource(Rez.Strings.LastSetPoints) as String, cfg.lastSetPoints.toString()],
+            [WatchUi.loadResource(Rez.Strings.PointsDifferenceOf2) as String, cfg.mustWinByTwo ? WatchUi.loadResource(Rez.Strings.YesString) as String : WatchUi.loadResource(Rez.Strings.NoString)],
+            [WatchUi.loadResource(Rez.Strings.SideChangeAtPoints) as String, cfg.changeSideEvery.toString() + WatchUi.loadResource(Rez.Strings.PointsString) as String],
+            [WatchUi.loadResource(Rez.Strings.TiebreakSideChangeAtPoints) as String, cfg.changeSideEveryTiebreak.toString() + WatchUi.loadResource(Rez.Strings.PointsString) as String],
+            [WatchUi.loadResource(Rez.Strings.ChangeSidePerSet) as String,  cfg.changeSideEachSet ? WatchUi.loadResource(Rez.Strings.YesString) as String : WatchUi.loadResource(Rez.Strings.NoString)],
+            [WatchUi.loadResource(Rez.Strings.Quit) as String, ""]
         ] as Array;
     }
 
