@@ -45,5 +45,8 @@
     <string id="OverCapital">OVER</string>    
     <string id="SetsString">sets</string>
     <string id="ScoreString">score</string>
-            
+    <string id="TeamString">Team</string>
+    <string id="PlayerAbrv">P</string>
+    <string id="Player1Abrv">P1</string>
+    <string id="Player2Abrv">P2</string>            
 </strings>

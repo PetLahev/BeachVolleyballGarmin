@@ -70,9 +70,9 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
 
     // MENU (long UP press) → in-match menu
     function onMenu() as Boolean {
-        var menu = new WatchUi.Menu2({ :title => "Match Menu" });
-        menu.addItem(new WatchUi.MenuItem("End Match", "save & exit", :end_match, {}));
-        menu.addItem(new WatchUi.MenuItem("New Match",  "reset",      :new_match,  {}));
+        var menu = new WatchUi.Menu2({ :title => WatchUi.loadResource(Rez.Strings.MatchMenu) as String });
+        menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.EndMatch) as String, "save & exit", :end_match, {}));
+        menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.NewMatch) as String,  "reset",      :new_match,  {}));
         WatchUi.pushView(menu, new InMatchMenuDelegate(_ctrl), WatchUi.SLIDE_UP);
         return true;
     }

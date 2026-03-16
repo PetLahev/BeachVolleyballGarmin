@@ -21,31 +21,18 @@ module Rez {
     } // Layouts
 
     module Strings {
-        (:initialized) var BpmUnit as ResourceId;
         (:initialized) var OverCapital as ResourceId;
-        (:initialized) var DistanceLabel as ResourceId;
-        (:initialized) var TeamBPlayerStarts as ResourceId;
-        (:initialized) var Quit as ResourceId;
-        (:initialized) var NewMatch as ResourceId;
         (:initialized) var SavedToGarmin as ResourceId;
-        (:initialized) var TeamAPlayerStarts as ResourceId;
-        (:initialized) var AppName as ResourceId;
         (:initialized) var TiebreakSideChangeAtPoints as ResourceId;
-        (:initialized) var TeamBWins as ResourceId;
-        (:initialized) var HrLabel as ResourceId;
-        (:initialized) var AppVersion as ResourceId;
         (:initialized) var PointsString as ResourceId;
         (:initialized) var MatchTime as ResourceId;
+        (:initialized) var Player2Abrv as ResourceId;
         (:initialized) var SetsString as ResourceId;
         (:initialized) var PointsDifferenceOf2 as ResourceId;
         (:initialized) var NumberOfSets as ResourceId;
-        (:initialized) var TeamAWins as ResourceId;
         (:initialized) var LiveStats as ResourceId;
-        (:initialized) var CaloriesLabel as ResourceId;
-        (:initialized) var ChangeSidePerSet as ResourceId;
         (:initialized) var SetTimeLabel as ResourceId;
         (:initialized) var StartMatch as ResourceId;
-        (:initialized) var EndMatch as ResourceId;
         (:initialized) var SideChangeAtPoints as ResourceId;
         (:initialized) var SetTime as ResourceId;
         (:initialized) var HeartRateLabel as ResourceId;
@@ -55,17 +42,34 @@ module Rez {
         (:initialized) var MatchMenu as ResourceId;
         (:initialized) var WonString as ResourceId;
         (:initialized) var MatchTimeLabel as ResourceId;
-        (:initialized) var BackToReturn as ResourceId;
         (:initialized) var ScoreString as ResourceId;
         (:initialized) var TeamFirstServe as ResourceId;
-        (:initialized) var YesString as ResourceId;
         (:initialized) var SetOver as ResourceId;
         (:initialized) var ContinueHint as ResourceId;
+        (:initialized) var PointsPerSets as ResourceId;
+        (:initialized) var SetCapital as ResourceId;
+        (:initialized) var BpmUnit as ResourceId;
+        (:initialized) var TeamString as ResourceId;
+        (:initialized) var DistanceLabel as ResourceId;
+        (:initialized) var TeamBPlayerStarts as ResourceId;
+        (:initialized) var Quit as ResourceId;
+        (:initialized) var NewMatch as ResourceId;
+        (:initialized) var TeamAPlayerStarts as ResourceId;
+        (:initialized) var AppName as ResourceId;
+        (:initialized) var TeamBWins as ResourceId;
+        (:initialized) var HrLabel as ResourceId;
+        (:initialized) var AppVersion as ResourceId;
+        (:initialized) var TeamAWins as ResourceId;
+        (:initialized) var CaloriesLabel as ResourceId;
+        (:initialized) var ChangeSidePerSet as ResourceId;
+        (:initialized) var EndMatch as ResourceId;
+        (:initialized) var Player1Abrv as ResourceId;
+        (:initialized) var BackToReturn as ResourceId;
+        (:initialized) var YesString as ResourceId;
+        (:initialized) var PlayerAbrv as ResourceId;
         (:initialized) var SetLabel as ResourceId;
         (:initialized) var ChangeSide as ResourceId;
         (:initialized) var NoString as ResourceId;
-        (:initialized) var PointsPerSets as ResourceId;
-        (:initialized) var SetCapital as ResourceId;
     } // Strings
 
     module Styles {

@@ -430,12 +430,12 @@ class MatchController {
         if (_session != null) {
             // Custom fields for score tracking
             _fitField_score = _session.createField(
-                "score", 0,
+                WatchUi.loadResource(Rez.Strings.ScoreString) as String, 0,
                 FitContributor.DATA_TYPE_STRING,
                 { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 15 }
             );
             _fitField_sets = _session.createField(
-                "sets", 1,
+                WatchUi.loadResource(Rez.Strings.SetsString) as String, 1,
                 FitContributor.DATA_TYPE_STRING,
                 { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 15 }
             );

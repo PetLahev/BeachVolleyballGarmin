@@ -48,7 +48,7 @@ class MatchView extends WatchUi.View {
 
         // ── Row 1: Set X/Y centered at top ────────────────────────────────
         var setLabel = (_ctrl.pendingSideChange && (_ctrl.tickCount % 2 == 0))
-                        ? "CHANGE SIDES!"
+                        ? WatchUi.loadResource(Rez.Strings.ChangeSide) as String
                         : "SET " + _ctrl.currentSet + "/" + _ctrl.config.maxSets;
         dc.setColor(_ctrl.pendingSideChange ? COLOR_RED : COLOR_AMBER, COLOR_BG);
         dc.drawText(cx, 10, Graphics.FONT_TINY, setLabel, Graphics.TEXT_JUSTIFY_CENTER);
@@ -128,14 +128,14 @@ class MatchView extends WatchUi.View {
 
         // Team labels
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx - 50, y + 80, Graphics.FONT_XTINY, "TEAM A", Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawText(cx + 55, y + 80, Graphics.FONT_XTINY, "TEAM B", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx - 50, y + 80, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamA) as String, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + 55, y + 80, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamB) as String, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     // ── Serve indicator: glowing arc on serving side ───────────────────────
     private function _drawServeArc(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
         var r = 114;
-        var playerLabel = "P" + (_ctrl.serveTeam == 1 ? _ctrl.currentServerA : _ctrl.currentServerB).toString();
+        var playerLabel = WatchUi.loadResource(Rez.Strings.PlayerAbrv) as String + (_ctrl.serveTeam == 1 ? _ctrl.currentServerA : _ctrl.currentServerB).toString();
         dc.setPenWidth(4);
         if (_ctrl.serveTeam == 1) {
             dc.setColor(COLOR_SERVE_IND, COLOR_BG);
@@ -184,13 +184,13 @@ class MatchView extends WatchUi.View {
 
         dc.setColor(winner == 1 ? COLOR_GREEN : COLOR_RED, COLOR_BG);
         dc.drawText(cx, 30, Graphics.FONT_MEDIUM,
-                    "TEAM " + (winner == 1 ? "A" : "B") + " WINS!",
+                    WatchUi.loadResource(Rez.Strings.TeamString) as String + (winner == 1 ? " A " : " B ") + WatchUi.loadResource(Rez.Strings.WonString) as String,
                     Graphics.TEXT_JUSTIFY_CENTER);
 
         // Sets
         dc.setColor(COLOR_WHITE, COLOR_BG);
         dc.drawText(cx, 66, Graphics.FONT_SMALL,
-                    "Sets: " + _ctrl.setsWonA + " - " + _ctrl.setsWonB,
+                    WatchUi.loadResource(Rez.Strings.SetsString) as String + _ctrl.setsWonA + " - " + _ctrl.setsWonB,
                     Graphics.TEXT_JUSTIFY_CENTER);
 
         // Per-set breakdown
@@ -221,7 +221,7 @@ class MatchView extends WatchUi.View {
                     Graphics.TEXT_JUSTIFY_CENTER);
 
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, h - 22, Graphics.FONT_TINY, "Saved to Garmin Connect", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, h - 22, Graphics.FONT_TINY, WatchUi.loadResource(Rez.Strings.SavedToGarmin) as String, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     function onTimerTick() as Void {
@@ -244,7 +244,7 @@ class MatchView extends WatchUi.View {
             "SET " + (_ctrl.currentSet) + " OVER",
             Graphics.TEXT_JUSTIFY_CENTER);
 
-        var winnerStr = (_ctrl.setJustEndedWinner == 1) ? "TEAM A WINS SET" : "TEAM B WINS SET";
+        var winnerStr = (_ctrl.setJustEndedWinner == 1) ? WatchUi.loadResource(Rez.Strings.TeamAWins) as String : WatchUi.loadResource(Rez.Strings.TeamBWins) as String;
         dc.setColor(COLOR_WHITE, COLOR_BG);
         dc.drawText(cx, h - 50, Graphics.FONT_XTINY, winnerStr, Graphics.TEXT_JUSTIFY_CENTER);        
     }
