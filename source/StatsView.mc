@@ -1,5 +1,4 @@
 // StatsView.mc
-// Detailed mid-match stats screen (push on SELECT during match)
 import Toybox.Graphics;
 import Toybox.WatchUi;
 import Toybox.Lang;
@@ -7,6 +6,13 @@ import Toybox.Lang;
 class StatsView extends WatchUi.View {
 
     private var _ctrl as MatchController;
+
+    private const COLOR_AMBER  = 0xFFAA00;
+    private const COLOR_WHITE  = 0xFFFFFF;
+    private const COLOR_GRAY   = 0x888888;
+    private const COLOR_GREEN  = 0x00CC44;
+    private const COLOR_RED    = 0xFF3333;
+    private const COLOR_BG     = 0x000000;
 
     function initialize(ctrl as MatchController) {
         View.initialize();
@@ -16,65 +22,95 @@ class StatsView extends WatchUi.View {
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
-        dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
+        dc.setColor(COLOR_BG, COLOR_BG);
         dc.clear();
 
         var w  = dc.getWidth();
         var h  = dc.getHeight();
         var cx = w / 2;
 
-        // Title
-        dc.setColor(0xFFAA00, Graphics.COLOR_BLACK);
-        dc.drawText(cx, 10, Graphics.FONT_SMALL, "LIVE STATS", Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawLine(20, 32, w - 20, 32);
+        // ── Title ──────────────────────────────────────────────────
+        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.drawText(cx, 14, Graphics.FONT_XTINY,
+            WatchUi.loadResource(Rez.Strings.LiveStats) as String,
+            Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawLine(20, 34, w - 20, 34);
 
-        // Current set summary
+        // ── 1. Current set score ───────────────────────────────────
         var y = 40;
-        dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_BLACK);
+        dc.setColor(COLOR_WHITE, COLOR_BG);
         dc.drawText(cx, y, Graphics.FONT_SMALL,
-                    "Set " + _ctrl.currentSet + ":  " + _ctrl.pointsA + " - " + _ctrl.pointsB,
-                    Graphics.TEXT_JUSTIFY_CENTER);
-        y += 22;
+            "Set " + _ctrl.currentSet + ":  " + _ctrl.pointsA + " - " + _ctrl.pointsB,
+            Graphics.TEXT_JUSTIFY_CENTER);
+        y += 36;
 
-        // Set history
+        // ── 2. All sets scores ─────────────────────────────────────
         for (var i = 0; i < _ctrl.setHistory.size(); i++) {
             var s = _ctrl.setHistory[i] as SetStats;
-            var winStr = (s.winner == 1) ? " ✔A" : " ✔B";
-            dc.setColor(0xAAAAAA, Graphics.COLOR_BLACK);
-            dc.drawText(cx, y, Graphics.FONT_TINY,
-                        "Set " + (i+1) + ": " + s.pointsTeamA + "-" + s.pointsTeamB + winStr +
-                        "  " + MatchController.formatMs(s.durationMs),
-                        Graphics.TEXT_JUSTIFY_CENTER);
-            y += 18;
+            var winMark = (s.winner == 1) ? " >" : "< ";
+            dc.setColor(s.winner == 1 ? COLOR_GREEN : COLOR_RED, COLOR_BG);
+            dc.drawText(cx, y, Graphics.FONT_XTINY,
+                winMark + "Set " + (i+1) + ": " + s.pointsTeamA + " - " + s.pointsTeamB,
+                Graphics.TEXT_JUSTIFY_CENTER);
+            y += 16;
         }
 
-        // Divider
-        y += 4;
-        dc.setColor(0x444444, Graphics.COLOR_BLACK);
-        dc.drawLine(20, y, w - 20, y);
+        // ── Divider ────────────────────────────────────────────────
+        dc.setColor(0x333333, COLOR_BG);
+        dc.drawLine(20, y + 2, w - 20, y + 2);
         y += 8;
 
-        // Sensor stats
-        var items = [
-            ["❤  Heart Rate", _ctrl.heartRate > 0 ? _ctrl.heartRate.toString() + " bpm" : "-- bpm"],
-            ["↔  Distance",   _ctrl.distanceM.format("%.0f") + " m"],
-            ["🔥 Calories",   _ctrl.calories.toString() + " kcal"],
-            ["⏱  Match Time", MatchController.formatMs(_ctrl.elapsedMatchMs())],
-            ["⏱  Set Time",   MatchController.formatMs(_ctrl.elapsedSetMs())]
-        ];
+        // ── 3-5. Sensor stats (icon + value on same line) ──────────
+        var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
+        var calImg   = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
+        var distImg  = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
 
-        for (var i = 0; i < items.size(); i++) {
-            var row = items[i] as Array<String>;
-            dc.setColor(0x888888, Graphics.COLOR_BLACK);
-            dc.drawText(16, y, Graphics.FONT_TINY, row[0], Graphics.TEXT_JUSTIFY_LEFT);
-            dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_BLACK);
-            dc.drawText(w - 16, y, Graphics.FONT_TINY, row[1], Graphics.TEXT_JUSTIFY_RIGHT);
-            y += 18;
+        var calStr  = _ctrl.calories.toString() + " kcal";
+        var distStr = (_ctrl.distanceM >= 1000.0f)
+            ? ((_ctrl.distanceM / 1000.0f).format("%.1f")) + " km"
+            : _ctrl.distanceM.format("%.0f") + " m";
+        var hrStr   = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + " bpm" : "-- bpm";
+
+        _drawStatRow(dc, cx, y,      calImg,  calStr);
+        _drawStatRow(dc, cx, y + 20, distImg, distStr);
+        _drawStatRow(dc, cx, y + 40, heartImg, hrStr);
+        y += 60;
+
+        // ── Divider ────────────────────────────────────────────────
+        dc.setColor(0x333333, COLOR_BG);
+        dc.drawLine(20, y + 2, w - 20, y + 2);
+        y += 8;
+
+        // ── 6-7. Times ─────────────────────────────────────────────
+        _drawLabelValue(dc, cx, y,
+            WatchUi.loadResource(Rez.Strings.MatchTimeLabel) as String,
+            MatchController.formatMs(_ctrl.elapsedMatchMs()));
+        _drawLabelValue(dc, cx, y + 18,
+            WatchUi.loadResource(Rez.Strings.SetTimeLabel) as String,
+            MatchController.formatMs(_ctrl.elapsedSetMs()));
+
+        // ── Footer ─────────────────────────────────────────────────
+        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.drawText(cx, h - 36, Graphics.FONT_XTINY,
+            WatchUi.loadResource(Rez.Strings.BackToReturn) as String,
+            Graphics.TEXT_JUSTIFY_CENTER);
+    }
+
+    private function _drawStatRow(dc as Graphics.Dc, cx as Number, y as Number,
+                                   icon as WatchUi.BitmapResource?, value as String) as Void {
+        if (icon != null) {
+            dc.drawBitmap(cx - 60, y, icon);
         }
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(cx - 40, y, Graphics.FONT_XTINY, value, Graphics.TEXT_JUSTIFY_LEFT);
+    }
 
-        // Footer
-        dc.setColor(0x444444, Graphics.COLOR_BLACK);
-        dc.drawText(cx, h - 18, Graphics.FONT_TINY, "BACK to return", Graphics.TEXT_JUSTIFY_CENTER);
+    private function _drawLabelValue(dc as Graphics.Dc, cx as Number, y as Number,
+                                      label as String, value as String) as Void {
+        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.drawText(cx - 10, y, Graphics.FONT_XTINY, label, Graphics.TEXT_JUSTIFY_RIGHT);
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(cx + 10, y, Graphics.FONT_XTINY, value, Graphics.TEXT_JUSTIFY_LEFT);
     }
 }
 
