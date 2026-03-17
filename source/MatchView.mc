@@ -3,7 +3,7 @@
 import Toybox.Graphics;
 import Toybox.WatchUi;
 import Toybox.Lang;
-import Toybox.Math;
+import Toybox.System;
 
 class MatchView extends WatchUi.View {
 
@@ -35,6 +35,7 @@ class MatchView extends WatchUi.View {
         var w  = dc.getWidth();   // 240
         var h  = dc.getHeight();  // 240
         var cx = w / 2;
+        var cy = h / 2;
 
         if (_ctrl.matchFinished) {
             _drawSummary(dc, w, h, cx);
@@ -45,72 +46,77 @@ class MatchView extends WatchUi.View {
             _drawSetEndBanner(dc, w, h, cx);
             return;
         }
-
-        // ── Row 1: Set X/Y centered at top ────────────────────────────────
-        var setLabel = (_ctrl.pendingSideChange && (_ctrl.tickCount % 2 == 0))
-                        ? WatchUi.loadResource(Rez.Strings.ChangeSide) as String
-                        : "SET " + _ctrl.currentSet + "/" + _ctrl.config.maxSets;
-        dc.setColor(_ctrl.pendingSideChange ? COLOR_RED : COLOR_AMBER, COLOR_BG);
-        dc.drawText(cx, 10, Graphics.FONT_TINY, setLabel, Graphics.TEXT_JUSTIFY_CENTER);
-
-        // ── Row 2: Single timer, alternates every 10s ─────────────────────
-        var mod = _ctrl.tickCount % 12;
-        var showingSet = (mod == 10 || mod == 11);
-        var timeStr = showingSet
-                        ? "S: " + MatchController.formatMs(_ctrl.elapsedSetMs())
-                        : "M: " + MatchController.formatMs(_ctrl.elapsedMatchMs());
-
-        dc.setColor(showingSet ? COLOR_AMBER : COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, 35, Graphics.FONT_XTINY, timeStr, Graphics.TEXT_JUSTIFY_CENTER);
-        
-        // ── Row 3: Set pips ────────────────────────────────────────────────
-        _drawSetPips(dc, cx, 67, _ctrl.setsWonA, _ctrl.setsWonB, _ctrl.config.maxSets);
-
-        // ── Row 4 (y≈80): Main score ───────────────────────────────────────
-        _drawScore(dc, cx, 78, w);
-
-        // ── Serve indicator arc ────────────────────────────────────────────
-        _drawServeArc(dc, w, h, cx);
-        
-        // ── Row 5: Timers below set label ─────────────────────────────────
-        // ── Heart rate at bottom ───────────────────────────────────────────        
-        var hrStr = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + " bpm" : "-- bpm";
-        dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(cx + 10, h - 50, Graphics.FONT_TINY, hrStr, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.setColor(COLOR_RED, COLOR_BG);
-        var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
-        if (heartImg != null) {
-            dc.drawBitmap(cx - 43, h - 43, heartImg);
-        } else {
-            // Fallback — draw red HR text so we know image failed to load
-            dc.setColor(COLOR_RED, COLOR_BG);
-            dc.drawText(cx - 48, h - 50, Graphics.FONT_TINY, "HR", Graphics.TEXT_JUSTIFY_LEFT);
-        }
-        // ── Footer: side indicator ─────────────────────────────────────────
-        // _drawSideIndicator(dc, cx, h - 60);
+        _drawSetLabel(dc, cx, 8);
+        _drawRotatingTime(dc, cx, 30, w);
+        _drawSetPips(dc, cx, 64, w);
+        _drawServeArc(dc, w, h, cx, cy);        
+        _drawScore(dc, cx, (h * 30) / 100, w, h);
+        _drawHeartRate(dc, cx, h);       
     }
 
-    // ── Set pip dots (●/○) ─────────────────────────────────────────────────
-    private function _drawSetPips(dc as Graphics.Dc, cx as Number, y as Number,
-                                   wA as Number, wB as Number, maxSets as Number) as Void {
-        var spacing = 14;
-        var setsNeed = (maxSets / 2) + 1;
-        var totalW = setsNeed * spacing;
+    private function _drawSetLabel(dc as Graphics.Dc, cx as Number, y as Number) as Void {
+        var setLabel = (_ctrl.pendingSideChange && (_ctrl.tickCount % 2 == 0))
+            ? WatchUi.loadResource(Rez.Strings.ChangeSide) as String
+            : WatchUi.loadResource(Rez.Strings.SetCapital) as String
+            + " " + _ctrl.currentSet + "/" + _ctrl.config.maxSets;
+        dc.setColor(_ctrl.pendingSideChange ? COLOR_RED : COLOR_AMBER, COLOR_BG);
+        dc.drawText(cx, y, Graphics.FONT_TINY, setLabel, Graphics.TEXT_JUSTIFY_CENTER);
+    }
 
-        // Team A pips (left)
-        for (var i = 0; i < setsNeed; i++) {
-            dc.setColor(i < wA ? COLOR_GREEN : COLOR_GRAY, COLOR_BG);
-            dc.fillCircle(cx - totalW/2 - 16 - i*spacing, y, 5);
+    // ── Rotating time: real time → set time → match time ──────────
+    private function _drawRotatingTime(dc as Graphics.Dc, cx as Number, y as Number, w as Number) as Void {
+        var phase = (_ctrl.tickCount / 3) % 3; // switch every 3 seconds
+        var timeStr = "";
+        var label   = "";
+
+        if (phase == 0) {
+            // Real time of day
+            var ct = System.getClockTime();
+            timeStr = ct.hour.format("%02d") + ":" + ct.min.format("%02d") + ":" + ct.sec.format("%02d");
+        } else if (phase == 1) {
+            timeStr = MatchController.formatMs(_ctrl.elapsedSetMs());            
+        } else {
+            timeStr = MatchController.formatMs(_ctrl.elapsedMatchMs());            
         }
-        // Team B pips (right)
-        for (var i = 0; i < setsNeed; i++) {
-            dc.setColor(i < wB ? COLOR_RED : COLOR_GRAY, COLOR_BG);
-            dc.fillCircle(cx + totalW/2 + 16 + i*spacing, y, 5);
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(cx, y, Graphics.FONT_TINY, timeStr, Graphics.TEXT_JUSTIFY_CENTER);
+    }
+
+
+    // ── Set pip dots (●/○) ─────────────────────────────────────────────────
+    private function _drawSetPips(dc as Graphics.Dc, cx as Number,
+                                   y as Number, w as Number) as Void {
+        var setsNeeded = (_ctrl.config.maxSets / 2) + 1;
+        var spacing = 18;
+        var r = 7; // bigger radius
+
+        // Team A pips (left of center)
+        for (var i = 0; i < setsNeeded; i++) {
+            var px = cx - 30 - i * spacing;
+            if (i < _ctrl.setsWonA) {
+                dc.setColor(COLOR_GREEN, COLOR_BG);
+                dc.fillCircle(px, y, r);
+            } else {
+                dc.setColor(COLOR_GRAY, COLOR_BG);
+                dc.drawCircle(px, y, r);
+            }
+        }
+
+        // Team B pips (right of center)
+        for (var i = 0; i < setsNeeded; i++) {
+            var px = cx + 30 + i * spacing;
+            if (i < _ctrl.setsWonB) {
+                dc.setColor(COLOR_RED, COLOR_BG);
+                dc.fillCircle(px, y, r);
+            } else {
+                dc.setColor(COLOR_GRAY, COLOR_BG);
+                dc.drawCircle(px, y, r);
+            }
         }
     }
 
     // ── Large score display ────────────────────────────────────────────────
-    private function _drawScore(dc as Graphics.Dc, cx as Number, y as Number, w as Number) as Void {
+    private function _drawScore(dc as Graphics.Dc, cx as Number, y as Number,w as Number, h as Number) as Void {
         var pA = _ctrl.pointsA.toString();
         var pB = _ctrl.pointsB.toString();
 
@@ -130,36 +136,48 @@ class MatchView extends WatchUi.View {
         dc.setColor(COLOR_GRAY, COLOR_BG);
         dc.drawText(cx - 50, y + 80, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamA) as String, Graphics.TEXT_JUSTIFY_CENTER);
         dc.drawText(cx + 55, y + 80, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamB) as String, Graphics.TEXT_JUSTIFY_CENTER);
+
+        // ── Serving player number at score corners ─────────────────
+        var playerNum = (_ctrl.serveTeam == 1)
+            ? _ctrl.currentServerA.toString()
+            : _ctrl.currentServerB.toString();
+
+        // Push to screen edge — x=8 for left, x=w-8 for right
+        var numX = (_ctrl.serveTeam == 1) ? 22 : w - 22;
+        var justify = (_ctrl.serveTeam == 1)
+            ? Graphics.TEXT_JUSTIFY_LEFT
+            : Graphics.TEXT_JUSTIFY_RIGHT;
+
+        // Player 1 = top of score, Player 2 = bottom of score
+        var numY = (_ctrl.serveTeam == 1)
+            ? ((_ctrl.currentServerA == 1) ? y : y + 56)
+            : ((_ctrl.currentServerB == 1) ? y : y + 56);
+
+        dc.setColor(COLOR_SERVE_IND, COLOR_BG);
+        dc.drawText(numX, numY, Graphics.FONT_LARGE, playerNum, justify);
     }
 
     // ── Serve indicator: glowing arc on serving side ───────────────────────
-    private function _drawServeArc(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
-        var r = 114;
-        var playerLabel = WatchUi.loadResource(Rez.Strings.PlayerAbrv) as String + (_ctrl.serveTeam == 1 ? _ctrl.currentServerA : _ctrl.currentServerB).toString();
+    private function _drawServeArc(dc as Graphics.Dc, w as Number, h as Number, cx as Number, cy as Number) as Void {      
         dc.setPenWidth(4);
+        dc.setColor(COLOR_SERVE_IND, COLOR_BG);
         if (_ctrl.serveTeam == 1) {
-            dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-            dc.drawArc(cx, h/2, r, Graphics.ARC_COUNTER_CLOCKWISE, 150, 210);
+            dc.drawArc(cx, cy, cx - 10, Graphics.ARC_COUNTER_CLOCKWISE, 155, 205);
         } else {
-            dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-            dc.drawArc(cx, h/2, r, Graphics.ARC_CLOCKWISE, 30, 330);
+            dc.drawArc(cx, cy, cx - 10, Graphics.ARC_CLOCKWISE, 25, 335);
         }
         dc.setPenWidth(1);
-
-        var serveX = (_ctrl.serveTeam == 1) ? 24 : w - 24;
-        dc.setColor(COLOR_SERVE_IND, COLOR_BG);
-        dc.drawText(serveX, h/2 - 8, Graphics.FONT_TINY, playerLabel, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
-    // ── Side indicator at bottom ───────────────────────────────────────────
-    private function _drawSideIndicator(dc as Graphics.Dc, cx as Number, y as Number) as Void {
-        var sideA = _ctrl.sidesSwapped ? "B→" : "A→";
-        var sideB = _ctrl.sidesSwapped ? "←A" : "←B";
-        dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx - 50, y, Graphics.FONT_TINY, sideA, Graphics.TEXT_JUSTIFY_RIGHT);
-        dc.drawText(cx + 50, y, Graphics.FONT_TINY, sideB, Graphics.TEXT_JUSTIFY_LEFT);
-        dc.setColor(0x444444, COLOR_BG);
-        dc.drawLine(cx - 48, y + 8, cx + 48, y + 8);
+    // ── Heart rate ────────────────────────────────────────────────
+    private function _drawHeartRate(dc as Graphics.Dc, cx as Number, h as Number) as Void {
+        var hrStr = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + " bpm" : "-- bpm";
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(cx + 10, h - 46, Graphics.FONT_TINY, hrStr, Graphics.TEXT_JUSTIFY_CENTER);
+        var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
+        if (heartImg != null) {
+            dc.drawBitmap(cx - 55, h - 38, heartImg);
+        }
     }
 
     // ── Side change alert overlay ──────────────────────────────────────────
@@ -265,20 +283,23 @@ class MatchView extends WatchUi.View {
         WatchUi.requestUpdate();
     }
 
-    private function _drawSetEndBanner(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
-        // Still draw the score underneath so it's visible
-        _drawScore(dc, cx, 78, w);
-        _drawSetPips(dc, cx, 46, _ctrl.setsWonA, _ctrl.setsWonB, _ctrl.config.maxSets);
+    private function _drawSetEndBanner(dc as Graphics.Dc, w as Number,
+                                        h as Number, cx as Number) as Void {
+        // Same layout as match view
+        _drawSetLabel(dc, cx, 8);
+        _drawSetPips(dc, cx, 64, w);
+        _drawScore(dc, cx, (h * 30) / 100, w, h);
 
-        // Semi-transparent banner at bottom
+        // Banner text at bottom
+        var winnerStr = (_ctrl.setJustEndedWinner == 1)
+            ? WatchUi.loadResource(Rez.Strings.TeamAWins) as String
+            : WatchUi.loadResource(Rez.Strings.TeamBWins) as String;
         dc.setColor(COLOR_AMBER, COLOR_BG);
-        dc.drawText(cx, 10, Graphics.FONT_TINY,
-            "SET " + (_ctrl.currentSet) + " " + WatchUi.loadResource(Rez.Strings.OverCapital) as String,
+        dc.drawText(cx, h - 52, Graphics.FONT_TINY, winnerStr, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.drawText(cx, h - 30, Graphics.FONT_TINY,
+            WatchUi.loadResource(Rez.Strings.ContinueHint) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
-
-        var winnerStr = (_ctrl.setJustEndedWinner == 1) ? WatchUi.loadResource(Rez.Strings.TeamAWins) as String : WatchUi.loadResource(Rez.Strings.TeamBWins) as String;
-        dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(cx, h - 50, Graphics.FONT_XTINY, winnerStr, Graphics.TEXT_JUSTIFY_CENTER);        
     }
 
 }
