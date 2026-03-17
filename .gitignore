@@ -1,8 +1,8 @@
-bin/mir/source/MatchDelegate.mir
-bin/internal-mir/Rez.mir
-bin/mir/source/AdjustServeView.mir
-bin/mir/source/MatchController.mir
-bin\*
-bin/gen/006-B3905-00/source/Rez.mcgen
-bin/BeachVolleyballGarmin.prg.debug.xml
-bin/BeachVolleyballGarmin.prg
+# Build output
+bin/
+
+# Generated files  
+gen/
+
+# VS Code
+.vscode/settings.json
