@@ -26,11 +26,14 @@ module Rez {
         (:initialized) var OverCapital as ResourceId;
         (:initialized) var SavedToGarmin as ResourceId;
         (:initialized) var TiebreakSideChangeAtPoints as ResourceId;
+        (:initialized) var SaveAndExit as ResourceId;
         (:initialized) var PointsString as ResourceId;
         (:initialized) var MatchTime as ResourceId;
         (:initialized) var Player2Abrv as ResourceId;
         (:initialized) var SetsString as ResourceId;
+        (:initialized) var ServerTeam as ResourceId;
         (:initialized) var PointsDifferenceOf2 as ResourceId;
+        (:initialized) var Settings as ResourceId;
         (:initialized) var NumberOfSets as ResourceId;
         (:initialized) var LiveStats as ResourceId;
         (:initialized) var SetTimeLabel as ResourceId;
@@ -71,10 +74,12 @@ module Rez {
         (:initialized) var Player1Abrv as ResourceId;
         (:initialized) var BackToReturn as ResourceId;
         (:initialized) var YesString as ResourceId;
+        (:initialized) var AdjustServeString as ResourceId;
         (:initialized) var PlayerAbrv as ResourceId;
         (:initialized) var SetLabel as ResourceId;
         (:initialized) var ChangeSide as ResourceId;
         (:initialized) var NoString as ResourceId;
+        (:initialized) var ServerString as ResourceId;
     } // Strings
 
     module Styles {

@@ -16,7 +16,9 @@
     <string id="ChangeSidePerSet">Změna stran po setu</string>
     <string id="Quit">Ukončit</string>
     <string id="MatchMenu">Zápasové Menu</string>
+    <string id="Settings">Nastavení</string>    
     <string id="EndMatch">Ukončit Zápas</string>
+    <string id="SaveAndExit">uložit a zavřít</string>
     <string id="NewMatch">Nový zápas</string>
     <string id="ChangeSide">ZMĚNA STRAN!</string>    
     <string id="WonString">VYHRÁL!</string>
@@ -53,4 +55,7 @@
     <string id="Player1Abrv">H1</string>
     <string id="Player2Abrv">H2</string>
     <string id="PlayerString">Hráč</string>
+    <string id="AdjustServeString">ZMĚN SERVIS</string>
+    <string id="ServerTeam">Podávající tým</string>
+    <string id="ServerString">podávající</string>
 </resources>

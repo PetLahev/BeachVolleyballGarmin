@@ -391,6 +391,41 @@ class MatchController {
         }
     }
 
+    function adjustServe(team as Number, playerA as Number, playerB as Number) as Void {
+        if (pointsA == 0 && pointsB == 0) {
+            // Full reset at 0:0
+            serveTeam      = team;
+            currentServerA = playerA;
+            currentServerB = playerB;
+            config.firstServeTeam = team;
+            config.firstServerA   = playerA;
+            config.firstServerB   = playerB;
+            teamAHasServed = (team == 1);
+            teamBHasServed = (team == 2);
+        } else {
+            // Mid-match adjustment
+            serveTeam = team;
+            teamAHasServed = true;
+            teamBHasServed = true;
+
+            if (team == 1) {
+                // Team A is serving now
+                // Set A's current server to exactly what was chosen
+                currentServerA = playerA;
+                // Team B is NOT serving — store opposite of chosen
+                // so when they get serve back, rotation gives correct player
+                currentServerB = (playerB == 1) ? 2 : 1;
+            } else {
+                // Team B is serving now
+                // Set B's current server to exactly what was chosen
+                currentServerB = playerB;
+                // Team A is NOT serving — store opposite of chosen
+                currentServerA = (playerA == 1) ? 2 : 1;
+            }
+        }
+        WatchUi.requestUpdate();
+    }
+
     private function _vibratePoint() as Void {
         if (Attention has :vibrate) {
             Attention.vibrate([new Attention.VibeProfile(50, 100)]);

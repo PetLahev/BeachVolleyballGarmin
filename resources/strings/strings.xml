@@ -16,7 +16,9 @@
     <string id="ChangeSidePerSet">Side chg per set</string>
     <string id="Quit">Quit</string>
     <string id="MatchMenu">Match Menu</string>
+    <string id="Settings">Settings</string>
     <string id="EndMatch">End Match</string>
+    <string id="SaveAndExit">save &amp; exit</string>
     <string id="NewMatch">New Match</string>
     <string id="ChangeSide">CHANGE SIDES!</string>    
     <string id="WonString">WON!</string>
@@ -45,7 +47,7 @@
     <string id="NoString">No</string>
     <string id="PointsString"> pts</string>
     <string id="SetCapital">SET</string>
-    <string id="OverCapital">OVER</string>    
+    <string id="OverCapital">OVER</string>
     <string id="SetsString">sets</string>
     <string id="ScoreString">score</string>
     <string id="TeamString">Team</string>
@@ -53,4 +55,7 @@
     <string id="Player1Abrv">P1</string>
     <string id="Player2Abrv">P2</string>
     <string id="PlayerString">Player</string>
+    <string id="AdjustServeString">ADJUST SERVE</string>
+    <string id="ServerTeam">Serving team</string>
+    <string id="ServerString">server</string>
 </strings>
