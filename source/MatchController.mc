@@ -4,6 +4,7 @@ import Toybox.Lang;
 import Toybox.Sensor;
 import Toybox.Position;
 import Toybox.ActivityRecording;
+import Toybox.Activity;
 import Toybox.FitContributor;
 import Toybox.Timer;
 import Toybox.Math;
@@ -123,8 +124,10 @@ class MatchController {
         if (info has :heartRate && info.heartRate != null) {
             heartRate = info.heartRate;
         }
-        if (info has :calories && info.calories != null) {
-            calories = info.calories;
+        // Calories come from Activity, not Sensor
+        var actInfo = Activity.getActivityInfo();
+        if (actInfo != null && actInfo.calories != null) {
+            calories = actInfo.calories;
         }
     }
 
