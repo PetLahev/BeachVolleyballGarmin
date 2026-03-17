@@ -210,6 +210,7 @@ class MatchController {
         if (!matchStarted || matchFinished) { return; }
         _pushHistory();
         pointsA++;
+        _vibratePoint();
         if (serveTeam != 1) {
             // Team A is getting serve back
             if (teamAHasServed) {
@@ -229,6 +230,7 @@ class MatchController {
         if (!matchStarted || matchFinished) { return; }
         _pushHistory();
         pointsB++;
+        _vibratePoint();
         if (serveTeam != 2) {
             // Team B is getting serve back
             if (teamBHasServed) {
@@ -365,9 +367,7 @@ class MatchController {
         serveTeam = config.firstServeTeam;
 
         if (config.changeSideEachSet) {
-            if (Attention has :vibrate) {
-                Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
-            }
+            _vibrateSideChange();
             // Show the text briefly using tickCount reset
             // tickCount = 0 means first 6 ticks will show "CHANGE SIDES"
             pendingSideChange = true;
@@ -387,9 +387,19 @@ class MatchController {
         if (total % interval == 0 && total > 0) {
             sidesSwapped = !sidesSwapped;
             pendingSideChange = true;
-            if (Attention has :vibrate) {
-                Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
-            }
+           _vibrateSideChange();
+        }
+    }
+
+    private function _vibratePoint() as Void {
+        if (Attention has :vibrate) {
+            Attention.vibrate([new Attention.VibeProfile(50, 100)]);
+        }
+    }
+
+    private function _vibrateSideChange() as Void {
+        if (Attention has :vibrate) {
+            Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
         }
     }
 
