@@ -189,7 +189,7 @@ class MatchController {
     function onTimerTick() as Void {
         tickCount++;
         // Auto-clear side change notification after few seconds
-        if (pendingSideChange && tickCount % 4 == 0) {
+        if (pendingSideChange && tickCount % 2 == 0) {
             pendingSideChange = false;
         }
         WatchUi.requestUpdate();
@@ -348,6 +348,13 @@ class MatchController {
         currentSet++;
         pointsA = 0;
         pointsB = 0;
+        
+        sidesSwapped = !sidesSwapped;
+        tickCount = 0; // ← reset so side change text starts fresh
+        currentSetStats = new SetStats();
+        currentSetStats.startTime = System.getTimer();
+        currentSetStartMs = currentSetStats.startTime;
+
         teamAHasServed = false;
         teamBHasServed = false;
         currentServerA = config.firstServerA;
@@ -357,11 +364,14 @@ class MatchController {
 
         serveTeam = config.firstServeTeam;
 
-        pendingSideChange = config.changeSideEachSet;
-        sidesSwapped = !sidesSwapped;
-        currentSetStats = new SetStats();
-        currentSetStats.startTime = System.getTimer();
-        currentSetStartMs = currentSetStats.startTime;
+        if (config.changeSideEachSet) {
+            if (Attention has :vibrate) {
+                Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
+            }
+            // Show the text briefly using tickCount reset
+            // tickCount = 0 means first 6 ticks will show "CHANGE SIDES"
+            pendingSideChange = true;
+        }
     }
 
     // ── Side change check ──────────────────────────────────────────────────
@@ -373,23 +383,8 @@ class MatchController {
         if (interval <= 0) { return; }
 
         var total = pointsA + pointsB;
-        var shouldChange = false;
 
-        if (currentSet == config.maxSets) {
-            // Tiebreak: change at every interval points AND at halfway
-            var halfTarget = config.lastSetPoints / 2;
-            if (total == halfTarget) {
-                shouldChange = true;
-            } else if (total % interval == 0 && total > 0) {
-                shouldChange = true;
-            }
-        } else {
-            if (total % interval == 0 && total > 0) {
-                shouldChange = true;
-            }
-        }
-
-        if (shouldChange) {
+        if (total % interval == 0 && total > 0) {
             sidesSwapped = !sidesSwapped;
             pendingSideChange = true;
             if (Attention has :vibrate) {

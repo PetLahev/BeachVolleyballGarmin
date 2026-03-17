@@ -4,7 +4,7 @@
 <pcToLineNum>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\BeachVolleyballApp.mc" id="1" lineNum="7" parent="globals/BeachVolleyballApp" pc="268435460" symbol="&lt;init&gt;"/>
 <entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="2" lineNum="7" parent="globals/Rez" pc="268435472" symbol="&lt;init&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="3" lineNum="82" parent="globals/InMatchMenuDelegate" pc="268435492" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="3" lineNum="80" parent="globals/InMatchMenuDelegate" pc="268435492" symbol="&lt;init&gt;"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="4" lineNum="6" parent="globals/StatsView" pc="268435504" symbol="&lt;init&gt;"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchView.mc" id="5" lineNum="8" parent="globals/MatchView" pc="268435516" symbol="&lt;init&gt;"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="6" lineNum="24" parent="globals/SettingsView" pc="268435528" symbol="&lt;init&gt;"/>
@@ -25,19 +25,19 @@
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\BeachVolleyballApp.mc" id="14" lineNum="22" parent="globals/BeachVolleyballApp" pc="268435720" symbol="onStop"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\BeachVolleyballApp.mc" id="14" lineNum="23" parent="globals/BeachVolleyballApp" pc="268435722" symbol="onStop"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\BeachVolleyballApp.mc" id="14" lineNum="24" parent="globals/BeachVolleyballApp" pc="268435734" symbol="onStop"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="15" lineNum="103" parent="globals/InMatchMenuDelegate" pc="268435747" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="15" lineNum="104" parent="globals/InMatchMenuDelegate" pc="268435749" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="16" lineNum="86" parent="globals/InMatchMenuDelegate" pc="268435765" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="16" lineNum="87" parent="globals/InMatchMenuDelegate" pc="268435767" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="16" lineNum="88" parent="globals/InMatchMenuDelegate" pc="268435779" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="91" parent="globals/InMatchMenuDelegate" pc="268435789" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="92" parent="globals/InMatchMenuDelegate" pc="268435792" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="93" parent="globals/InMatchMenuDelegate" pc="268435801" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="94" parent="globals/InMatchMenuDelegate" pc="268435812" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="95" parent="globals/InMatchMenuDelegate" pc="268435827" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="96" parent="globals/InMatchMenuDelegate" pc="268435845" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="98" parent="globals/InMatchMenuDelegate" pc="268435856" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="99" parent="globals/InMatchMenuDelegate" pc="268435871" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="15" lineNum="101" parent="globals/InMatchMenuDelegate" pc="268435747" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="15" lineNum="102" parent="globals/InMatchMenuDelegate" pc="268435749" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="16" lineNum="84" parent="globals/InMatchMenuDelegate" pc="268435765" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="16" lineNum="85" parent="globals/InMatchMenuDelegate" pc="268435767" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="16" lineNum="86" parent="globals/InMatchMenuDelegate" pc="268435779" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="89" parent="globals/InMatchMenuDelegate" pc="268435789" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="90" parent="globals/InMatchMenuDelegate" pc="268435792" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="91" parent="globals/InMatchMenuDelegate" pc="268435801" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="92" parent="globals/InMatchMenuDelegate" pc="268435812" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="93" parent="globals/InMatchMenuDelegate" pc="268435827" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="94" parent="globals/InMatchMenuDelegate" pc="268435845" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="96" parent="globals/InMatchMenuDelegate" pc="268435856" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="17" lineNum="97" parent="globals/InMatchMenuDelegate" pc="268435871" symbol="onSelect"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="18" lineNum="119" parent="globals/StatsView" pc="268435890" symbol="&lt;globals/StatsView/&lt;&gt;_drawLabelValue&gt;"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="18" lineNum="121" parent="globals/StatsView" pc="268435892" symbol="&lt;globals/StatsView/&lt;&gt;_drawLabelValue&gt;"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="18" lineNum="122" parent="globals/StatsView" pc="268435908" symbol="&lt;globals/StatsView/&lt;&gt;_drawLabelValue&gt;"/>
@@ -373,305 +373,296 @@
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="48" lineNum="242" parent="globals/MatchController" pc="268442950" symbol="addPointB"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="48" lineNum="243" parent="globals/MatchController" pc="268442957" symbol="addPointB"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="48" lineNum="244" parent="globals/MatchController" pc="268442964" symbol="addPointB"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="461" parent="globals/MatchController" pc="268442976" symbol="saveSession"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="463" parent="globals/MatchController" pc="268442978" symbol="saveSession"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="464" parent="globals/MatchController" pc="268442987" symbol="saveSession"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="465" parent="globals/MatchController" pc="268442999" symbol="saveSession"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="466" parent="globals/MatchController" pc="268443011" symbol="saveSession"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="368" parent="globals/MatchController" pc="268443023" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="369" parent="globals/MatchController" pc="268443026" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="373" parent="globals/MatchController" pc="268443070" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="373" parent="globals/MatchController" pc="268443077" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="375" parent="globals/MatchController" pc="268443081" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="376" parent="globals/MatchController" pc="268443094" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="378" parent="globals/MatchController" pc="268443097" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="380" parent="globals/MatchController" pc="268443116" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="381" parent="globals/MatchController" pc="268443131" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="382" parent="globals/MatchController" pc="268443139" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="383" parent="globals/MatchController" pc="268443145" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="384" parent="globals/MatchController" pc="268443162" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="387" parent="globals/MatchController" pc="268443171" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="388" parent="globals/MatchController" pc="268443188" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="392" parent="globals/MatchController" pc="268443194" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="393" parent="globals/MatchController" pc="268443199" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="394" parent="globals/MatchController" pc="268443212" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="395" parent="globals/MatchController" pc="268443220" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="396" parent="globals/MatchController" pc="268443235" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="347" parent="globals/MatchController" pc="268443289" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="348" parent="globals/MatchController" pc="268443291" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="349" parent="globals/MatchController" pc="268443306" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="350" parent="globals/MatchController" pc="268443314" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="351" parent="globals/MatchController" pc="268443322" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="352" parent="globals/MatchController" pc="268443330" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="353" parent="globals/MatchController" pc="268443338" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="354" parent="globals/MatchController" pc="268443355" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="355" parent="globals/MatchController" pc="268443372" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="356" parent="globals/MatchController" pc="268443392" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="358" parent="globals/MatchController" pc="268443412" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="360" parent="globals/MatchController" pc="268443429" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="361" parent="globals/MatchController" pc="268443446" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="362" parent="globals/MatchController" pc="268443459" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="363" parent="globals/MatchController" pc="268443484" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="364" parent="globals/MatchController" pc="268443505" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="414" parent="globals/MatchController" pc="268443523" symbol="elapsedSetMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="415" parent="globals/MatchController" pc="268443525" symbol="elapsedSetMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="415" parent="globals/MatchController" pc="268443534" symbol="elapsedSetMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="416" parent="globals/MatchController" pc="268443539" symbol="elapsedSetMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="189" parent="globals/MatchController" pc="268443556" symbol="onTimerTick"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="190" parent="globals/MatchController" pc="268443558" symbol="onTimerTick"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="192" parent="globals/MatchController" pc="268443573" symbol="onTimerTick"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="193" parent="globals/MatchController" pc="268443594" symbol="onTimerTick"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="195" parent="globals/MatchController" pc="268443605" symbol="onTimerTick"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="153" parent="globals/MatchController" pc="268443617" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="154" parent="globals/MatchController" pc="268443619" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="155" parent="globals/MatchController" pc="268443627" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="156" parent="globals/MatchController" pc="268443635" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="157" parent="globals/MatchController" pc="268443643" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="158" parent="globals/MatchController" pc="268443651" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="159" parent="globals/MatchController" pc="268443660" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="160" parent="globals/MatchController" pc="268443668" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="161" parent="globals/MatchController" pc="268443676" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="162" parent="globals/MatchController" pc="268443684" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="163" parent="globals/MatchController" pc="268443693" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="164" parent="globals/MatchController" pc="268443701" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="165" parent="globals/MatchController" pc="268443709" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="166" parent="globals/MatchController" pc="268443717" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="167" parent="globals/MatchController" pc="268443725" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="168" parent="globals/MatchController" pc="268443742" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="172" parent="globals/MatchController" pc="268443759" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="173" parent="globals/MatchController" pc="268443779" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="175" parent="globals/MatchController" pc="268443799" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="177" parent="globals/MatchController" pc="268443816" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="178" parent="globals/MatchController" pc="268443833" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="179" parent="globals/MatchController" pc="268443845" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="180" parent="globals/MatchController" pc="268443870" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="183" parent="globals/MatchController" pc="268443886" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="186" parent="globals/MatchController" pc="268443893" symbol="startMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="475" parent="globals/MatchController" pc="268443925" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="476" parent="globals/MatchController" pc="268443928" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="477" parent="globals/MatchController" pc="268443942" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="478" parent="globals/MatchController" pc="268443950" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="479" parent="globals/MatchController" pc="268443961" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="480" parent="globals/MatchController" pc="268443968" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="481" parent="globals/MatchController" pc="268443975" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="483" parent="globals/MatchController" pc="268444035" symbol="formatMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="446" parent="globals/MatchController" pc="268444071" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="447" parent="globals/MatchController" pc="268444073" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="449" parent="globals/MatchController" pc="268444082" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="450" parent="globals/MatchController" pc="268444091" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="452" parent="globals/MatchController" pc="268444137" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="453" parent="globals/MatchController" pc="268444146" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="455" parent="globals/MatchController" pc="268444192" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="456" parent="globals/MatchController" pc="268444204" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="457" parent="globals/MatchController" pc="268444216" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="409" parent="globals/MatchController" pc="268444228" symbol="elapsedMatchMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="410" parent="globals/MatchController" pc="268444230" symbol="elapsedMatchMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="410" parent="globals/MatchController" pc="268444239" symbol="elapsedMatchMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="411" parent="globals/MatchController" pc="268444244" symbol="elapsedMatchMs"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="423" parent="globals/MatchController" pc="268444261" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="424" parent="globals/MatchController" pc="268444264" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="429" parent="globals/MatchController" pc="268444296" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="430" parent="globals/MatchController" pc="268444317" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="432" parent="globals/MatchController" pc="268444326" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="437" parent="globals/MatchController" pc="268444408" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="442" parent="globals/MatchController" pc="268444491" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="284" parent="globals/MatchController" pc="268444507" symbol="pointsNeededThisSet"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="285" parent="globals/MatchController" pc="268444510" symbol="pointsNeededThisSet"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="287" parent="globals/MatchController" pc="268444528" symbol="pointsNeededThisSet"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="288" parent="globals/MatchController" pc="268444547" symbol="pointsNeededThisSet"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="290" parent="globals/MatchController" pc="268444561" symbol="pointsNeededThisSet"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="114" parent="globals/MatchController" pc="268444572" symbol="onSensorData"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="115" parent="globals/MatchController" pc="268444574" symbol="onSensorData"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="116" parent="globals/MatchController" pc="268444596" symbol="onSensorData"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="118" parent="globals/MatchController" pc="268444613" symbol="onSensorData"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="119" parent="globals/MatchController" pc="268444635" symbol="onSensorData"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="267" parent="globals/MatchController" pc="268444653" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="268" parent="globals/MatchController" pc="268444655" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="278" parent="globals/MatchController" pc="268444751" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="279" parent="globals/MatchController" pc="268444768" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="107" parent="globals/MatchController" pc="268444795" symbol="stopSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="108" parent="globals/MatchController" pc="268444797" symbol="stopSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="109" parent="globals/MatchController" pc="268444811" symbol="stopSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="110" parent="globals/MatchController" pc="268444827" symbol="stopSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="63" lineNum="401" parent="globals/MatchController" pc="268444840" symbol="acknowledgedSideChange"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="63" lineNum="402" parent="globals/MatchController" pc="268444842" symbol="acknowledgedSideChange"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="294" parent="globals/MatchController" pc="268444851" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="295" parent="globals/MatchController" pc="268444854" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="296" parent="globals/MatchController" pc="268444862" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="297" parent="globals/MatchController" pc="268444884" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="299" parent="globals/MatchController" pc="268444906" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="299" parent="globals/MatchController" pc="268444918" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="301" parent="globals/MatchController" pc="268444922" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="302" parent="globals/MatchController" pc="268444936" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="456" parent="globals/MatchController" pc="268442976" symbol="saveSession"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="458" parent="globals/MatchController" pc="268442978" symbol="saveSession"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="459" parent="globals/MatchController" pc="268442987" symbol="saveSession"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="460" parent="globals/MatchController" pc="268442999" symbol="saveSession"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="49" lineNum="461" parent="globals/MatchController" pc="268443011" symbol="saveSession"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="378" parent="globals/MatchController" pc="268443023" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="379" parent="globals/MatchController" pc="268443026" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="383" parent="globals/MatchController" pc="268443070" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="383" parent="globals/MatchController" pc="268443077" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="385" parent="globals/MatchController" pc="268443081" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="387" parent="globals/MatchController" pc="268443094" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="388" parent="globals/MatchController" pc="268443111" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="389" parent="globals/MatchController" pc="268443124" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="390" parent="globals/MatchController" pc="268443132" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="50" lineNum="391" parent="globals/MatchController" pc="268443147" symbol="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="347" parent="globals/MatchController" pc="268443201" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="348" parent="globals/MatchController" pc="268443203" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="349" parent="globals/MatchController" pc="268443218" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="350" parent="globals/MatchController" pc="268443226" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="352" parent="globals/MatchController" pc="268443234" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="353" parent="globals/MatchController" pc="268443247" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="354" parent="globals/MatchController" pc="268443255" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="355" parent="globals/MatchController" pc="268443280" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="356" parent="globals/MatchController" pc="268443301" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="358" parent="globals/MatchController" pc="268443318" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="359" parent="globals/MatchController" pc="268443326" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="360" parent="globals/MatchController" pc="268443334" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="361" parent="globals/MatchController" pc="268443351" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="362" parent="globals/MatchController" pc="268443368" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="363" parent="globals/MatchController" pc="268443388" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="365" parent="globals/MatchController" pc="268443408" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="367" parent="globals/MatchController" pc="268443425" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="368" parent="globals/MatchController" pc="268443438" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="369" parent="globals/MatchController" pc="268443453" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="51" lineNum="373" parent="globals/MatchController" pc="268443503" symbol="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="409" parent="globals/MatchController" pc="268443515" symbol="elapsedSetMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="410" parent="globals/MatchController" pc="268443517" symbol="elapsedSetMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="410" parent="globals/MatchController" pc="268443526" symbol="elapsedSetMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="52" lineNum="411" parent="globals/MatchController" pc="268443531" symbol="elapsedSetMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="189" parent="globals/MatchController" pc="268443548" symbol="onTimerTick"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="190" parent="globals/MatchController" pc="268443550" symbol="onTimerTick"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="192" parent="globals/MatchController" pc="268443565" symbol="onTimerTick"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="193" parent="globals/MatchController" pc="268443586" symbol="onTimerTick"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="53" lineNum="195" parent="globals/MatchController" pc="268443597" symbol="onTimerTick"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="153" parent="globals/MatchController" pc="268443609" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="154" parent="globals/MatchController" pc="268443611" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="155" parent="globals/MatchController" pc="268443619" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="156" parent="globals/MatchController" pc="268443627" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="157" parent="globals/MatchController" pc="268443635" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="158" parent="globals/MatchController" pc="268443643" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="159" parent="globals/MatchController" pc="268443652" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="160" parent="globals/MatchController" pc="268443660" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="161" parent="globals/MatchController" pc="268443668" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="162" parent="globals/MatchController" pc="268443676" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="163" parent="globals/MatchController" pc="268443685" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="164" parent="globals/MatchController" pc="268443693" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="165" parent="globals/MatchController" pc="268443701" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="166" parent="globals/MatchController" pc="268443709" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="167" parent="globals/MatchController" pc="268443717" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="168" parent="globals/MatchController" pc="268443734" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="172" parent="globals/MatchController" pc="268443751" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="173" parent="globals/MatchController" pc="268443771" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="175" parent="globals/MatchController" pc="268443791" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="177" parent="globals/MatchController" pc="268443808" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="178" parent="globals/MatchController" pc="268443825" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="179" parent="globals/MatchController" pc="268443837" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="180" parent="globals/MatchController" pc="268443862" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="183" parent="globals/MatchController" pc="268443878" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="54" lineNum="186" parent="globals/MatchController" pc="268443885" symbol="startMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="470" parent="globals/MatchController" pc="268443917" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="471" parent="globals/MatchController" pc="268443920" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="472" parent="globals/MatchController" pc="268443934" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="473" parent="globals/MatchController" pc="268443942" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="474" parent="globals/MatchController" pc="268443953" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="475" parent="globals/MatchController" pc="268443960" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="476" parent="globals/MatchController" pc="268443967" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="55" lineNum="478" parent="globals/MatchController" pc="268444027" symbol="formatMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="441" parent="globals/MatchController" pc="268444063" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="442" parent="globals/MatchController" pc="268444065" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="444" parent="globals/MatchController" pc="268444074" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="445" parent="globals/MatchController" pc="268444083" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="447" parent="globals/MatchController" pc="268444129" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="448" parent="globals/MatchController" pc="268444138" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="450" parent="globals/MatchController" pc="268444184" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="451" parent="globals/MatchController" pc="268444196" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="56" lineNum="452" parent="globals/MatchController" pc="268444208" symbol="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="404" parent="globals/MatchController" pc="268444220" symbol="elapsedMatchMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="405" parent="globals/MatchController" pc="268444222" symbol="elapsedMatchMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="405" parent="globals/MatchController" pc="268444231" symbol="elapsedMatchMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="57" lineNum="406" parent="globals/MatchController" pc="268444236" symbol="elapsedMatchMs"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="418" parent="globals/MatchController" pc="268444253" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="419" parent="globals/MatchController" pc="268444256" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="424" parent="globals/MatchController" pc="268444288" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="425" parent="globals/MatchController" pc="268444309" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="427" parent="globals/MatchController" pc="268444318" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="432" parent="globals/MatchController" pc="268444400" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="58" lineNum="437" parent="globals/MatchController" pc="268444483" symbol="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="284" parent="globals/MatchController" pc="268444499" symbol="pointsNeededThisSet"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="285" parent="globals/MatchController" pc="268444502" symbol="pointsNeededThisSet"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="287" parent="globals/MatchController" pc="268444520" symbol="pointsNeededThisSet"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="288" parent="globals/MatchController" pc="268444539" symbol="pointsNeededThisSet"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="59" lineNum="290" parent="globals/MatchController" pc="268444553" symbol="pointsNeededThisSet"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="114" parent="globals/MatchController" pc="268444564" symbol="onSensorData"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="115" parent="globals/MatchController" pc="268444566" symbol="onSensorData"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="116" parent="globals/MatchController" pc="268444588" symbol="onSensorData"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="118" parent="globals/MatchController" pc="268444605" symbol="onSensorData"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="60" lineNum="119" parent="globals/MatchController" pc="268444627" symbol="onSensorData"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="267" parent="globals/MatchController" pc="268444645" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="268" parent="globals/MatchController" pc="268444647" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="278" parent="globals/MatchController" pc="268444743" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="61" lineNum="279" parent="globals/MatchController" pc="268444760" symbol="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="107" parent="globals/MatchController" pc="268444787" symbol="stopSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="108" parent="globals/MatchController" pc="268444789" symbol="stopSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="109" parent="globals/MatchController" pc="268444803" symbol="stopSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="62" lineNum="110" parent="globals/MatchController" pc="268444819" symbol="stopSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="63" lineNum="396" parent="globals/MatchController" pc="268444832" symbol="acknowledgedSideChange"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="63" lineNum="397" parent="globals/MatchController" pc="268444834" symbol="acknowledgedSideChange"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="294" parent="globals/MatchController" pc="268444843" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="295" parent="globals/MatchController" pc="268444846" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="296" parent="globals/MatchController" pc="268444854" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="297" parent="globals/MatchController" pc="268444876" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="299" parent="globals/MatchController" pc="268444898" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="299" parent="globals/MatchController" pc="268444910" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="301" parent="globals/MatchController" pc="268444914" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="302" parent="globals/MatchController" pc="268444928" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="304" parent="globals/MatchController" pc="268444939" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
 <entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="304" parent="globals/MatchController" pc="268444947" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="304" parent="globals/MatchController" pc="268444955" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="304" parent="globals/MatchController" pc="268444973" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="306" parent="globals/MatchController" pc="268444988" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="307" parent="globals/MatchController" pc="268445006" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="308" parent="globals/MatchController" pc="268445028" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="309" parent="globals/MatchController" pc="268445036" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="310" parent="globals/MatchController" pc="268445045" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="312" parent="globals/MatchController" pc="268445073" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="313" parent="globals/MatchController" pc="268445081" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="314" parent="globals/MatchController" pc="268445090" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="138" parent="globals/MatchController" pc="268445099" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="139" parent="globals/MatchController" pc="268445102" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="140" parent="globals/MatchController" pc="268445111" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="141" parent="globals/MatchController" pc="268445120" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="142" parent="globals/MatchController" pc="268445131" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="143" parent="globals/MatchController" pc="268445144" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="144" parent="globals/MatchController" pc="268445166" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="145" parent="globals/MatchController" pc="268445188" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="146" parent="globals/MatchController" pc="268445235" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="95" parent="globals/MatchController" pc="268445274" symbol="initSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="97" parent="globals/MatchController" pc="268445276" symbol="initSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="98" parent="globals/MatchController" pc="268445294" symbol="initSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="101" parent="globals/MatchController" pc="268445320" symbol="initSensors"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="198" parent="globals/MatchController" pc="268445349" symbol="endMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="199" parent="globals/MatchController" pc="268445351" symbol="endMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="200" parent="globals/MatchController" pc="268445359" symbol="endMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="201" parent="globals/MatchController" pc="268445368" symbol="endMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="202" parent="globals/MatchController" pc="268445380" symbol="endMatch"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="318" parent="globals/MatchController" pc="268445388" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="319" parent="globals/MatchController" pc="268445391" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="319" parent="globals/MatchController" pc="268445400" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="320" parent="globals/MatchController" pc="268445404" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="322" parent="globals/MatchController" pc="268445412" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="323" parent="globals/MatchController" pc="268445430" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="324" parent="globals/MatchController" pc="268445452" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="326" parent="globals/MatchController" pc="268445469" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="328" parent="globals/MatchController" pc="268445476" symbol="confirmSetEnd"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="85" parent="globals/MatchController" pc="268445488" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="86" parent="globals/MatchController" pc="268445490" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="87" parent="globals/MatchController" pc="268445515" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="88" parent="globals/MatchController" pc="268445540" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="70" lineNum="139" parent="globals/StatsDelegate" pc="268445570" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="70" lineNum="140" parent="globals/StatsDelegate" pc="268445572" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="70" lineNum="141" parent="globals/StatsDelegate" pc="268445587" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="133" parent="globals/StatsDelegate" pc="268445589" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="134" parent="globals/StatsDelegate" pc="268445591" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="135" parent="globals/StatsDelegate" pc="268445603" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="136" parent="globals/StatsDelegate" pc="268445612" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="72" lineNum="144" parent="globals/StatsDelegate" pc="268445622" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="72" lineNum="145" parent="globals/StatsDelegate" pc="268445624" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="72" lineNum="146" parent="globals/StatsDelegate" pc="268445639" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="62" parent="globals/MatchDelegate" pc="268445641" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="63" parent="globals/MatchDelegate" pc="268445643" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="64" parent="globals/MatchDelegate" pc="268445656" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="65" parent="globals/MatchDelegate" pc="268445671" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="67" parent="globals/MatchDelegate" pc="268445676" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="68" parent="globals/MatchDelegate" pc="268445688" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="26" parent="globals/MatchDelegate" pc="268445690" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="27" parent="globals/MatchDelegate" pc="268445692" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="28" parent="globals/MatchDelegate" pc="268445705" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="29" parent="globals/MatchDelegate" pc="268445717" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="31" parent="globals/MatchDelegate" pc="268445722" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="31" parent="globals/MatchDelegate" pc="268445735" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="32" parent="globals/MatchDelegate" pc="268445740" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="33" parent="globals/MatchDelegate" pc="268445752" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="72" parent="globals/MatchDelegate" pc="268445754" symbol="onMenu"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="73" parent="globals/MatchDelegate" pc="268445757" symbol="onMenu"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="74" parent="globals/MatchDelegate" pc="268445823" symbol="onMenu"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="75" parent="globals/MatchDelegate" pc="268445898" symbol="onMenu"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="76" parent="globals/MatchDelegate" pc="268445973" symbol="onMenu"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="77" parent="globals/MatchDelegate" pc="268446013" symbol="onMenu"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="19" parent="globals/MatchDelegate" pc="268446015" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="20" parent="globals/MatchDelegate" pc="268446017" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="21" parent="globals/MatchDelegate" pc="268446029" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="22" parent="globals/MatchDelegate" pc="268446038" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="37" parent="globals/MatchDelegate" pc="268446048" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="38" parent="globals/MatchDelegate" pc="268446050" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="39" parent="globals/MatchDelegate" pc="268446063" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="40" parent="globals/MatchDelegate" pc="268446075" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="42" parent="globals/MatchDelegate" pc="268446080" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="42" parent="globals/MatchDelegate" pc="268446093" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="43" parent="globals/MatchDelegate" pc="268446098" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="44" parent="globals/MatchDelegate" pc="268446110" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="48" parent="globals/MatchDelegate" pc="268446112" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="49" parent="globals/MatchDelegate" pc="268446115" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="51" parent="globals/MatchDelegate" pc="268446128" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="52" parent="globals/MatchDelegate" pc="268446143" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="55" parent="globals/MatchDelegate" pc="268446148" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="56" parent="globals/MatchDelegate" pc="268446173" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="57" parent="globals/MatchDelegate" pc="268446200" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="58" parent="globals/MatchDelegate" pc="268446219" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="235" parent="globals/SettingsDelegate" pc="268446221" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="236" parent="globals/SettingsDelegate" pc="268446224" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="237" parent="globals/SettingsDelegate" pc="268446240" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="238" parent="globals/SettingsDelegate" pc="268446251" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="241" parent="globals/SettingsDelegate" pc="268446281" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="80" lineNum="223" parent="globals/SettingsDelegate" pc="268446286" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="80" lineNum="224" parent="globals/SettingsDelegate" pc="268446288" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="80" lineNum="225" parent="globals/SettingsDelegate" pc="268446303" symbol="onBack"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="228" parent="globals/SettingsDelegate" pc="268446305" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="229" parent="globals/SettingsDelegate" pc="268446308" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="230" parent="globals/SettingsDelegate" pc="268446320" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="231" parent="globals/SettingsDelegate" pc="268446345" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="232" parent="globals/SettingsDelegate" pc="268446372" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="161" parent="globals/SettingsDelegate" pc="268446392" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="162" parent="globals/SettingsDelegate" pc="268446394" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="163" parent="globals/SettingsDelegate" pc="268446422" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="164" parent="globals/SettingsDelegate" pc="268446433" symbol="onPreviousPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="244" parent="globals/SettingsDelegate" pc="268446435" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="245" parent="globals/SettingsDelegate" pc="268446438" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="246" parent="globals/SettingsDelegate" pc="268446445" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="246" parent="globals/SettingsDelegate" pc="268446453" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="247" parent="globals/SettingsDelegate" pc="268446459" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="154" parent="globals/SettingsDelegate" pc="268446462" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="155" parent="globals/SettingsDelegate" pc="268446464" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="156" parent="globals/SettingsDelegate" pc="268446476" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="157" parent="globals/SettingsDelegate" pc="268446485" symbol="initialize"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="168" parent="globals/SettingsDelegate" pc="268446495" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="169" parent="globals/SettingsDelegate" pc="268446497" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="170" parent="globals/SettingsDelegate" pc="268446525" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="171" parent="globals/SettingsDelegate" pc="268446536" symbol="onNextPage"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="175" parent="globals/SettingsDelegate" pc="268446538" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="176" parent="globals/SettingsDelegate" pc="268446541" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="177" parent="globals/SettingsDelegate" pc="268446554" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="179" parent="globals/SettingsDelegate" pc="268446566" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="180" parent="globals/SettingsDelegate" pc="268446568" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="183" parent="globals/SettingsDelegate" pc="268446583" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="186" parent="globals/SettingsDelegate" pc="268446599" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="189" parent="globals/SettingsDelegate" pc="268446615" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="192" parent="globals/SettingsDelegate" pc="268446631" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="195" parent="globals/SettingsDelegate" pc="268446647" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="198" parent="globals/SettingsDelegate" pc="268446663" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="201" parent="globals/SettingsDelegate" pc="268446679" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="204" parent="globals/SettingsDelegate" pc="268446695" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="208" parent="globals/SettingsDelegate" pc="268446711" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="211" parent="globals/SettingsDelegate" pc="268446727" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="214" parent="globals/SettingsDelegate" pc="268446743" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="181" parent="globals/SettingsDelegate" pc="268446762" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="182" parent="globals/SettingsDelegate" pc="268446769" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="184" parent="globals/SettingsDelegate" pc="268446771" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="185" parent="globals/SettingsDelegate" pc="268446798" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="187" parent="globals/SettingsDelegate" pc="268446801" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="188" parent="globals/SettingsDelegate" pc="268446829" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="190" parent="globals/SettingsDelegate" pc="268446832" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="191" parent="globals/SettingsDelegate" pc="268446860" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="193" parent="globals/SettingsDelegate" pc="268446863" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="194" parent="globals/SettingsDelegate" pc="268446878" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="196" parent="globals/SettingsDelegate" pc="268446881" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="197" parent="globals/SettingsDelegate" pc="268446908" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="199" parent="globals/SettingsDelegate" pc="268446911" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="200" parent="globals/SettingsDelegate" pc="268446938" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="202" parent="globals/SettingsDelegate" pc="268446941" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="203" parent="globals/SettingsDelegate" pc="268446956" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="205" parent="globals/SettingsDelegate" pc="268446959" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="206" parent="globals/SettingsDelegate" pc="268446986" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="207" parent="globals/SettingsDelegate" pc="268447003" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="209" parent="globals/SettingsDelegate" pc="268447006" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="210" parent="globals/SettingsDelegate" pc="268447033" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="212" parent="globals/SettingsDelegate" pc="268447036" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="213" parent="globals/SettingsDelegate" pc="268447063" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="215" parent="globals/SettingsDelegate" pc="268447066" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="216" parent="globals/SettingsDelegate" pc="268447081" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="218" parent="globals/SettingsDelegate" pc="268447084" symbol="onSelect"/>
-<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="219" parent="globals/SettingsDelegate" pc="268447095" symbol="onSelect"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="17" parent="globals/Rez/Layouts" pc="268447097" symbol="MainLayout"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="18" parent="globals/Rez/Layouts" pc="268447108" symbol="MainLayout"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="19" parent="globals/Rez/Layouts" pc="268447192" symbol="MainLayout"/>
-<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="21" parent="globals/Rez/Layouts" pc="268447228" symbol="MainLayout"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="304" parent="globals/MatchController" pc="268444965" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="306" parent="globals/MatchController" pc="268444980" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="307" parent="globals/MatchController" pc="268444998" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="308" parent="globals/MatchController" pc="268445020" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="309" parent="globals/MatchController" pc="268445028" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="310" parent="globals/MatchController" pc="268445037" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="312" parent="globals/MatchController" pc="268445065" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="313" parent="globals/MatchController" pc="268445073" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="64" lineNum="314" parent="globals/MatchController" pc="268445082" symbol="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="138" parent="globals/MatchController" pc="268445091" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="139" parent="globals/MatchController" pc="268445094" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="140" parent="globals/MatchController" pc="268445103" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="141" parent="globals/MatchController" pc="268445112" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="142" parent="globals/MatchController" pc="268445123" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="143" parent="globals/MatchController" pc="268445136" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="144" parent="globals/MatchController" pc="268445158" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="145" parent="globals/MatchController" pc="268445180" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="65" lineNum="146" parent="globals/MatchController" pc="268445227" symbol="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="95" parent="globals/MatchController" pc="268445266" symbol="initSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="97" parent="globals/MatchController" pc="268445268" symbol="initSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="98" parent="globals/MatchController" pc="268445286" symbol="initSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="66" lineNum="101" parent="globals/MatchController" pc="268445312" symbol="initSensors"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="198" parent="globals/MatchController" pc="268445341" symbol="endMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="199" parent="globals/MatchController" pc="268445343" symbol="endMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="200" parent="globals/MatchController" pc="268445351" symbol="endMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="201" parent="globals/MatchController" pc="268445360" symbol="endMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="67" lineNum="202" parent="globals/MatchController" pc="268445372" symbol="endMatch"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="318" parent="globals/MatchController" pc="268445380" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="319" parent="globals/MatchController" pc="268445383" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="319" parent="globals/MatchController" pc="268445392" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="320" parent="globals/MatchController" pc="268445396" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="322" parent="globals/MatchController" pc="268445404" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="323" parent="globals/MatchController" pc="268445422" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="324" parent="globals/MatchController" pc="268445444" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="326" parent="globals/MatchController" pc="268445461" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="68" lineNum="328" parent="globals/MatchController" pc="268445468" symbol="confirmSetEnd"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="85" parent="globals/MatchController" pc="268445480" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="86" parent="globals/MatchController" pc="268445482" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="87" parent="globals/MatchController" pc="268445507" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchController.mc" id="69" lineNum="88" parent="globals/MatchController" pc="268445532" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="70" lineNum="139" parent="globals/StatsDelegate" pc="268445562" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="70" lineNum="140" parent="globals/StatsDelegate" pc="268445564" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="70" lineNum="141" parent="globals/StatsDelegate" pc="268445579" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="133" parent="globals/StatsDelegate" pc="268445581" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="134" parent="globals/StatsDelegate" pc="268445583" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="135" parent="globals/StatsDelegate" pc="268445595" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="71" lineNum="136" parent="globals/StatsDelegate" pc="268445604" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="72" lineNum="144" parent="globals/StatsDelegate" pc="268445614" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="72" lineNum="145" parent="globals/StatsDelegate" pc="268445616" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\StatsView.mc" id="72" lineNum="146" parent="globals/StatsDelegate" pc="268445631" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="60" parent="globals/MatchDelegate" pc="268445633" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="61" parent="globals/MatchDelegate" pc="268445635" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="62" parent="globals/MatchDelegate" pc="268445648" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="63" parent="globals/MatchDelegate" pc="268445663" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="65" parent="globals/MatchDelegate" pc="268445668" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="73" lineNum="66" parent="globals/MatchDelegate" pc="268445680" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="26" parent="globals/MatchDelegate" pc="268445682" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="27" parent="globals/MatchDelegate" pc="268445684" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="28" parent="globals/MatchDelegate" pc="268445697" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="29" parent="globals/MatchDelegate" pc="268445709" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="31" parent="globals/MatchDelegate" pc="268445714" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="74" lineNum="32" parent="globals/MatchDelegate" pc="268445726" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="70" parent="globals/MatchDelegate" pc="268445728" symbol="onMenu"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="71" parent="globals/MatchDelegate" pc="268445731" symbol="onMenu"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="72" parent="globals/MatchDelegate" pc="268445797" symbol="onMenu"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="73" parent="globals/MatchDelegate" pc="268445872" symbol="onMenu"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="74" parent="globals/MatchDelegate" pc="268445947" symbol="onMenu"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="75" lineNum="75" parent="globals/MatchDelegate" pc="268445987" symbol="onMenu"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="19" parent="globals/MatchDelegate" pc="268445989" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="20" parent="globals/MatchDelegate" pc="268445991" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="21" parent="globals/MatchDelegate" pc="268446003" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="76" lineNum="22" parent="globals/MatchDelegate" pc="268446012" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="36" parent="globals/MatchDelegate" pc="268446022" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="37" parent="globals/MatchDelegate" pc="268446024" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="38" parent="globals/MatchDelegate" pc="268446037" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="39" parent="globals/MatchDelegate" pc="268446049" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="41" parent="globals/MatchDelegate" pc="268446054" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="77" lineNum="42" parent="globals/MatchDelegate" pc="268446066" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="46" parent="globals/MatchDelegate" pc="268446068" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="47" parent="globals/MatchDelegate" pc="268446071" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="49" parent="globals/MatchDelegate" pc="268446084" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="50" parent="globals/MatchDelegate" pc="268446099" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="53" parent="globals/MatchDelegate" pc="268446104" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="54" parent="globals/MatchDelegate" pc="268446129" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="55" parent="globals/MatchDelegate" pc="268446156" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\MatchDelegate.mc" id="78" lineNum="56" parent="globals/MatchDelegate" pc="268446175" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="235" parent="globals/SettingsDelegate" pc="268446177" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="236" parent="globals/SettingsDelegate" pc="268446180" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="237" parent="globals/SettingsDelegate" pc="268446196" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="238" parent="globals/SettingsDelegate" pc="268446207" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="79" lineNum="241" parent="globals/SettingsDelegate" pc="268446237" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="80" lineNum="223" parent="globals/SettingsDelegate" pc="268446242" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="80" lineNum="224" parent="globals/SettingsDelegate" pc="268446244" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="80" lineNum="225" parent="globals/SettingsDelegate" pc="268446259" symbol="onBack"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="228" parent="globals/SettingsDelegate" pc="268446261" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="229" parent="globals/SettingsDelegate" pc="268446264" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="230" parent="globals/SettingsDelegate" pc="268446276" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="231" parent="globals/SettingsDelegate" pc="268446301" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="81" lineNum="232" parent="globals/SettingsDelegate" pc="268446328" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="161" parent="globals/SettingsDelegate" pc="268446348" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="162" parent="globals/SettingsDelegate" pc="268446350" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="163" parent="globals/SettingsDelegate" pc="268446378" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="82" lineNum="164" parent="globals/SettingsDelegate" pc="268446389" symbol="onPreviousPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="244" parent="globals/SettingsDelegate" pc="268446391" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="245" parent="globals/SettingsDelegate" pc="268446394" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="246" parent="globals/SettingsDelegate" pc="268446401" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="246" parent="globals/SettingsDelegate" pc="268446409" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="83" lineNum="247" parent="globals/SettingsDelegate" pc="268446415" symbol="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="154" parent="globals/SettingsDelegate" pc="268446418" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="155" parent="globals/SettingsDelegate" pc="268446420" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="156" parent="globals/SettingsDelegate" pc="268446432" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="84" lineNum="157" parent="globals/SettingsDelegate" pc="268446441" symbol="initialize"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="168" parent="globals/SettingsDelegate" pc="268446451" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="169" parent="globals/SettingsDelegate" pc="268446453" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="170" parent="globals/SettingsDelegate" pc="268446481" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="85" lineNum="171" parent="globals/SettingsDelegate" pc="268446492" symbol="onNextPage"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="175" parent="globals/SettingsDelegate" pc="268446494" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="176" parent="globals/SettingsDelegate" pc="268446497" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="177" parent="globals/SettingsDelegate" pc="268446510" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="179" parent="globals/SettingsDelegate" pc="268446522" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="180" parent="globals/SettingsDelegate" pc="268446524" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="183" parent="globals/SettingsDelegate" pc="268446539" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="186" parent="globals/SettingsDelegate" pc="268446555" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="189" parent="globals/SettingsDelegate" pc="268446571" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="192" parent="globals/SettingsDelegate" pc="268446587" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="195" parent="globals/SettingsDelegate" pc="268446603" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="198" parent="globals/SettingsDelegate" pc="268446619" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="201" parent="globals/SettingsDelegate" pc="268446635" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="204" parent="globals/SettingsDelegate" pc="268446651" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="208" parent="globals/SettingsDelegate" pc="268446667" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="211" parent="globals/SettingsDelegate" pc="268446683" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="214" parent="globals/SettingsDelegate" pc="268446699" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="181" parent="globals/SettingsDelegate" pc="268446718" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="182" parent="globals/SettingsDelegate" pc="268446725" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="184" parent="globals/SettingsDelegate" pc="268446727" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="185" parent="globals/SettingsDelegate" pc="268446754" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="187" parent="globals/SettingsDelegate" pc="268446757" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="188" parent="globals/SettingsDelegate" pc="268446785" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="190" parent="globals/SettingsDelegate" pc="268446788" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="191" parent="globals/SettingsDelegate" pc="268446816" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="193" parent="globals/SettingsDelegate" pc="268446819" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="194" parent="globals/SettingsDelegate" pc="268446834" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="196" parent="globals/SettingsDelegate" pc="268446837" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="197" parent="globals/SettingsDelegate" pc="268446864" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="199" parent="globals/SettingsDelegate" pc="268446867" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="200" parent="globals/SettingsDelegate" pc="268446894" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="202" parent="globals/SettingsDelegate" pc="268446897" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="203" parent="globals/SettingsDelegate" pc="268446912" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="205" parent="globals/SettingsDelegate" pc="268446915" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="206" parent="globals/SettingsDelegate" pc="268446942" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="207" parent="globals/SettingsDelegate" pc="268446959" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="209" parent="globals/SettingsDelegate" pc="268446962" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="210" parent="globals/SettingsDelegate" pc="268446989" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="212" parent="globals/SettingsDelegate" pc="268446992" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="213" parent="globals/SettingsDelegate" pc="268447019" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="215" parent="globals/SettingsDelegate" pc="268447022" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="216" parent="globals/SettingsDelegate" pc="268447037" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="218" parent="globals/SettingsDelegate" pc="268447040" symbol="onSelect"/>
+<entry filename="C:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\source\\SettingsView.mc" id="86" lineNum="219" parent="globals/SettingsDelegate" pc="268447051" symbol="onSelect"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="17" parent="globals/Rez/Layouts" pc="268447053" symbol="MainLayout"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="18" parent="globals/Rez/Layouts" pc="268447064" symbol="MainLayout"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="19" parent="globals/Rez/Layouts" pc="268447148" symbol="MainLayout"/>
+<entry filename="c:\\Users\\petla\\Sources\\BeachVolleyballGarmin\\bin\\gen\\006-B3905-00\\source\\Rez.mcgen" id="87" lineNum="21" parent="globals/Rez/Layouts" pc="268447184" symbol="MainLayout"/>
 </pcToLineNum>
 <symbolTable>
 <entry id="105" method="true" symbol="stopSensors"/>
@@ -1036,57 +1027,55 @@
 <entry arg="true" endPc="268442481" name="winner" stackId="1" startPc="268442378"/>
 <entry endPc="268442480" name="now" stackId="2" startPc="268442381"/>
 <entry endPc="268442698" name="prev" stackId="1" startPc="268442485"/>
-<entry endPc="268443287" name="interval" stackId="1" startPc="268443026"/>
-<entry endPc="268443287" name="total" stackId="2" startPc="268443026"/>
-<entry endPc="268443287" name="shouldChange" stackId="3" startPc="268443026"/>
-<entry endPc="268443167" name="halfTarget" stackId="4" startPc="268443116"/>
-<entry arg="true" endPc="268444070" name="ms" stackId="1" startPc="268443925"/>
-<entry endPc="268444070" name="totalSec" stackId="2" startPc="268443928"/>
-<entry endPc="268444070" name="h" stackId="3" startPc="268443928"/>
-<entry endPc="268444070" name="m" stackId="4" startPc="268443928"/>
-<entry endPc="268444070" name="s" stackId="5" startPc="268443928"/>
-<entry endPc="268444505" name="opts" stackId="1" startPc="268444264"/>
-<entry endPc="268444571" name="setsNeeded" stackId="1" startPc="268444510"/>
-<entry arg="true" endPc="268444652" name="info" stackId="1" startPc="268444572"/>
-<entry endPc="268445097" name="pts" stackId="1" startPc="268444854"/>
-<entry endPc="268445097" name="aWon" stackId="2" startPc="268444854"/>
-<entry endPc="268445097" name="bWon" stackId="3" startPc="268444854"/>
-<entry endPc="268445097" name="winner" stackId="4" startPc="268444854"/>
-<entry endPc="268445097" name="setsNeeded" stackId="5" startPc="268444854"/>
-<entry arg="true" endPc="268445273" name="a" stackId="1" startPc="268445099"/>
-<entry arg="true" endPc="268445273" name="b" stackId="2" startPc="268445099"/>
-<entry endPc="268445273" name="la" stackId="3" startPc="268445102"/>
-<entry endPc="268445273" name="lb" stackId="4" startPc="268445102"/>
-<entry endPc="268445273" name="dLat" stackId="5" startPc="268445102"/>
-<entry endPc="268445273" name="dLon" stackId="6" startPc="268445102"/>
-<entry endPc="268445273" name="sinLat" stackId="7" startPc="268445102"/>
-<entry endPc="268445273" name="sinLon" stackId="8" startPc="268445102"/>
-<entry endPc="268445273" name="h" stackId="9" startPc="268445102"/>
-<entry arg="true" endPc="268445387" name="winner" stackId="1" startPc="268445349"/>
-<entry endPc="268445486" name="setsNeeded" stackId="1" startPc="268445391"/>
-<entry arg="true" endPc="268445621" name="view" stackId="1" startPc="268445589"/>
-<entry arg="true" endPc="268445621" name="ctrl" stackId="2" startPc="268445589"/>
-<entry endPc="268446014" name="menu" stackId="1" startPc="268445757"/>
-<entry arg="true" endPc="268446047" name="view" stackId="1" startPc="268446015"/>
-<entry arg="true" endPc="268446047" name="ctrl" stackId="2" startPc="268446015"/>
-<entry endPc="268446220" name="statsView" stackId="1" startPc="268446115"/>
-<entry endPc="268446220" name="statsDelegate" stackId="2" startPc="268446115"/>
-<entry arg="true" endPc="268446285" name="current" stackId="1" startPc="268446221"/>
-<entry arg="true" endPc="268446285" name="options" stackId="2" startPc="268446221"/>
-<entry endPc="268446280" name="i" stackId="3" startPc="268446240"/>
-<entry endPc="268446390" name="matchView" stackId="1" startPc="268446308"/>
-<entry endPc="268446390" name="matchDelegate" stackId="2" startPc="268446308"/>
-<entry arg="true" endPc="268446461" name="current" stackId="1" startPc="268446435"/>
-<entry arg="true" endPc="268446461" name="min" stackId="2" startPc="268446435"/>
-<entry arg="true" endPc="268446461" name="max" stackId="3" startPc="268446435"/>
-<entry arg="true" endPc="268446461" name="step" stackId="4" startPc="268446435"/>
-<entry endPc="268446461" name="next" stackId="5" startPc="268446438"/>
-<entry arg="true" endPc="268446494" name="view" stackId="1" startPc="268446462"/>
-<entry arg="true" endPc="268446494" name="ctrl" stackId="2" startPc="268446462"/>
-<entry endPc="268447096" name="item" stackId="1" startPc="268446541"/>
-<entry endPc="268447096" name="cfg" stackId="2" startPc="268446541"/>
-<entry arg="true" endPc="268447237" name="dc" stackId="1" startPc="268447097"/>
-<entry endPc="268447237" name="rez_cmp_local_bitmap_id_monkey" stackId="2" startPc="268447108"/>
+<entry endPc="268443199" name="interval" stackId="1" startPc="268443026"/>
+<entry endPc="268443199" name="total" stackId="2" startPc="268443026"/>
+<entry arg="true" endPc="268444062" name="ms" stackId="1" startPc="268443917"/>
+<entry endPc="268444062" name="totalSec" stackId="2" startPc="268443920"/>
+<entry endPc="268444062" name="h" stackId="3" startPc="268443920"/>
+<entry endPc="268444062" name="m" stackId="4" startPc="268443920"/>
+<entry endPc="268444062" name="s" stackId="5" startPc="268443920"/>
+<entry endPc="268444497" name="opts" stackId="1" startPc="268444256"/>
+<entry endPc="268444563" name="setsNeeded" stackId="1" startPc="268444502"/>
+<entry arg="true" endPc="268444644" name="info" stackId="1" startPc="268444564"/>
+<entry endPc="268445089" name="pts" stackId="1" startPc="268444846"/>
+<entry endPc="268445089" name="aWon" stackId="2" startPc="268444846"/>
+<entry endPc="268445089" name="bWon" stackId="3" startPc="268444846"/>
+<entry endPc="268445089" name="winner" stackId="4" startPc="268444846"/>
+<entry endPc="268445089" name="setsNeeded" stackId="5" startPc="268444846"/>
+<entry arg="true" endPc="268445265" name="a" stackId="1" startPc="268445091"/>
+<entry arg="true" endPc="268445265" name="b" stackId="2" startPc="268445091"/>
+<entry endPc="268445265" name="la" stackId="3" startPc="268445094"/>
+<entry endPc="268445265" name="lb" stackId="4" startPc="268445094"/>
+<entry endPc="268445265" name="dLat" stackId="5" startPc="268445094"/>
+<entry endPc="268445265" name="dLon" stackId="6" startPc="268445094"/>
+<entry endPc="268445265" name="sinLat" stackId="7" startPc="268445094"/>
+<entry endPc="268445265" name="sinLon" stackId="8" startPc="268445094"/>
+<entry endPc="268445265" name="h" stackId="9" startPc="268445094"/>
+<entry arg="true" endPc="268445379" name="winner" stackId="1" startPc="268445341"/>
+<entry endPc="268445478" name="setsNeeded" stackId="1" startPc="268445383"/>
+<entry arg="true" endPc="268445613" name="view" stackId="1" startPc="268445581"/>
+<entry arg="true" endPc="268445613" name="ctrl" stackId="2" startPc="268445581"/>
+<entry endPc="268445988" name="menu" stackId="1" startPc="268445731"/>
+<entry arg="true" endPc="268446021" name="view" stackId="1" startPc="268445989"/>
+<entry arg="true" endPc="268446021" name="ctrl" stackId="2" startPc="268445989"/>
+<entry endPc="268446176" name="statsView" stackId="1" startPc="268446071"/>
+<entry endPc="268446176" name="statsDelegate" stackId="2" startPc="268446071"/>
+<entry arg="true" endPc="268446241" name="current" stackId="1" startPc="268446177"/>
+<entry arg="true" endPc="268446241" name="options" stackId="2" startPc="268446177"/>
+<entry endPc="268446236" name="i" stackId="3" startPc="268446196"/>
+<entry endPc="268446346" name="matchView" stackId="1" startPc="268446264"/>
+<entry endPc="268446346" name="matchDelegate" stackId="2" startPc="268446264"/>
+<entry arg="true" endPc="268446417" name="current" stackId="1" startPc="268446391"/>
+<entry arg="true" endPc="268446417" name="min" stackId="2" startPc="268446391"/>
+<entry arg="true" endPc="268446417" name="max" stackId="3" startPc="268446391"/>
+<entry arg="true" endPc="268446417" name="step" stackId="4" startPc="268446391"/>
+<entry endPc="268446417" name="next" stackId="5" startPc="268446394"/>
+<entry arg="true" endPc="268446450" name="view" stackId="1" startPc="268446418"/>
+<entry arg="true" endPc="268446450" name="ctrl" stackId="2" startPc="268446418"/>
+<entry endPc="268447052" name="item" stackId="1" startPc="268446497"/>
+<entry endPc="268447052" name="cfg" stackId="2" startPc="268446497"/>
+<entry arg="true" endPc="268447193" name="dc" stackId="1" startPc="268447053"/>
+<entry endPc="268447193" name="rez_cmp_local_bitmap_id_monkey" stackId="2" startPc="268447064"/>
 </localVars>
 <deviceInfo deviceVersion="5c7ae9cf907f88c116a91dc4ffd75be9b5b7d2e9" partNumber="006-B3905-00"/>
 <annotations>
@@ -1395,135 +1384,135 @@
 <functionEntry accessMode="public" endPc="268443022" name="saveSession" parent="MatchController" startPc="268442976">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268443288" name="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;" parent="MatchController" startPc="268443023">
+<functionEntry accessMode="private" endPc="268443200" name="&lt;globals/MatchController/&lt;&gt;_checkSideChange&gt;" parent="MatchController" startPc="268443023">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268443522" name="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;" parent="MatchController" startPc="268443289">
+<functionEntry accessMode="private" endPc="268443514" name="&lt;globals/MatchController/&lt;&gt;_startNewSet&gt;" parent="MatchController" startPc="268443201">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268443555" name="elapsedSetMs" parent="MatchController" startPc="268443523">
+<functionEntry accessMode="public" endPc="268443547" name="elapsedSetMs" parent="MatchController" startPc="268443515">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268443616" name="onTimerTick" parent="MatchController" startPc="268443556">
+<functionEntry accessMode="public" endPc="268443608" name="onTimerTick" parent="MatchController" startPc="268443548">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268443924" name="startMatch" parent="MatchController" startPc="268443617">
+<functionEntry accessMode="public" endPc="268443916" name="startMatch" parent="MatchController" startPc="268443609">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268444070" name="formatMs" parent="MatchController" startPc="268443925">
+<functionEntry accessMode="public" endPc="268444062" name="formatMs" parent="MatchController" startPc="268443917">
 <param id="ms"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268444227" name="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;" parent="MatchController" startPc="268444071">
+<functionEntry accessMode="private" endPc="268444219" name="&lt;globals/MatchController/&lt;&gt;_stopFitSession&gt;" parent="MatchController" startPc="268444063">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268444260" name="elapsedMatchMs" parent="MatchController" startPc="268444228">
+<functionEntry accessMode="public" endPc="268444252" name="elapsedMatchMs" parent="MatchController" startPc="268444220">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268444506" name="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;" parent="MatchController" startPc="268444261">
+<functionEntry accessMode="private" endPc="268444498" name="&lt;globals/MatchController/&lt;&gt;_startFitSession&gt;" parent="MatchController" startPc="268444253">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268444571" name="pointsNeededThisSet" parent="MatchController" startPc="268444507">
+<functionEntry accessMode="public" endPc="268444563" name="pointsNeededThisSet" parent="MatchController" startPc="268444499">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268444652" name="onSensorData" parent="MatchController" startPc="268444572">
+<functionEntry accessMode="public" endPc="268444644" name="onSensorData" parent="MatchController" startPc="268444564">
 <param id="info"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268444794" name="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;" parent="MatchController" startPc="268444653">
+<functionEntry accessMode="private" endPc="268444786" name="&lt;globals/MatchController/&lt;&gt;_pushHistory&gt;" parent="MatchController" startPc="268444645">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268444839" name="stopSensors" parent="MatchController" startPc="268444795">
+<functionEntry accessMode="public" endPc="268444831" name="stopSensors" parent="MatchController" startPc="268444787">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268444850" name="acknowledgedSideChange" parent="MatchController" startPc="268444840">
+<functionEntry accessMode="public" endPc="268444842" name="acknowledgedSideChange" parent="MatchController" startPc="268444832">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268445098" name="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;" parent="MatchController" startPc="268444851">
+<functionEntry accessMode="private" endPc="268445090" name="&lt;globals/MatchController/&lt;&gt;_checkSetEnd&gt;" parent="MatchController" startPc="268444843">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268445273" name="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;" parent="MatchController" startPc="268445099">
+<functionEntry accessMode="private" endPc="268445265" name="&lt;globals/MatchController/&lt;&gt;calcDistanceM&gt;" parent="MatchController" startPc="268445091">
 <param id="a"/>
 <param id="b"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445348" name="initSensors" parent="MatchController" startPc="268445274">
+<functionEntry accessMode="public" endPc="268445340" name="initSensors" parent="MatchController" startPc="268445266">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445387" name="endMatch" parent="MatchController" startPc="268445349">
+<functionEntry accessMode="public" endPc="268445379" name="endMatch" parent="MatchController" startPc="268445341">
 <param id="winner"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445487" name="confirmSetEnd" parent="MatchController" startPc="268445388">
+<functionEntry accessMode="public" endPc="268445479" name="confirmSetEnd" parent="MatchController" startPc="268445380">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445569" name="initialize" parent="MatchController" startPc="268445488">
+<functionEntry accessMode="public" endPc="268445561" name="initialize" parent="MatchController" startPc="268445480">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445588" name="onBack" parent="StatsDelegate" startPc="268445570">
+<functionEntry accessMode="public" endPc="268445580" name="onBack" parent="StatsDelegate" startPc="268445562">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445621" name="initialize" parent="StatsDelegate" startPc="268445589">
+<functionEntry accessMode="public" endPc="268445613" name="initialize" parent="StatsDelegate" startPc="268445581">
 <param id="view"/>
 <param id="ctrl"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445640" name="onSelect" parent="StatsDelegate" startPc="268445622">
+<functionEntry accessMode="public" endPc="268445632" name="onSelect" parent="StatsDelegate" startPc="268445614">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445689" name="onBack" parent="MatchDelegate" startPc="268445641">
+<functionEntry accessMode="public" endPc="268445681" name="onBack" parent="MatchDelegate" startPc="268445633">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268445753" name="onPreviousPage" parent="MatchDelegate" startPc="268445690">
+<functionEntry accessMode="public" endPc="268445727" name="onPreviousPage" parent="MatchDelegate" startPc="268445682">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446014" name="onMenu" parent="MatchDelegate" startPc="268445754">
+<functionEntry accessMode="public" endPc="268445988" name="onMenu" parent="MatchDelegate" startPc="268445728">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446047" name="initialize" parent="MatchDelegate" startPc="268446015">
+<functionEntry accessMode="public" endPc="268446021" name="initialize" parent="MatchDelegate" startPc="268445989">
 <param id="view"/>
 <param id="ctrl"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446111" name="onNextPage" parent="MatchDelegate" startPc="268446048">
+<functionEntry accessMode="public" endPc="268446067" name="onNextPage" parent="MatchDelegate" startPc="268446022">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446220" name="onSelect" parent="MatchDelegate" startPc="268446112">
+<functionEntry accessMode="public" endPc="268446176" name="onSelect" parent="MatchDelegate" startPc="268446068">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268446285" name="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;" parent="SettingsDelegate" startPc="268446221">
+<functionEntry accessMode="private" endPc="268446241" name="&lt;globals/SettingsDelegate/&lt;&gt;_cycle&gt;" parent="SettingsDelegate" startPc="268446177">
 <param id="current"/>
 <param id="options"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446304" name="onBack" parent="SettingsDelegate" startPc="268446286">
+<functionEntry accessMode="public" endPc="268446260" name="onBack" parent="SettingsDelegate" startPc="268446242">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268446391" name="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;" parent="SettingsDelegate" startPc="268446305">
+<functionEntry accessMode="private" endPc="268446347" name="&lt;globals/SettingsDelegate/&lt;&gt;_startMatch&gt;" parent="SettingsDelegate" startPc="268446261">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446434" name="onPreviousPage" parent="SettingsDelegate" startPc="268446392">
+<functionEntry accessMode="public" endPc="268446390" name="onPreviousPage" parent="SettingsDelegate" startPc="268446348">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="private" endPc="268446461" name="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;" parent="SettingsDelegate" startPc="268446435">
+<functionEntry accessMode="private" endPc="268446417" name="&lt;globals/SettingsDelegate/&lt;&gt;_cycleNum&gt;" parent="SettingsDelegate" startPc="268446391">
 <param id="current"/>
 <param id="min"/>
 <param id="max"/>
 <param id="step"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446494" name="initialize" parent="SettingsDelegate" startPc="268446462">
+<functionEntry accessMode="public" endPc="268446450" name="initialize" parent="SettingsDelegate" startPc="268446418">
 <param id="view"/>
 <param id="ctrl"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268446537" name="onNextPage" parent="SettingsDelegate" startPc="268446495">
+<functionEntry accessMode="public" endPc="268446493" name="onNextPage" parent="SettingsDelegate" startPc="268446451">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268447096" name="onSelect" parent="SettingsDelegate" startPc="268446538">
+<functionEntry accessMode="public" endPc="268447052" name="onSelect" parent="SettingsDelegate" startPc="268446494">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268447237" name="MainLayout" parent="Layouts" startPc="268447097">
+<functionEntry accessMode="public" endPc="268447193" name="MainLayout" parent="Layouts" startPc="268447053">
 <param id="dc"/>
 <documentation/>
 </functionEntry>

@@ -40,7 +40,7 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_19_68_23_4_
     }
     [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 26; @symbol_functiondef = [onPreviousPage,26,13,27]; @symbol_return<0> = [Boolean,26,33,40]; ]
     function onPreviousPage() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_26_41_34_4_start:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_26_41_33_4_start:
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 27 8 ]
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_27_8_30_8_if_stmt:
         symbol [ _ctrl %tmp.2 27 12 17 ];
@@ -63,424 +63,394 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_27_32_30_8_
         goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_27_8_30_8_if_end;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_27_8_30_8_if_end:
 [ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 31 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_31_8_31_52_if_stmt:
-        symbol [ _ctrl %tmp.9 31 12 17 ];
+        symbol [ _ctrl %tmp.9 31 8 13 ];
         %tmp.9 = getv ? :_ctrl;
-        symbol [ pendingSideChange %tmp.10 31 18 35 ];
-        %tmp.10 = getv %tmp.9 :pendingSideChange;
-        bf %tmp.10 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_31_8_31_52_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_31_8_31_52_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_31_37_31_52_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 31 39 ]
+        symbol [ addPointA %tmp.10 31 14 23 ];
+        %tmp.10 = getv function %tmp.9 :addPointA;
+        invoke %tmp.9 %tmp.10();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 32 8 ]
         %tmp.11 = true;
         ret %tmp.11;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_31_37_31_52_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_31_8_31_52_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_31_8_31_52_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 32 8 ]
-        symbol [ _ctrl %tmp.13 32 8 13 ];
-        %tmp.13 = getv ? :_ctrl;
-        symbol [ addPointA %tmp.14 32 14 23 ];
-        %tmp.14 = getv function %tmp.13 :addPointA;
-        invoke %tmp.13 %tmp.14();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 33 8 ]
-        %tmp.15 = true;
-        ret %tmp.15;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_26_41_34_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_26_41_33_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 37; @symbol_functiondef = [onNextPage,37,13,23]; @symbol_return<0> = [Boolean,37,29,36]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 36; @symbol_functiondef = [onNextPage,36,13,23]; @symbol_return<0> = [Boolean,36,29,36]; ]
     function onNextPage() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_37_45_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 38 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_38_8_41_8_if_stmt:
-        symbol [ _ctrl %tmp.2 38 12 17 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_36_37_43_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 37 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_8_40_8_if_stmt:
+        symbol [ _ctrl %tmp.2 37 12 17 ];
         %tmp.2 = getv ? :_ctrl;
-        symbol [ setJustEnded %tmp.3 38 18 30 ];
+        symbol [ setJustEnded %tmp.3 37 18 30 ];
         %tmp.3 = getv %tmp.2 :setJustEnded;
-        bf %tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_38_8_41_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_38_8_41_8_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_38_32_41_8_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 39 12 ]
-        symbol [ _ctrl %tmp.5 39 12 17 ];
+        bf %tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_8_40_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_8_40_8_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_32_40_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 38 12 ]
+        symbol [ _ctrl %tmp.5 38 12 17 ];
         %tmp.5 = getv ? :_ctrl;
-        symbol [ confirmSetEnd %tmp.6 39 18 31 ];
+        symbol [ confirmSetEnd %tmp.6 38 18 31 ];
         %tmp.6 = getv function %tmp.5 :confirmSetEnd;
         invoke %tmp.5 %tmp.6();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 40 12 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 39 12 ]
         %tmp.7 = true;
         ret %tmp.7;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_38_32_41_8_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_38_8_41_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_38_8_41_8_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 42 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_42_8_42_52_if_stmt:
-        symbol [ _ctrl %tmp.9 42 12 17 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_32_40_8_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_8_40_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_8_40_8_if_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 41 8 ]
+        symbol [ _ctrl %tmp.9 41 8 13 ];
         %tmp.9 = getv ? :_ctrl;
-        symbol [ pendingSideChange %tmp.10 42 18 35 ];
-        %tmp.10 = getv %tmp.9 :pendingSideChange;
-        bf %tmp.10 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_42_8_42_52_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_42_8_42_52_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_42_37_42_52_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 42 39 ]
+        symbol [ addPointB %tmp.10 41 14 23 ];
+        %tmp.10 = getv function %tmp.9 :addPointB;
+        invoke %tmp.9 %tmp.10();
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 42 8 ]
         %tmp.11 = true;
         ret %tmp.11;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_42_37_42_52_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_42_8_42_52_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_42_8_42_52_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 43 8 ]
-        symbol [ _ctrl %tmp.13 43 8 13 ];
-        %tmp.13 = getv ? :_ctrl;
-        symbol [ addPointB %tmp.14 43 14 23 ];
-        %tmp.14 = getv function %tmp.13 :addPointB;
-        invoke %tmp.13 %tmp.14();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 44 8 ]
-        %tmp.15 = true;
-        ret %tmp.15;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_37_37_45_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_36_37_43_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 48; @symbol_functiondef = [onSelect,48,13,21]; @symbol_return<0> = [Boolean,48,27,34]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 46; @symbol_functiondef = [onSelect,46,13,21]; @symbol_return<0> = [Boolean,46,27,34]; ]
     function onSelect() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_48_35_59_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 49 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_49_8_53_8_if_stmt:
-        symbol [ _ctrl %tmp.2 49 12 17 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_46_35_57_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 47 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_47_8_51_8_if_stmt:
+        symbol [ _ctrl %tmp.2 47 12 17 ];
         %tmp.2 = getv ? :_ctrl;
-        symbol [ matchFinished %tmp.3 49 18 31 ];
+        symbol [ matchFinished %tmp.3 47 18 31 ];
         %tmp.3 = getv %tmp.2 :matchFinished;
-        bf %tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_49_8_53_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_49_8_53_8_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_49_33_53_8_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 51 12 ]
-        symbol [ WatchUi %tmp.4 51 12 19 ];
+        bf %tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_47_8_51_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_47_8_51_8_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_47_33_51_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 49 12 ]
+        symbol [ WatchUi %tmp.4 49 12 19 ];
         %tmp.4 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.5 51 20 27 ];
+        symbol [ popView %tmp.5 49 20 27 ];
         %tmp.5 = getv function %tmp.4 :popView;
-        symbol [ WatchUi %tmp.6 51 28 35 ];
+        symbol [ WatchUi %tmp.6 49 28 35 ];
         %tmp.6 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_DOWN %tmp.7 51 36 46 ];
+        symbol [ SLIDE_DOWN %tmp.7 49 36 46 ];
         %tmp.7 = getv %tmp.6 :SLIDE_DOWN;
         invoke %tmp.4 %tmp.5(%tmp.7);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 52 12 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 50 12 ]
         %tmp.8 = true;
         ret %tmp.8;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_49_33_53_8_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_49_8_53_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_49_8_53_8_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 55 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_48_35_59_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_48_35_59_4_stop" ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_47_33_51_8_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_47_8_51_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_47_8_51_8_if_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 53 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_46_35_57_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_46_35_57_4_stop" ]
         %statsView.1 = local;
-        symbol [ statsView %statsView.1 55 12 21 ];
-        symbol [ StatsView %tmp.12 55 28 37 ];
+        symbol [ statsView %statsView.1 53 12 21 ];
+        symbol [ StatsView %tmp.12 53 28 37 ];
         %tmp.12 = getv ? :StatsView;
-        symbol [ _ctrl %tmp.14 55 38 43 ];
+        symbol [ _ctrl %tmp.14 53 38 43 ];
         %tmp.14 = getv ? :_ctrl;
         %tmp.9 = newc %tmp.12 (%tmp.14);
         lputv %statsView.1 %tmp.9;
-        symbol [ statsView %statsView.1 55 12 21 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 56 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_48_35_59_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_48_35_59_4_stop" ]
+        symbol [ statsView %statsView.1 53 12 21 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 54 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_46_35_57_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_46_35_57_4_stop" ]
         %statsDelegate.2 = local;
-        symbol [ statsDelegate %statsDelegate.2 56 12 25 ];
-        symbol [ StatsDelegate %tmp.18 56 32 45 ];
+        symbol [ statsDelegate %statsDelegate.2 54 12 25 ];
+        symbol [ StatsDelegate %tmp.18 54 32 45 ];
         %tmp.18 = getv ? :StatsDelegate;
         %tmp.19 = lgetv %statsView.1;
-        symbol [ statsView %tmp.19 56 46 55 ];
-        symbol [ _ctrl %tmp.21 56 57 62 ];
+        symbol [ statsView %tmp.19 54 46 55 ];
+        symbol [ _ctrl %tmp.21 54 57 62 ];
         %tmp.21 = getv ? :_ctrl;
         %tmp.15 = newc %tmp.18 (%tmp.19, %tmp.21);
         lputv %statsDelegate.2 %tmp.15;
-        symbol [ statsDelegate %statsDelegate.2 56 12 25 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 57 8 ]
-        symbol [ WatchUi %tmp.22 57 8 15 ];
+        symbol [ statsDelegate %statsDelegate.2 54 12 25 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 55 8 ]
+        symbol [ WatchUi %tmp.22 55 8 15 ];
         %tmp.22 = getm $.Toybox.WatchUi;
-        symbol [ pushView %tmp.23 57 16 24 ];
+        symbol [ pushView %tmp.23 55 16 24 ];
         %tmp.23 = getv function %tmp.22 :pushView;
         %tmp.24 = lgetv %statsView.1;
-        symbol [ statsView %tmp.24 57 25 34 ];
+        symbol [ statsView %tmp.24 55 25 34 ];
         %tmp.25 = lgetv %statsDelegate.2;
-        symbol [ statsDelegate %tmp.25 57 36 49 ];
-        symbol [ WatchUi %tmp.26 57 51 58 ];
+        symbol [ statsDelegate %tmp.25 55 36 49 ];
+        symbol [ WatchUi %tmp.26 55 51 58 ];
         %tmp.26 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_LEFT %tmp.27 57 59 69 ];
+        symbol [ SLIDE_LEFT %tmp.27 55 59 69 ];
         %tmp.27 = getv %tmp.26 :SLIDE_LEFT;
         invoke %tmp.22 %tmp.23(%tmp.24, %tmp.25, %tmp.27);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 58 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 56 8 ]
         %tmp.28 = true;
         ret %tmp.28;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_48_35_59_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_46_35_57_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 62; @symbol_functiondef = [onBack,62,13,19]; @symbol_return<0> = [Boolean,62,25,32]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 60; @symbol_functiondef = [onBack,60,13,19]; @symbol_return<0> = [Boolean,60,25,32]; ]
     function onBack() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_62_33_69_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 63 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_63_8_66_8_if_stmt:
-        symbol [ _ctrl %tmp.2 63 12 17 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_60_33_67_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 61 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_61_8_64_8_if_stmt:
+        symbol [ _ctrl %tmp.2 61 12 17 ];
         %tmp.2 = getv ? :_ctrl;
-        symbol [ matchFinished %tmp.3 63 18 31 ];
+        symbol [ matchFinished %tmp.3 61 18 31 ];
         %tmp.3 = getv %tmp.2 :matchFinished;
-        bf %tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_63_8_66_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_63_8_66_8_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_63_33_66_8_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 64 12 ]
-        symbol [ WatchUi %tmp.4 64 12 19 ];
+        bf %tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_61_8_64_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_61_8_64_8_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_61_33_64_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 62 12 ]
+        symbol [ WatchUi %tmp.4 62 12 19 ];
         %tmp.4 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.5 64 20 27 ];
+        symbol [ popView %tmp.5 62 20 27 ];
         %tmp.5 = getv function %tmp.4 :popView;
-        symbol [ WatchUi %tmp.6 64 28 35 ];
+        symbol [ WatchUi %tmp.6 62 28 35 ];
         %tmp.6 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_DOWN %tmp.7 64 36 46 ];
+        symbol [ SLIDE_DOWN %tmp.7 62 36 46 ];
         %tmp.7 = getv %tmp.6 :SLIDE_DOWN;
         invoke %tmp.4 %tmp.5(%tmp.7);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 65 12 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 63 12 ]
         %tmp.8 = true;
         ret %tmp.8;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_63_33_66_8_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_63_8_66_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_63_8_66_8_if_end:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 67 8 ]
-        symbol [ _ctrl %tmp.10 67 8 13 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_61_33_64_8_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_61_8_64_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_61_8_64_8_if_end:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 65 8 ]
+        symbol [ _ctrl %tmp.10 65 8 13 ];
         %tmp.10 = getv ? :_ctrl;
-        symbol [ undoLastPoint %tmp.11 67 14 27 ];
+        symbol [ undoLastPoint %tmp.11 65 14 27 ];
         %tmp.11 = getv function %tmp.10 :undoLastPoint;
         invoke %tmp.10 %tmp.11();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 68 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 66 8 ]
         %tmp.12 = true;
         ret %tmp.12;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_62_33_69_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_60_33_67_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 72; @symbol_functiondef = [onMenu,72,13,19]; @symbol_return<0> = [Boolean,72,25,32]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 70; @symbol_functiondef = [onMenu,70,13,19]; @symbol_return<0> = [Boolean,70,25,32]; ]
     function onMenu() as Boolean {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_72_33_78_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 73 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_72_33_78_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_72_33_78_4_stop" ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_70_33_76_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 71 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_70_33_76_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_70_33_76_4_stop" ]
         %menu.1 = local;
-        symbol [ menu %menu.1 73 12 16 ];
-        symbol [ WatchUi %tmp.3 73 23 30 ];
+        symbol [ menu %menu.1 71 12 16 ];
+        symbol [ WatchUi %tmp.3 71 23 30 ];
         %tmp.3 = getm $.Toybox.WatchUi;
-        symbol [ Menu2 %tmp.4 73 31 36 ];
+        symbol [ Menu2 %tmp.4 71 31 36 ];
         %tmp.4 = getv function ? %tmp.3 :Menu2;
         %tmp.5 = newd 1;
         %tmp.7 = const :title;
-        symbol [ title %tmp.7 73 40 45 const ];
-        symbol [ WatchUi %tmp.8 73 49 56 ];
+        symbol [ title %tmp.7 71 40 45 const ];
+        symbol [ WatchUi %tmp.8 71 49 56 ];
         %tmp.8 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.9 73 57 69 ];
+        symbol [ loadResource %tmp.9 71 57 69 ];
         %tmp.9 = getv function %tmp.8 :loadResource;
-        symbol [ Rez %tmp.11 73 70 73 ];
+        symbol [ Rez %tmp.11 71 70 73 ];
         %tmp.11 = getv ? :Rez;
-        symbol [ Strings %tmp.12 73 74 81 ];
+        symbol [ Strings %tmp.12 71 74 81 ];
         %tmp.12 = getv %tmp.11 :Strings;
-        symbol [ MatchMenu %tmp.13 73 82 91 ];
+        symbol [ MatchMenu %tmp.13 71 82 91 ];
         %tmp.13 = getv %tmp.12 :MatchMenu;
         %tmp.14 = invoke %tmp.8 %tmp.9(%tmp.13);
         %tmp.15 = as %tmp.14 String;
-        symbol [ String %tmp.15 73 96 102 ];
+        symbol [ String %tmp.15 71 96 102 ];
         %tmp.16 = dup %tmp.5;
         %tmp.17 = aputv %tmp.16 %tmp.7 %tmp.15;
         %tmp.1 = newc %tmp.4 (%tmp.17);
         lputv %menu.1 %tmp.1;
-        symbol [ menu %menu.1 73 12 16 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 74 8 ]
+        symbol [ menu %menu.1 71 12 16 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 72 8 ]
         %tmp.18 = lgetv %menu.1;
-        symbol [ menu %tmp.18 74 8 12 ];
-        symbol [ addItem %tmp.19 74 13 20 ];
+        symbol [ menu %tmp.18 72 8 12 ];
+        symbol [ addItem %tmp.19 72 13 20 ];
         %tmp.19 = getv function %tmp.18 :addItem;
-        symbol [ WatchUi %tmp.22 74 25 32 ];
+        symbol [ WatchUi %tmp.22 72 25 32 ];
         %tmp.22 = getm $.Toybox.WatchUi;
-        symbol [ MenuItem %tmp.23 74 33 41 ];
+        symbol [ MenuItem %tmp.23 72 33 41 ];
         %tmp.23 = getv function ? %tmp.22 :MenuItem;
-        symbol [ WatchUi %tmp.24 74 42 49 ];
+        symbol [ WatchUi %tmp.24 72 42 49 ];
         %tmp.24 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.25 74 50 62 ];
+        symbol [ loadResource %tmp.25 72 50 62 ];
         %tmp.25 = getv function %tmp.24 :loadResource;
-        symbol [ Rez %tmp.27 74 63 66 ];
+        symbol [ Rez %tmp.27 72 63 66 ];
         %tmp.27 = getv ? :Rez;
-        symbol [ Strings %tmp.28 74 67 74 ];
+        symbol [ Strings %tmp.28 72 67 74 ];
         %tmp.28 = getv %tmp.27 :Strings;
-        symbol [ EndMatch %tmp.29 74 75 83 ];
+        symbol [ EndMatch %tmp.29 72 75 83 ];
         %tmp.29 = getv %tmp.28 :EndMatch;
         %tmp.30 = invoke %tmp.24 %tmp.25(%tmp.29);
         %tmp.31 = as %tmp.30 String;
-        symbol [ String %tmp.31 74 88 94 ];
+        symbol [ String %tmp.31 72 88 94 ];
         %tmp.32 = "save & exit";
         %tmp.34 = const :end_match;
-        symbol [ end_match %tmp.34 74 112 121 const ];
+        symbol [ end_match %tmp.34 72 112 121 const ];
         %tmp.35 = newd 0;
         %tmp.20 = newc %tmp.23 (%tmp.31, %tmp.32, %tmp.34, %tmp.35);
         invoke %tmp.18 %tmp.19(%tmp.20);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 75 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 73 8 ]
         %tmp.36 = lgetv %menu.1;
-        symbol [ menu %tmp.36 75 8 12 ];
-        symbol [ addItem %tmp.37 75 13 20 ];
+        symbol [ menu %tmp.36 73 8 12 ];
+        symbol [ addItem %tmp.37 73 13 20 ];
         %tmp.37 = getv function %tmp.36 :addItem;
-        symbol [ WatchUi %tmp.40 75 25 32 ];
+        symbol [ WatchUi %tmp.40 73 25 32 ];
         %tmp.40 = getm $.Toybox.WatchUi;
-        symbol [ MenuItem %tmp.41 75 33 41 ];
+        symbol [ MenuItem %tmp.41 73 33 41 ];
         %tmp.41 = getv function ? %tmp.40 :MenuItem;
-        symbol [ WatchUi %tmp.42 75 42 49 ];
+        symbol [ WatchUi %tmp.42 73 42 49 ];
         %tmp.42 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.43 75 50 62 ];
+        symbol [ loadResource %tmp.43 73 50 62 ];
         %tmp.43 = getv function %tmp.42 :loadResource;
-        symbol [ Rez %tmp.45 75 63 66 ];
+        symbol [ Rez %tmp.45 73 63 66 ];
         %tmp.45 = getv ? :Rez;
-        symbol [ Strings %tmp.46 75 67 74 ];
+        symbol [ Strings %tmp.46 73 67 74 ];
         %tmp.46 = getv %tmp.45 :Strings;
-        symbol [ NewMatch %tmp.47 75 75 83 ];
+        symbol [ NewMatch %tmp.47 73 75 83 ];
         %tmp.47 = getv %tmp.46 :NewMatch;
         %tmp.48 = invoke %tmp.42 %tmp.43(%tmp.47);
         %tmp.49 = as %tmp.48 String;
-        symbol [ String %tmp.49 75 88 94 ];
+        symbol [ String %tmp.49 73 88 94 ];
         %tmp.50 = "reset";
         %tmp.52 = const :new_match;
-        symbol [ new_match %tmp.52 75 112 121 const ];
+        symbol [ new_match %tmp.52 73 112 121 const ];
         %tmp.53 = newd 0;
         %tmp.38 = newc %tmp.41 (%tmp.49, %tmp.50, %tmp.52, %tmp.53);
         invoke %tmp.36 %tmp.37(%tmp.38);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 76 8 ]
-        symbol [ WatchUi %tmp.54 76 8 15 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 74 8 ]
+        symbol [ WatchUi %tmp.54 74 8 15 ];
         %tmp.54 = getm $.Toybox.WatchUi;
-        symbol [ pushView %tmp.55 76 16 24 ];
+        symbol [ pushView %tmp.55 74 16 24 ];
         %tmp.55 = getv function %tmp.54 :pushView;
         %tmp.56 = lgetv %menu.1;
-        symbol [ menu %tmp.56 76 25 29 ];
-        symbol [ InMatchMenuDelegate %tmp.60 76 35 54 ];
+        symbol [ menu %tmp.56 74 25 29 ];
+        symbol [ InMatchMenuDelegate %tmp.60 74 35 54 ];
         %tmp.60 = getv ? :InMatchMenuDelegate;
-        symbol [ _ctrl %tmp.62 76 55 60 ];
+        symbol [ _ctrl %tmp.62 74 55 60 ];
         %tmp.62 = getv ? :_ctrl;
         %tmp.57 = newc %tmp.60 (%tmp.62);
-        symbol [ WatchUi %tmp.63 76 63 70 ];
+        symbol [ WatchUi %tmp.63 74 63 70 ];
         %tmp.63 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_UP %tmp.64 76 71 79 ];
+        symbol [ SLIDE_UP %tmp.64 74 71 79 ];
         %tmp.64 = getv %tmp.63 :SLIDE_UP;
         invoke %tmp.54 %tmp.55(%tmp.56, %tmp.57, %tmp.64);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 77 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 75 8 ]
         %tmp.65 = true;
         ret %tmp.65;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_72_33_78_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_70_33_76_4_stop:
     }
 }
-[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 82; @symbol_classdef = [InMatchMenuDelegate,82,6,25]; @symbol_extends<0> = [WatchUi,82,34,41]; @symbol_extends<1> = [Menu2InputDelegate,82,42,60]; ]
+[ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 80; @symbol_classdef = [InMatchMenuDelegate,80,6,25]; @symbol_extends<0> = [WatchUi,80,34,41]; @symbol_extends<1> = [Menu2InputDelegate,80,42,60]; ]
 class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 82; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 80; ]
     <init> {
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 82; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 80; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 84; @position = 16; @symbol_vardef = [_ctrl,84,16,21]; @symbol_type<0> = [MatchController,84,25,40]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 82; @position = 16; @symbol_vardef = [_ctrl,82,16,21]; @symbol_type<0> = [MatchController,82,25,40]; ]
     private
     var _ctrl as MatchController;
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 86; @symbol_functiondef = [initialize,86,13,23]; @symbol_param<0> = [ctrl,86,24,28]; @symbol_param<0>_type<0> = [MatchController,86,32,47]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 84; @symbol_functiondef = [initialize,84,13,23]; @symbol_param<0> = [ctrl,84,24,28]; @symbol_param<0>_type<0> = [MatchController,84,32,47]; ]
     function initialize(ctrl as MatchController) as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_86_49_89_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 87 8 ]
-        symbol [ Menu2InputDelegate %tmp.2 87 8 26 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_84_49_87_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 85 8 ]
+        symbol [ Menu2InputDelegate %tmp.2 85 8 26 ];
         %tmp.2 = getv ? :Menu2InputDelegate;
-        symbol [ initialize %tmp.3 87 27 37 ];
+        symbol [ initialize %tmp.3 85 27 37 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 88 8 ]
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 86 8 ]
         %tmp.4 = lgetv %ctrl;
-        symbol [ ctrl %tmp.4 88 16 20 ];
-        symbol [ _ctrl ? 88 8 13 ];
+        symbol [ ctrl %tmp.4 86 16 20 ];
+        symbol [ _ctrl ? 86 8 13 ];
         putv self :_ctrl %tmp.4;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_86_49_89_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_84_49_87_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 91; @symbol_functiondef = [onSelect,91,13,21]; @symbol_param<0> = [item,91,22,26]; @symbol_param<0>_type<0> = [WatchUi,91,30,37]; @symbol_param<0>_type<1> = [MenuItem,91,38,46]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 89; @symbol_functiondef = [onSelect,89,13,21]; @symbol_param<0> = [item,89,22,26]; @symbol_param<0>_type<0> = [WatchUi,89,30,37]; @symbol_param<0>_type<1> = [MenuItem,89,38,46]; ]
     function onSelect(item as WatchUi.MenuItem) as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_56_101_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 92 8 ]
-        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_56_101_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_56_101_4_stop" ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_89_56_99_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 90 8 ]
+        [ "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_89_56_99_4_start" "C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_89_56_99_4_stop" ]
         %id.1 = local;
-        symbol [ id %id.1 92 12 14 ];
+        symbol [ id %id.1 90 12 14 ];
         %tmp.1 = lgetv %item;
-        symbol [ item %tmp.1 92 17 21 ];
-        symbol [ getId %tmp.2 92 22 27 ];
+        symbol [ item %tmp.1 90 17 21 ];
+        symbol [ getId %tmp.2 90 22 27 ];
         %tmp.2 = getv function %tmp.1 :getId;
         %tmp.3 = invoke %tmp.1 %tmp.2();
         lputv %id.1 %tmp.3;
-        symbol [ id %id.1 92 12 14 ];
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 93 8 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_8_100_8_if_stmt:
+        symbol [ id %id.1 90 12 14 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 91 8 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_8_98_8_if_stmt:
         %tmp.4 = lgetv %id.1;
-        symbol [ id %tmp.4 93 12 14 ];
+        symbol [ id %tmp.4 91 12 14 ];
         %tmp.6 = const :end_match;
-        symbol [ end_match %tmp.6 93 19 28 const ];
+        symbol [ end_match %tmp.6 91 19 28 const ];
         %tmp.7 = eq %tmp.4 %tmp.6;
-        bf %tmp.7 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_8_100_8_if_false;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_8_100_8_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_30_96_8_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 94 12 ]
-        symbol [ _ctrl %tmp.9 94 12 17 ];
+        bf %tmp.7 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_8_98_8_if_false;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_8_98_8_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_30_94_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 92 12 ]
+        symbol [ _ctrl %tmp.9 92 12 17 ];
         %tmp.9 = getv ? :_ctrl;
-        symbol [ endMatch %tmp.10 94 18 26 ];
+        symbol [ endMatch %tmp.10 92 18 26 ];
         %tmp.10 = getv function %tmp.9 :endMatch;
         %tmp.11 = 0;
         invoke %tmp.9 %tmp.10(%tmp.11);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 95 12 ]
-        symbol [ WatchUi %tmp.12 95 12 19 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 93 12 ]
+        symbol [ WatchUi %tmp.12 93 12 19 ];
         %tmp.12 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.13 95 20 27 ];
+        symbol [ popView %tmp.13 93 20 27 ];
         %tmp.13 = getv function %tmp.12 :popView;
-        symbol [ WatchUi %tmp.14 95 28 35 ];
+        symbol [ WatchUi %tmp.14 93 28 35 ];
         %tmp.14 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_DOWN %tmp.15 95 36 46 ];
+        symbol [ SLIDE_DOWN %tmp.15 93 36 46 ];
         %tmp.15 = getv %tmp.14 :SLIDE_DOWN;
         invoke %tmp.12 %tmp.13(%tmp.15);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_30_96_8_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_8_100_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_8_100_8_if_false:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 96 15 ]
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_96_15_100_8_if_stmt:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_30_94_8_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_8_98_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_8_98_8_if_false:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 94 15 ]
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_94_15_98_8_if_stmt:
         %tmp.16 = lgetv %id.1;
-        symbol [ id %tmp.16 96 19 21 ];
+        symbol [ id %tmp.16 94 19 21 ];
         %tmp.18 = const :new_match;
-        symbol [ new_match %tmp.18 96 26 35 const ];
+        symbol [ new_match %tmp.18 94 26 35 const ];
         %tmp.19 = eq %tmp.16 %tmp.18;
-        bf %tmp.19 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_96_15_100_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_96_15_100_8_if_true:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_96_37_100_8_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 98 12 ]
-        symbol [ WatchUi %tmp.20 98 12 19 ];
+        bf %tmp.19 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_94_15_98_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_94_15_98_8_if_true:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_94_37_98_8_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 96 12 ]
+        symbol [ WatchUi %tmp.20 96 12 19 ];
         %tmp.20 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.21 98 20 27 ];
+        symbol [ popView %tmp.21 96 20 27 ];
         %tmp.21 = getv function %tmp.20 :popView;
-        symbol [ WatchUi %tmp.22 98 28 35 ];
+        symbol [ WatchUi %tmp.22 96 28 35 ];
         %tmp.22 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_DOWN %tmp.23 98 36 46 ];
+        symbol [ SLIDE_DOWN %tmp.23 96 36 46 ];
         %tmp.23 = getv %tmp.22 :SLIDE_DOWN;
         invoke %tmp.20 %tmp.21(%tmp.23);
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 99 12 ]
-        symbol [ WatchUi %tmp.24 99 12 19 ];
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 97 12 ]
+        symbol [ WatchUi %tmp.24 97 12 19 ];
         %tmp.24 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.25 99 20 27 ];
+        symbol [ popView %tmp.25 97 20 27 ];
         %tmp.25 = getv function %tmp.24 :popView;
-        symbol [ WatchUi %tmp.26 99 28 35 ];
+        symbol [ WatchUi %tmp.26 97 28 35 ];
         %tmp.26 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_DOWN %tmp.27 99 36 46 ];
+        symbol [ SLIDE_DOWN %tmp.27 97 36 46 ];
         %tmp.27 = getv %tmp.26 :SLIDE_DOWN;
         invoke %tmp.24 %tmp.25(%tmp.27);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_96_37_100_8_stop:
-        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_96_15_100_8_if_end;
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_96_15_100_8_if_end:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_93_8_100_8_if_end:
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_56_101_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_94_37_98_8_stop:
+        goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_94_15_98_8_if_end;
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_94_15_98_8_if_end:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_91_8_98_8_if_end:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_89_56_99_4_stop:
     }
-    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 103; @symbol_functiondef = [onBack,103,13,19]; ]
+    [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 101; @symbol_functiondef = [onBack,101,13,19]; ]
     function onBack() as Void {
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_103_30_105_4_start:
-[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 104 8 ]
-        symbol [ WatchUi %tmp.1 104 8 15 ];
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_101_30_103_4_start:
+[ "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc" 102 8 ]
+        symbol [ WatchUi %tmp.1 102 8 15 ];
         %tmp.1 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.2 104 16 23 ];
+        symbol [ popView %tmp.2 102 16 23 ];
         %tmp.2 = getv function %tmp.1 :popView;
-        symbol [ WatchUi %tmp.3 104 24 31 ];
+        symbol [ WatchUi %tmp.3 102 24 31 ];
         %tmp.3 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_DOWN %tmp.4 104 32 42 ];
+        symbol [ SLIDE_DOWN %tmp.4 102 32 42 ];
         %tmp.4 = getv %tmp.3 :SLIDE_DOWN;
         invoke %tmp.1 %tmp.2(%tmp.4);
-C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_103_30_105_4_stop:
+C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchDelegate_mc_101_30_103_4_stop:
     }
 }
 [ @file = "C:\Users\petla\Sources\BeachVolleyballGarmin\source\MatchDelegate.mc"; @line = 11; ]

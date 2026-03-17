@@ -28,7 +28,6 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
             _ctrl.confirmSetEnd();
             return true;
         }
-        if (_ctrl.pendingSideChange) { return true; } // ignore during alert
         _ctrl.addPointA();
         return true;
     }
@@ -39,7 +38,6 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
             _ctrl.confirmSetEnd();
             return true;
         }
-        if (_ctrl.pendingSideChange) { return true; }
         _ctrl.addPointB();
         return true;
     }
