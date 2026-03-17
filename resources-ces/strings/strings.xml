@@ -5,8 +5,8 @@
     <string id="TeamFirstServe">První servírující tým</string>
     <string id="TeamA">TÝM A</string>
     <string id="TeamB">TÝM B</string>
-    <string id="TeamAPlayerStarts">Tým A - první servírující hráč</string>
-    <string id="TeamBPlayerStarts">Tým B - první servírující hráč</string>
+    <string id="TeamAPlayerStarts">Tým A-servírující hráč</string>
+    <string id="TeamBPlayerStarts">Tým B-servírující hráč</string>
     <string id="NumberOfSets">Počet setů</string>
     <string id="PointsPerSets">Počet bodů v setu</string>
     <string id="LastSetPoints">Počet bodů tiebreaku</string>

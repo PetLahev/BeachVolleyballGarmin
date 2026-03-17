@@ -34,11 +34,11 @@ class SettingsView extends WatchUi.View {
     private const ITEM_MARGIN   = 4;   // gap between items
     private const START_Y       = 10;  // first item Y
     private const LINE_W        = 4;   // active indicator line width
-    private const COLOR_AMBER   = 0xFFAA00;
+    private const COLOR_AMBER   = 0xFFBB00;
     private const COLOR_WHITE   = 0xFFFFFF;
-    private const COLOR_GRAY    = 0x888888;
-    private const COLOR_GREEN   = 0x00CC44;
-    private const COLOR_RED     = 0xFF3333;
+    private const COLOR_GRAY    = 0xAAAAAA;
+    private const COLOR_GREEN   = 0x00FF00;
+    private const COLOR_RED     = 0xFF4444;
     private const COLOR_BG      = 0x000000;
 
     function initialize(ctrl as MatchController) {
@@ -83,7 +83,7 @@ class SettingsView extends WatchUi.View {
         }
         else {
             dc.setColor(labelColor, COLOR_BG);
-            dc.drawText(textX, labelY, Graphics.FONT_XTINY, item[0], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.drawText(textX, labelY, Graphics.FONT_TINY, item[0], Graphics.TEXT_JUSTIFY_LEFT);
         }
 
         // Value
@@ -93,12 +93,12 @@ class SettingsView extends WatchUi.View {
         // ── Peek of next item at bottom ────────────────────────────────
         if (_selectedItem < SETTING_COUNT - 1) {
             var nextItem = items[_selectedItem + 1];
-            dc.setColor(0x333333, COLOR_BG);
+            dc.setColor(0xAAAAAA, COLOR_BG);
             dc.drawLine(textX, 168, w - 20, 168);
-            dc.setColor(COLOR_GRAY, COLOR_BG);
-            dc.drawText(textX, 172, Graphics.FONT_XTINY, nextItem[0], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.setColor(0xCCCCCC, COLOR_BG);
+            dc.drawText(textX, 172, Graphics.FONT_TINY, nextItem[0], Graphics.TEXT_JUSTIFY_LEFT);
             if (nextItem[1].length() > 0) {
-                dc.setColor(0x555555, COLOR_BG);
+                dc.setColor(0x888888, COLOR_BG);
                 dc.drawText(textX, 190, Graphics.FONT_XTINY, nextItem[1], Graphics.TEXT_JUSTIFY_LEFT);
             }
         }

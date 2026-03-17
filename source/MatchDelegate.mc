@@ -9,6 +9,7 @@
 //   MENU (long UP)   → Open in-match menu (pause / end match)
 //
 import Toybox.WatchUi;
+import Toybox.System;
 import Toybox.Lang;
 
 class MatchDelegate extends WatchUi.BehaviorDelegate {
@@ -65,14 +66,7 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
         _ctrl.undoLastPoint();
         return true;
     }
-
-    function onTap(clickEvent as WatchUi.ClickEvent) as Boolean {
-        if (_ctrl.touchDisabled) {
-            return true; // consume the event, do nothing
-        }
-        return false; // pass through normally
-    }
-
+ 
     function onSwipe(swipeEvent as WatchUi.SwipeEvent) as Boolean {
         if (_ctrl.touchDisabled) {
             return true; // consume the event, do nothing
