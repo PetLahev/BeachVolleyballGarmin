@@ -35,7 +35,7 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
 
     // DOWN → Team B scores
     function onNextPage() as Boolean {
-        if (_ctrl.setJustEnded) {
+       if (_ctrl.setJustEnded) {
             _ctrl.confirmSetEnd();
             return true;
         }
@@ -45,12 +45,6 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
 
     // SELECT → acknowledge side change OR open sub-view
     function onSelect() as Boolean {        
-        if (_ctrl.matchFinished) {
-            // Pop back to settings for a new game
-            WatchUi.popView(WatchUi.SLIDE_DOWN);
-            return true;
-        }
-        // Otherwise open the in-match stats view
         var statsView = new StatsView(_ctrl);
         var statsDelegate = new StatsDelegate(statsView, _ctrl);
         WatchUi.pushView(statsView, statsDelegate, WatchUi.SLIDE_LEFT);
@@ -58,11 +52,7 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
     }
 
     // BACK → undo last point (short press)
-    function onBack() as Boolean {
-        if (_ctrl.matchFinished) {
-            WatchUi.popView(WatchUi.SLIDE_DOWN);
-            return true;
-        }
+    function onBack() as Boolean {       
         _ctrl.undoLastPoint();
         return true;
     }
@@ -81,8 +71,8 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
                          WatchUi.loadResource(Rez.Strings.TouchString) as String + "On";
         var menu = new WatchUi.Menu2({ :title => WatchUi.loadResource(Rez.Strings.MatchMenu) as String });
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.Settings) as String, "", :adjust_serve, {}));
-        menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.VibrationSetting) as String, "haptic feedback", :toggle_vibe,  {}));
-        menu.addItem(new WatchUi.MenuItem(touchLabel, "screen input", :toggle_touch, {}));
+        menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.VibrationSetting) as String, WatchUi.loadResource(Rez.Strings.HapticFeedback) as String, :toggle_vibe,  {}));
+        menu.addItem(new WatchUi.MenuItem(touchLabel, WatchUi.loadResource(Rez.Strings.ScreenInputText) as String, :toggle_touch, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.EndMatch) as String, WatchUi.loadResource(Rez.Strings.SaveAndExit) as String, :end_match, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.NewMatch) as String,  "reset",      :new_match,  {}));
         

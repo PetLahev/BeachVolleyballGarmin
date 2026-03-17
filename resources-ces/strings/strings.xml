@@ -46,6 +46,8 @@
     <string id="VibrationSetting">Vibrace</string>
     <string id="TouchScreen">Dotykové ovládaní</string>
     <string id="TouchString">Touch: </string>
+    <string id="HapticFeedback">zpětná vazba</string>
+    <string id="ScreenInputText">změna dotykem</string>
 
     <string id="YesString">Ano</string>
     <string id="NoString">Ne</string>

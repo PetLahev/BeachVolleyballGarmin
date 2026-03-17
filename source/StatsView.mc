@@ -57,7 +57,7 @@ class StatsView extends WatchUi.View {
 
         // ── Divider ────────────────────────────────────────────────
         dc.setColor(0x333333, COLOR_BG);
-        dc.drawLine(20, y + 2, w - 20, y + 2);
+        dc.drawLine(20, y + 4, w - 20, y + 4);
         y += 8;
 
         // ── 3-5. Sensor stats (icon + value on same line) ──────────
@@ -76,9 +76,9 @@ class StatsView extends WatchUi.View {
         var col2 = cx;
         var col3 = w - 44;
 
-        if (calImg != null)  { dc.drawBitmap(col1 - 18, y, calImg); }
-        if (distImg != null) { dc.drawBitmap(col2 - 18, y, distImg); }
-        if (heartImg != null){ dc.drawBitmap(col3 - 18, y, heartImg); }
+        if (calImg != null)  { dc.drawBitmap(col1 - 22, y, calImg); }
+        if (distImg != null) { dc.drawBitmap(col2 - 24, y, distImg); }
+        if (heartImg != null){ dc.drawBitmap(col3 - 22, y, heartImg); }
 
         dc.setColor(COLOR_WHITE, COLOR_BG);
         dc.drawText(col1, y, Graphics.FONT_XTINY, calStr,  Graphics.TEXT_JUSTIFY_LEFT);

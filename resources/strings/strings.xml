@@ -46,6 +46,8 @@
     <string id="VibrationSetting">Vibration</string>
     <string id="TouchScreen">Touch Screen</string>
     <string id="TouchString">Touch: </string>
+    <string id="HapticFeedback">haptic feedback</string>
+    <string id="ScreenInputText">screen input</string>
 
     <string id="YesString">Yes</string>
     <string id="NoString">No</string>

@@ -213,7 +213,11 @@ class MatchController {
         matchFinished = true;
         matchWinner   = winner;
         _updateTimer.stop();        
-        _stopFitSession();        
+        _stopFitSession();
+         // Push summary view
+        var summaryView = new SummaryView(self);
+        var summaryDelegate = new SummaryDelegate(summaryView, self);
+        WatchUi.pushView(summaryView, summaryDelegate, WatchUi.SLIDE_UP);
     }
 
     // ══════════════════════════════════════════════════════════════════════
