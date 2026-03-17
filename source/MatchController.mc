@@ -140,7 +140,11 @@ class MatchController {
         }
         if (lastPosition != null) {
             var d = calcDistanceM(lastPosition, info.position);
-            distanceM += d;
+            // Only count movement above 2 metres to filter GPS drift
+            if (d > 2.0f) {
+                distanceM += d;
+                lastPosition = info.position;
+            }
         }
         lastPosition = info.position;
     }
