@@ -66,22 +66,39 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
         return true;
     }
 
+    function onTap(clickEvent as WatchUi.ClickEvent) as Boolean {
+        if (_ctrl.touchDisabled) {
+            return true; // consume the event, do nothing
+        }
+        return false; // pass through normally
+    }
+
+    function onSwipe(swipeEvent as WatchUi.SwipeEvent) as Boolean {
+        if (_ctrl.touchDisabled) {
+            return true; // consume the event, do nothing
+        }
+        return false;
+    }
+
     // MENU (long UP press) → in-match menu
     function onMenu() as Boolean {
+        var touchLabel = _ctrl.touchDisabled ? 
+                         WatchUi.loadResource(Rez.Strings.TouchString) as String + "Off" :
+                         WatchUi.loadResource(Rez.Strings.TouchString) as String + "On";
         var menu = new WatchUi.Menu2({ :title => WatchUi.loadResource(Rez.Strings.MatchMenu) as String });
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.Settings) as String, "", :adjust_serve, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.VibrationSetting) as String, "haptic feedback", :toggle_vibe,  {}));
+        menu.addItem(new WatchUi.MenuItem(touchLabel, "screen input", :toggle_touch, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.EndMatch) as String, WatchUi.loadResource(Rez.Strings.SaveAndExit) as String, :end_match, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.NewMatch) as String,  "reset",      :new_match,  {}));
         
         // Preselect based on match state
         if (_ctrl.matchFinished) {
-            menu.setFocus(3); // New Match preselected when match is over
+            menu.setFocus(4); // New Match preselected when match is over
         } else {
             menu.setFocus(0); // Adjust Serve preselected during active match
         }
 
-        menu.setFocus(0);
         WatchUi.pushView(menu, new InMatchMenuDelegate(_ctrl), WatchUi.SLIDE_UP);
         return true;
     }
@@ -106,6 +123,9 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
             WatchUi.pushView(serveView, serveDelegate, WatchUi.SLIDE_LEFT);
         } else if (id == :toggle_vibe) {
             _ctrl.vibrationEnabled = !_ctrl.vibrationEnabled;
+            WatchUi.popView(WatchUi.SLIDE_DOWN);
+        } else if (id == :toggle_touch) {
+            _ctrl.touchDisabled = !_ctrl.touchDisabled;
             WatchUi.popView(WatchUi.SLIDE_DOWN);
         } else if (id == :end_match) {
             _ctrl.endMatch(0); // 0 = no winner (abandoned)

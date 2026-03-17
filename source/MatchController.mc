@@ -25,6 +25,7 @@ class MatchConfig {
     var lastSetPoints  as Number = 15;  // Points for the deciding set
     var gpsEnabled       as Boolean = true;
     var vibrationEnabled as Boolean = true;
+    var touchDisabled as Boolean = true;
 }
 
 // ── Per-set statistics ─────────────────────────────────────────────────────
@@ -58,6 +59,7 @@ class MatchController {
     var teamAHasServed as Boolean = false;
     var teamBHasServed as Boolean = false;
     var sidesSwapped   as Boolean = false;
+    var touchDisabled as Boolean = true;
     var setHistory     as Array   = [];  // Array of SetStats    
     var currentSetStats as SetStats;
     private var _history as Array = []; // for the correct undo functionality
@@ -189,6 +191,7 @@ class MatchController {
 
         // Start FIT recording session
         _startFitSession();
+         touchDisabled = config.touchDisabled;
 
         // Timer to refresh UI every second
         _updateTimer.start(method(:onTimerTick), 1000, true);
@@ -206,8 +209,8 @@ class MatchController {
     function endMatch(winner as Number) as Void {
         matchFinished = true;
         matchWinner   = winner;
-        _updateTimer.stop();
-        _stopFitSession();
+        _updateTimer.stop();        
+        _stopFitSession();        
     }
 
     // ══════════════════════════════════════════════════════════════════════
