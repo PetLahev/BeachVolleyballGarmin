@@ -22,7 +22,9 @@ class MatchConfig {
     var changeSideEvery as Number = 7;  // Change every N points within a set
     var changeSideEveryTiebreak as Number = 5; // for tiebreak
     var changeSideEachSet as Boolean = true;
-    var lastSetPoints  as Number = 15;  // Points for the deciding set    
+    var lastSetPoints  as Number = 15;  // Points for the deciding set
+    var gpsEnabled       as Boolean = true;
+    var vibrationEnabled as Boolean = true;
 }
 
 // ── Per-set statistics ─────────────────────────────────────────────────────
@@ -71,6 +73,8 @@ class MatchController {
     var distanceM      as Float   = 0.0f;
     var lastPosition   as Position.Location?;
     var positionAccumM as Float   = 0.0f;
+    var gpsEnabled       as Boolean = true;
+    var vibrationEnabled as Boolean = true;
 
     // ── FIT recording ──────────────────────────────────────────────────────
     private var _session as ActivityRecording.Session?;
@@ -98,10 +102,12 @@ class MatchController {
         Sensor.enableSensorEvents(method(:onSensorData));
 
         // GPS positioning
-        Position.enableLocationEvents(
-            Position.LOCATION_CONTINUOUS,
-            method(:onPosition)
-        );
+        if (gpsEnabled) {
+            Position.enableLocationEvents(
+                Position.LOCATION_CONTINUOUS,
+                method(:onPosition)
+            );
+        }
     }
 
     function stopSensors() as Void {
@@ -166,6 +172,8 @@ class MatchController {
         teamBHasServed = false;
         currentServerA = config.firstServerA;
         currentServerB = config.firstServerB;
+        gpsEnabled       = config.gpsEnabled;
+        vibrationEnabled = config.vibrationEnabled;
 
         // mark the starting team as already having served ──
         // so when they get serve back they correctly rotate to next player
@@ -427,12 +435,14 @@ class MatchController {
     }
 
     private function _vibratePoint() as Void {
+        if (!vibrationEnabled) { return; }
         if (Attention has :vibrate) {
             Attention.vibrate([new Attention.VibeProfile(50, 100)]);
         }
     }
 
     private function _vibrateSideChange() as Void {
+        if (!vibrationEnabled) { return; }
         if (Attention has :vibrate) {
             Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
         }

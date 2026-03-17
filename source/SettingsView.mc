@@ -16,9 +16,11 @@ enum SettingItem {
     SETTING_WIN_BY_TWO      = 7,
     SETTING_CHANGE_SIDE_EVR = 8,
     SETTING_CHANGE_SIDE_TIE = 9,
-    SETTING_CHANGE_SIDE_SET = 10,    
-    SETTING_QUIT            = 11,
-    SETTING_COUNT           = 12
+    SETTING_CHANGE_SIDE_SET = 10,
+    SETTING_GPS             = 11,
+    SETTING_VIBRATION       = 12,
+    SETTING_QUIT            = 13,
+    SETTING_COUNT           = 14
 }
 
 class SettingsView extends WatchUi.View {
@@ -118,6 +120,8 @@ class SettingsView extends WatchUi.View {
             [WatchUi.loadResource(Rez.Strings.SideChangeAtPoints) as String, cfg.changeSideEvery.toString() + WatchUi.loadResource(Rez.Strings.PointsString) as String],
             [WatchUi.loadResource(Rez.Strings.TiebreakSideChangeAtPoints) as String, cfg.changeSideEveryTiebreak.toString() + WatchUi.loadResource(Rez.Strings.PointsString) as String],
             [WatchUi.loadResource(Rez.Strings.ChangeSidePerSet) as String,  cfg.changeSideEachSet ? WatchUi.loadResource(Rez.Strings.YesString) as String : WatchUi.loadResource(Rez.Strings.NoString)],
+            [WatchUi.loadResource(Rez.Strings.GpsTracking) as String, cfg.gpsEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],
+            [WatchUi.loadResource(Rez.Strings.VibrationSetting) as String,  cfg.vibrationEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],            
             [WatchUi.loadResource(Rez.Strings.Quit) as String, ""]
         ] as Array;
     }
@@ -210,6 +214,12 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
                 break;
             case SETTING_FIRST_SERVER_B:
                 cfg.firstServerB = (cfg.firstServerB == 1) ? 2 : 1;
+                break;
+            case SETTING_GPS:
+                cfg.gpsEnabled = !cfg.gpsEnabled;
+                break;
+            case SETTING_VIBRATION:
+                cfg.vibrationEnabled = !cfg.vibrationEnabled;
                 break;
             case SETTING_QUIT:
                 WatchUi.popView(WatchUi.SLIDE_DOWN);

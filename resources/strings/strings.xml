@@ -42,6 +42,8 @@
     <string id="HeartRateLabel">Heart Rate</string>
     <string id="BackToReturn">BACK to return</string>
     <string id="MatchTime">Match time:</string>
+    <string id="GpsTracking">GPS Tracking</string>
+    <string id="VibrationSetting">Vibration</string>
 
     <string id="YesString">Yes</string>
     <string id="NoString">No</string>
@@ -58,4 +60,6 @@
     <string id="AdjustServeString">ADJUST SERVE</string>
     <string id="ServerTeam">Serving team</string>
     <string id="ServerString">server</string>
+    <string id="OffString">Off</string>
+    <string id="OnString">On</string>
 </strings>

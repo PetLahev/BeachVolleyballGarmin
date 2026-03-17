@@ -1229,11 +1229,11 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_b
         %tmp.3 = getv %tmp.2 :sidesSwapped;
         bf %tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_else_false;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_true:
-        %tmp.4 = "B?";
+        %tmp.4 = "B→";
         push %tmp.4;
         goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_end;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_else_false:
-        %tmp.5 = "A?";
+        %tmp.5 = "A→";
         push %tmp.5;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_end:
         %tmp.6 = phi [%tmp.3 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_begin] [%tmp.4 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_true] [%tmp.5 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_else_false] [%tmp.6 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_156_20_156_48_end];
@@ -1250,11 +1250,11 @@ C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_b
         %tmp.9 = getv %tmp.8 :sidesSwapped;
         bf %tmp.9 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_else_false;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_true:
-        %tmp.10 = "?A";
+        %tmp.10 = "←A";
         push %tmp.10;
         goto @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_end;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_else_false:
-        %tmp.11 = "?B";
+        %tmp.11 = "←B";
         push %tmp.11;
 C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_end:
         %tmp.12 = phi [%tmp.9 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_begin] [%tmp.10 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_true] [%tmp.11 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_else_false] [%tmp.12 @C__Users_petla_Sources_BeachVolleyballGarmin_source_MatchView_mc_157_20_157_48_end];

@@ -2,4 +2,5 @@ bin/mir/source/MatchDelegate.mir
 bin/internal-mir/Rez.mir
 bin/mir/source/AdjustServeView.mir
 bin/mir/source/MatchController.mir
-bin/*
+bin\*
+bin/gen/006-B3905-00/source/Rez.mcgen

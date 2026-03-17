@@ -23,8 +23,10 @@ module Rez {
     } // Layouts
 
     module Strings {
+        (:initialized) var GpsTracking as ResourceId;
         (:initialized) var OverCapital as ResourceId;
         (:initialized) var SavedToGarmin as ResourceId;
+        (:initialized) var OffString as ResourceId;
         (:initialized) var TiebreakSideChangeAtPoints as ResourceId;
         (:initialized) var SaveAndExit as ResourceId;
         (:initialized) var PointsString as ResourceId;
@@ -42,6 +44,7 @@ module Rez {
         (:initialized) var SetTime as ResourceId;
         (:initialized) var HeartRateLabel as ResourceId;
         (:initialized) var TeamB as ResourceId;
+        (:initialized) var VibrationSetting as ResourceId;
         (:initialized) var TeamA as ResourceId;
         (:initialized) var LastSetPoints as ResourceId;
         (:initialized) var MatchMenu as ResourceId;
@@ -66,6 +69,7 @@ module Rez {
         (:initialized) var TeamBWins as ResourceId;
         (:initialized) var HrLabel as ResourceId;
         (:initialized) var AppVersion as ResourceId;
+        (:initialized) var OnString as ResourceId;
         (:initialized) var TeamAWins as ResourceId;
         (:initialized) var CaloriesLabel as ResourceId;
         (:initialized) var ChangeSidePerSet as ResourceId;

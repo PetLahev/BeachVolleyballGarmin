@@ -42,6 +42,8 @@
     <string id="HeartRateLabel">Srdeční tep</string>
     <string id="BackToReturn">Zpět</string>
     <string id="MatchTime">Čas zápasu:</string>
+    <string id="GpsTracking">GPS povoleno</string>
+    <string id="VibrationSetting">Vibrace</string>
 
     <string id="YesString">Ano</string>
     <string id="NoString">Ne</string>
@@ -58,4 +60,6 @@
     <string id="AdjustServeString">ZMĚN SERVIS</string>
     <string id="ServerTeam">Podávající tým</string>
     <string id="ServerString">podávající</string>
+    <string id="OffString">Vypnuto</string>
+    <string id="OnString">Zapnuto</string>
 </resources>
