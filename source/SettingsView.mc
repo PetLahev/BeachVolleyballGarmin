@@ -109,8 +109,8 @@ class SettingsView extends WatchUi.View {
         return [
             [WatchUi.loadResource(Rez.Strings.StartMatch) as String, ""],
             [WatchUi.loadResource(Rez.Strings.TeamFirstServe) as String,  cfg.firstServeTeam == 1 ? WatchUi.loadResource(Rez.Strings.TeamA) as String : WatchUi.loadResource(Rez.Strings.TeamB) as String],
-            [WatchUi.loadResource(Rez.Strings.TeamAPlayerStarts) as String, WatchUi.loadResource(Rez.Strings.PlayerAbrv) as String + cfg.firstServerA.toString()],
-            [WatchUi.loadResource(Rez.Strings.TeamBPlayerStarts) as String, WatchUi.loadResource(Rez.Strings.PlayerAbrv) as String + cfg.firstServerB.toString()],
+            [WatchUi.loadResource(Rez.Strings.TeamAPlayerStarts) as String, WatchUi.loadResource(Rez.Strings.PlayerString) as String + " " + cfg.firstServerA.toString()],
+            [WatchUi.loadResource(Rez.Strings.TeamBPlayerStarts) as String, WatchUi.loadResource(Rez.Strings.PlayerString) as String + " " + cfg.firstServerB.toString()],
             [WatchUi.loadResource(Rez.Strings.NumberOfSets) as String,  cfg.maxSets.toString()],
             [WatchUi.loadResource(Rez.Strings.PointsPerSets) as String, cfg.pointsToWin.toString()],
             [WatchUi.loadResource(Rez.Strings.LastSetPoints) as String, cfg.lastSetPoints.toString()],

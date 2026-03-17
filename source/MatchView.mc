@@ -175,53 +175,85 @@ class MatchView extends WatchUi.View {
     }
 
     // ── End-of-match summary ───────────────────────────────────────────────
-    private function _drawSummary(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
-        var winner = _ctrl.matchWinner;
+   private function _drawSummary(dc as Graphics.Dc, w as Number, h as Number, cx as Number) as Void {
 
-        // Background flash
-        dc.setColor(winner == 1 ? 0x003300 : 0x330000, COLOR_BG);
-        dc.fillCircle(cx, h/2, 120);
-
-        dc.setColor(winner == 1 ? COLOR_GREEN : COLOR_RED, COLOR_BG);
-        dc.drawText(cx, 30, Graphics.FONT_MEDIUM,
-                    WatchUi.loadResource(Rez.Strings.TeamString) as String + (winner == 1 ? " A " : " B ") + WatchUi.loadResource(Rez.Strings.WonString) as String,
-                    Graphics.TEXT_JUSTIFY_CENTER);
-
-        // Sets
-        dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(cx, 66, Graphics.FONT_SMALL,
-                    WatchUi.loadResource(Rez.Strings.SetsString) as String + _ctrl.setsWonA + " - " + _ctrl.setsWonB,
-                    Graphics.TEXT_JUSTIFY_CENTER);
-
-        // Per-set breakdown
-        var y = 92;
+        // ── 1. All sets scores + duration ─────────────────────────────
+        var y = 16;
         for (var i = 0; i < _ctrl.setHistory.size(); i++) {
             var s = _ctrl.setHistory[i] as SetStats;
             var dur = MatchController.formatMs(s.durationMs);
-            dc.setColor(COLOR_GRAY, COLOR_BG);
-            dc.drawText(cx, y, Graphics.FONT_TINY,
-                        "Set " + (i+1) + ": " + s.pointsTeamA + "-" + s.pointsTeamB + "  (" + dur + ")",
-                        Graphics.TEXT_JUSTIFY_CENTER);
+            var color = (s.winner == 1) ? COLOR_GREEN : COLOR_RED;
+            dc.setColor(color, COLOR_BG);
+            dc.drawText(cx, y, Graphics.FONT_XTINY,
+                "Set " + (i+1) + ":  " + s.pointsTeamA + " - " + s.pointsTeamB + "  (" + dur + ")",
+                Graphics.TEXT_JUSTIFY_CENTER);
             y += 18;
         }
 
-        // Match duration
+        // ── Divider ────────────────────────────────────────────────────
+        dc.setColor(0x333333, COLOR_BG);
+        dc.drawLine(20, y+2, w - 20, y);
+        y += 6;
+
+        // ── 2. Total match time ────────────────────────────────────────
         dc.setColor(COLOR_AMBER, COLOR_BG);
-        dc.drawText(cx, y + 4, Graphics.FONT_TINY,
-                    "Total: " + MatchController.formatMs(_ctrl.elapsedMatchMs()),
-                    Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, y, Graphics.FONT_XTINY,
+            WatchUi.loadResource(Rez.Strings.MatchTime) as String + MatchController.formatMs(_ctrl.elapsedMatchMs()),
+            Graphics.TEXT_JUSTIFY_CENTER);
+        y += 18;
 
-        // HR / distance
-        y += 22;
+        // ── 3. Final sets score ────────────────────────────────────────
         dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(cx, y, Graphics.FONT_TINY,
-                    "❤ " + _ctrl.heartRate + "bpm  " +
-                    _ctrl.distanceM.format("%.0f") + "m  " +
-                    _ctrl.calories + "kcal",
-                    Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, y, Graphics.FONT_SMALL,
+            _ctrl.setsWonA.toString() + " : " + _ctrl.setsWonB.toString(),
+            Graphics.TEXT_JUSTIFY_CENTER);
+        y += 26;
 
+        // ── Divider ────────────────────────────────────────────────────
+        dc.setColor(0x333333, COLOR_BG);
+        dc.drawLine(20, y, w - 20, y);
+        y += 8;
+
+        // ── 4-6. Sensor stats on one row ──────────────────────────────────
+        var calStr  = _ctrl.calories.toString() + "kcal";
+        var distStr = (_ctrl.distanceM >= 1000.0f)
+                    ? ((_ctrl.distanceM / 1000.0f).format("%.1f")) + "km"
+                    : _ctrl.distanceM.format("%.0f") + "m";
+        var hrStr   = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + "bpm" : "--bpm";
+
+        var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
+        var calImg   = WatchUi.loadResource(Rez.Drawables.CaloriesIcon) as WatchUi.BitmapResource;
+        var distImg  = WatchUi.loadResource(Rez.Drawables.DistanceIcon) as WatchUi.BitmapResource;
+
+        // Three evenly spaced columns
+        var col1 = 44;
+        var col2 = cx;
+        var col3 = w - 44;
+
+        if (calImg != null)  { dc.drawBitmap(col1 - 18, y, calImg); }
+        if (distImg != null) { dc.drawBitmap(col2 - 18, y, distImg); }
+        if (heartImg != null){ dc.drawBitmap(col3 - 18, y, heartImg); }
+
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(col1, y, Graphics.FONT_XTINY, calStr,  Graphics.TEXT_JUSTIFY_LEFT);
+        dc.drawText(col2, y, Graphics.FONT_XTINY, distStr, Graphics.TEXT_JUSTIFY_LEFT);
+        dc.drawText(col3, y, Graphics.FONT_XTINY, hrStr,   Graphics.TEXT_JUSTIFY_LEFT);
+
+        y += 25;
+
+        // ── 7. Winner announcement at bottom ──────────────────────────
+        var winColor = (_ctrl.matchWinner == 1) ? COLOR_GREEN : COLOR_RED;
+        var winStr = (_ctrl.matchWinner == 1)
+            ? WatchUi.loadResource(Rez.Strings.TeamAWinsMatch) as String
+            : WatchUi.loadResource(Rez.Strings.TeamBWinsMatch) as String;
+        dc.setColor(winColor, COLOR_BG);
+        dc.drawText(cx, y, Graphics.FONT_XTINY, winStr, Graphics.TEXT_JUSTIFY_CENTER);
+
+        // ── Saved to Garmin ────────────────────────────────────────────
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, h - 22, Graphics.FONT_TINY, WatchUi.loadResource(Rez.Strings.SavedToGarmin) as String, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, h - 60, Graphics.FONT_XTINY,
+            WatchUi.loadResource(Rez.Strings.SavedToGarmin) as String,
+            Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     function onTimerTick() as Void {
@@ -241,7 +273,7 @@ class MatchView extends WatchUi.View {
         // Semi-transparent banner at bottom
         dc.setColor(COLOR_AMBER, COLOR_BG);
         dc.drawText(cx, 10, Graphics.FONT_TINY,
-            "SET " + (_ctrl.currentSet) + " OVER",
+            "SET " + (_ctrl.currentSet) + " " + WatchUi.loadResource(Rez.Strings.OverCapital) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
 
         var winnerStr = (_ctrl.setJustEndedWinner == 1) ? WatchUi.loadResource(Rez.Strings.TeamAWins) as String : WatchUi.loadResource(Rez.Strings.TeamBWins) as String;

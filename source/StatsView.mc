@@ -61,20 +61,31 @@ class StatsView extends WatchUi.View {
         y += 8;
 
         // ── 3-5. Sensor stats (icon + value on same line) ──────────
+        var calStr  = _ctrl.calories.toString() + "kcal";
+        var distStr = (_ctrl.distanceM >= 1000.0f)
+                    ? ((_ctrl.distanceM / 1000.0f).format("%.1f")) + "km"
+                    : _ctrl.distanceM.format("%.0f") + "m";
+        var hrStr   = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + "bpm" : "--bpm";
+
         var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
         var calImg   = WatchUi.loadResource(Rez.Drawables.CaloriesIcon) as WatchUi.BitmapResource;
         var distImg  = WatchUi.loadResource(Rez.Drawables.DistanceIcon) as WatchUi.BitmapResource;
 
-        var calStr  = _ctrl.calories.toString() + " kcal";
-        var distStr = (_ctrl.distanceM >= 1000.0f)
-            ? ((_ctrl.distanceM / 1000.0f).format("%.1f")) + " km"
-            : _ctrl.distanceM.format("%.0f") + " m";
-        var hrStr   = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + " bpm" : "-- bpm";
+        // Three evenly spaced columns
+        var col1 = 44;
+        var col2 = cx;
+        var col3 = w - 44;
 
-        _drawStatRow(dc, cx, y,      calImg,  calStr);
-        _drawStatRow(dc, cx, y + 20, distImg, distStr);
-        _drawStatRow(dc, cx, y + 40, heartImg, hrStr);
-        y += 60;
+        if (calImg != null)  { dc.drawBitmap(col1 - 18, y, calImg); }
+        if (distImg != null) { dc.drawBitmap(col2 - 18, y, distImg); }
+        if (heartImg != null){ dc.drawBitmap(col3 - 18, y, heartImg); }
+
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(col1, y, Graphics.FONT_XTINY, calStr,  Graphics.TEXT_JUSTIFY_LEFT);
+        dc.drawText(col2, y, Graphics.FONT_XTINY, distStr, Graphics.TEXT_JUSTIFY_LEFT);
+        dc.drawText(col3, y, Graphics.FONT_XTINY, hrStr,   Graphics.TEXT_JUSTIFY_LEFT);
+
+        y += 20;
 
         // ── Divider ────────────────────────────────────────────────
         dc.setColor(0x333333, COLOR_BG);

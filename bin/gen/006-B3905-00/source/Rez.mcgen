@@ -46,10 +46,12 @@ module Rez {
         (:initialized) var MatchTimeLabel as ResourceId;
         (:initialized) var ScoreString as ResourceId;
         (:initialized) var TeamFirstServe as ResourceId;
+        (:initialized) var PlayerString as ResourceId;
         (:initialized) var SetOver as ResourceId;
         (:initialized) var ContinueHint as ResourceId;
         (:initialized) var PointsPerSets as ResourceId;
         (:initialized) var SetCapital as ResourceId;
+        (:initialized) var TeamBWinsMatch as ResourceId;
         (:initialized) var BpmUnit as ResourceId;
         (:initialized) var TeamString as ResourceId;
         (:initialized) var DistanceLabel as ResourceId;
@@ -65,6 +67,7 @@ module Rez {
         (:initialized) var CaloriesLabel as ResourceId;
         (:initialized) var ChangeSidePerSet as ResourceId;
         (:initialized) var EndMatch as ResourceId;
+        (:initialized) var TeamAWinsMatch as ResourceId;
         (:initialized) var Player1Abrv as ResourceId;
         (:initialized) var BackToReturn as ResourceId;
         (:initialized) var YesString as ResourceId;

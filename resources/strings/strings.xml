@@ -22,6 +22,8 @@
     <string id="WonString">WON!</string>
     <string id="TeamAWins">TEAM A WINS SET</string>
     <string id="TeamBWins">TEAM B WINS SET</string>
+    <string id="TeamAWinsMatch">TEAM A WON</string>
+    <string id="TeamBWinsMatch">TEAM B WON</string>
     <string id="SavedToGarmin">Saved to Garmin Connect</string>
     <string id="MatchTime">M:</string>
     <string id="SetTime">S:</string>
@@ -37,6 +39,7 @@
     <string id="CaloriesLabel">Calories</string>
     <string id="HeartRateLabel">Heart Rate</string>
     <string id="BackToReturn">BACK to return</string>
+    <string id="MatchTime">Match time:</string>
 
     <string id="YesString">Yes</string>
     <string id="NoString">No</string>
@@ -48,5 +51,6 @@
     <string id="TeamString">Team</string>
     <string id="PlayerAbrv">P</string>
     <string id="Player1Abrv">P1</string>
-    <string id="Player2Abrv">P2</string>            
+    <string id="Player2Abrv">P2</string>
+    <string id="PlayerString">Player</string>
 </strings>

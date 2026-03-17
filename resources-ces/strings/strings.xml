@@ -22,6 +22,8 @@
     <string id="WonString">VYHRÁL!</string>
     <string id="TeamAWins">TÝM A vyhrál set</string>
     <string id="TeamBWins">TÝM B vyhrál set</string>
+    <string id="TeamAWinsMatch">TÝM A vyhrál</string>
+    <string id="TeamBWinsMatch">TÝM B vyhrál</string>
     <string id="SavedToGarmin">Uloženo do Garmin Connect</string>
     <string id="MatchTime">M:</string>
     <string id="SetTime">S:</string>
@@ -37,6 +39,7 @@
     <string id="CaloriesLabel">Kalorie</string>
     <string id="HeartRateLabel">Srdeční tep</string>
     <string id="BackToReturn">Zpět</string>
+    <string id="MatchTime">Čas zápasu:</string>
 
     <string id="YesString">Ano</string>
     <string id="NoString">Ne</string>
@@ -49,5 +52,5 @@
     <string id="PlayerAbrv">H</string>
     <string id="Player1Abrv">H1</string>
     <string id="Player2Abrv">H2</string>
-            
+    <string id="PlayerString">Hráč</string>
 </resources>
