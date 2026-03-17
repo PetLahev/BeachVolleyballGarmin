@@ -51,18 +51,18 @@ class SplashView extends WatchUi.View {
         var logo = WatchUi.loadResource(Rez.Drawables.SplashLogo) as WatchUi.BitmapResource;
         if (logo != null) {
             // Center the image — assuming 80x80px logo
-            dc.drawBitmap(cx - 40, cy - 70, logo);
+            dc.drawBitmap(cx-25, cy - 85, logo);
         }
 
         // ── App name ───────────────────────────────────────────────
         dc.setColor(COLOR_AMBER, COLOR_BG);
-        dc.drawText(cx, cy - 10, Graphics.FONT_MEDIUM,
+        dc.drawText(cx, cy - 30, Graphics.FONT_MEDIUM,
             WatchUi.loadResource(Rez.Strings.AppName) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Tagline ────────────────────────────────────────────────
         dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(cx, cy + 22, Graphics.FONT_TINY,
+        dc.drawText(cx, cy + 9, Graphics.FONT_TINY,
             "Beach Volleyball Tracker",
             Graphics.TEXT_JUSTIFY_CENTER);
 
