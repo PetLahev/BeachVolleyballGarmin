@@ -70,16 +70,17 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
     function onMenu() as Boolean {
         var menu = new WatchUi.Menu2({ :title => WatchUi.loadResource(Rez.Strings.MatchMenu) as String });
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.Settings) as String, "", :adjust_serve, {}));
+        menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.VibrationSetting) as String, "haptic feedback", :toggle_vibe,  {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.EndMatch) as String, WatchUi.loadResource(Rez.Strings.SaveAndExit) as String, :end_match, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.NewMatch) as String,  "reset",      :new_match,  {}));
         
         // Preselect based on match state
         if (_ctrl.matchFinished) {
-            menu.setFocus(2); // New Match preselected when match is over
+            menu.setFocus(3); // New Match preselected when match is over
         } else {
             menu.setFocus(0); // Adjust Serve preselected during active match
         }
-        
+
         menu.setFocus(0);
         WatchUi.pushView(menu, new InMatchMenuDelegate(_ctrl), WatchUi.SLIDE_UP);
         return true;
@@ -103,6 +104,9 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
             var serveView = new AdjustServeView(_ctrl);
             var serveDelegate = new AdjustServeDelegate(serveView, _ctrl);
             WatchUi.pushView(serveView, serveDelegate, WatchUi.SLIDE_LEFT);
+        } else if (id == :toggle_vibe) {
+            _ctrl.vibrationEnabled = !_ctrl.vibrationEnabled;
+            WatchUi.popView(WatchUi.SLIDE_DOWN);
         } else if (id == :end_match) {
             _ctrl.endMatch(0); // 0 = no winner (abandoned)
             WatchUi.popView(WatchUi.SLIDE_DOWN); // close menu
