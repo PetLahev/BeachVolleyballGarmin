@@ -26,10 +26,9 @@ class BeachVolleyballApp extends Application.AppBase {
 
     // Return the initial view of your application here
     function getInitialView() as [Views] or [Views, InputDelegates] {
-        // Start with settings screen so user configures the match
-        var settingsView = new SettingsView(_matchController);
-        var settingsDelegate = new SettingsDelegate(settingsView, _matchController);
-        return [settingsView, settingsDelegate];
+        var splashView     = new SplashView(_matchController);
+        var splashDelegate = new SplashDelegate(splashView, _matchController);
+        return [splashView, splashDelegate];
     }
 
 }
