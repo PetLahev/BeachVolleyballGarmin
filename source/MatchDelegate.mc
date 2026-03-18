@@ -142,9 +142,7 @@ class EndMatchConfirmView extends WatchUi.View {
 
     private const COLOR_BG    = 0x000000;
     private const COLOR_WHITE = 0xFFFFFF;
-    private const COLOR_RED   = 0xFF0000;
     private const COLOR_GRAY  = 0x888888;
-    private const COLOR_GREEN = 0x00FF00;
 
     function initialize() { View.initialize(); }
     function onLayout(dc as Graphics.Dc) as Void { }
@@ -157,31 +155,36 @@ class EndMatchConfirmView extends WatchUi.View {
         var h  = dc.getHeight();
         var cx = w / 2;
 
-        // Question
+        // ── Confirm icon + label (top right) ───────────────────────
+        var confirmIcon = WatchUi.loadResource(Rez.Drawables.ConfirmIcon)
+            as WatchUi.BitmapResource;
+        if (confirmIcon != null) {
+            dc.drawBitmap(w - 60, 40, confirmIcon);
+        }
+        dc.setColor(0x00CC00, COLOR_BG);
+        dc.drawText(w - 70, 37, Graphics.FONT_TINY,
+            WatchUi.loadResource(Rez.Strings.ConfirmString) as String,
+            Graphics.TEXT_JUSTIFY_RIGHT);
+
+        // ── Question text (center) ──────────────────────────────────
         dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(cx, 60, Graphics.FONT_SMALL,
-            "End match", Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawText(cx, 90, Graphics.FONT_SMALL,
-            "and save?", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, h / 2 - 30, Graphics.FONT_SMALL,
+            WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine1) as String,
+            Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, h / 2, Graphics.FONT_SMALL,
+            WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine2) as String,
+            Graphics.TEXT_JUSTIFY_CENTER);
 
-        // Divider
-        dc.setColor(0x333333, COLOR_BG);
-        dc.drawLine(20, 130, w - 20, 130);
-
-        // UP = Cancel
-        dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, 140, Graphics.FONT_TINY,
-            "UP = Cancel", Graphics.TEXT_JUSTIFY_CENTER);
-
-        // DOWN = Confirm
-        dc.setColor(COLOR_GREEN, COLOR_BG);
-        dc.drawText(cx, 165, Graphics.FONT_TINY,
-            "DOWN = Confirm", Graphics.TEXT_JUSTIFY_CENTER);
-
-        // BACK = Cancel hint
-        dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, h - 30, Graphics.FONT_XTINY,
-            "BACK to return", Graphics.TEXT_JUSTIFY_CENTER);
+        // ── Cancel icon + label (bottom left) ──────────────────────
+        var cancelIcon = WatchUi.loadResource(Rez.Drawables.CancelIcon)
+            as WatchUi.BitmapResource;
+        if (cancelIcon != null) {
+            dc.drawBitmap(26, h - 70, cancelIcon);
+        }
+        dc.setColor(0xFF3333, COLOR_BG);
+        dc.drawText(58, h - 72, Graphics.FONT_TINY,
+            WatchUi.loadResource(Rez.Strings.CancelString) as String,
+            Graphics.TEXT_JUSTIFY_LEFT);
     }
 }
 
@@ -194,19 +197,18 @@ class EndMatchConfirmDelegate extends WatchUi.BehaviorDelegate {
         _ctrl = ctrl;
     }
 
-    // UP → Cancel
-    function onPreviousPage() as Boolean {
-        WatchUi.popView(WatchUi.SLIDE_DOWN);
-        return true;
-    }
-
-    // DOWN → Confirm end match
-    function onNextPage() as Boolean {
+    // START/STOP → Confirm
+    function onSelect() as Boolean {
         _ctrl.endMatch(0);
-        // Clear entire stack back to settings
         var settingsView     = new SettingsView(_ctrl);
         var settingsDelegate = new SettingsDelegate(settingsView, _ctrl);
         WatchUi.switchToView(settingsView, settingsDelegate, WatchUi.SLIDE_DOWN);
+        return true;
+    }
+
+    // DOWN → Cancel
+    function onNextPage() as Boolean {
+        WatchUi.popView(WatchUi.SLIDE_DOWN);
         return true;
     }
 

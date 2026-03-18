@@ -1,4 +1,6 @@
 <drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="ConfirmIcon" filename="confirm_icon.png"/>
+    <bitmap id="CancelIcon" filename="cancel_icon.png"/>
     <bitmap id="HeartIcon" filename="heartRrate_icon.png"/>
     <bitmap id="CaloriesIcon" filename="calories_icon.png"/>
     <bitmap id="DistanceIcon" filename="distance_icon.png"/>

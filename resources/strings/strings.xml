@@ -68,5 +68,8 @@
     <string id="OffString">Off</string>
     <string id="OnString">On</string>
     <string id="EndMatchConfirm">End match and save?</string>
-    <string id="ConfirmString">Confirm</string>    
+    <string id="ConfirmString">Confirm</string>
+    <string id="CancelString">Cancel</string>
+    <string id="EndMatchConfirmLine1">Do you want to</string>
+    <string id="EndMatchConfirmLine2">exit and save?</string>    
 </strings>

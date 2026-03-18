@@ -68,5 +68,8 @@
     <string id="OffString">Vypnuto</string>
     <string id="OnString">Zapnuto</string>
     <string id="EndMatchConfirm">Ukončit zápas a uložit?</string>
-    <string id="ConfirmString">Uložit</string>    
+    <string id="ConfirmString">Uložit</string>
+    <string id="CancelString">Zrušit</string>
+    <string id="EndMatchConfirmLine1">Ukončit zápas</string>
+    <string id="EndMatchConfirmLine2">a uložit?</string>    
 </resources>
