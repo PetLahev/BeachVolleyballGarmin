@@ -485,6 +485,16 @@ class MatchController {
     // ══════════════════════════════════════════════════════════════════════
 
     private function _startFitSession() as Void {
+        
+        var sport    = ActivityRecording.SPORT_GENERIC;
+        var subSport = ActivityRecording.SUB_SPORT_GENERIC;
+
+        // Use volleyball sport type if supported, fallback to generic
+        if (ActivityRecording has :SPORT_VOLLEYBALL) {
+            sport = ActivityRecording.SPORT_VOLLEYBALL;
+            subSport = ActivityRecording.SUB_SPORT_EXERCISE;
+        }
+
         var opts = {
             :name    => "Beach Volleyball",
             :sport   => Activity.SPORT_GENERIC,
