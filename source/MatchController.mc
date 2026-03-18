@@ -356,6 +356,7 @@ class MatchController {
         setJustEnded = false;
 
         var setsNeeded = (config.maxSets / 2) + 1;
+        _vibrateFullOneSecond();
         if (setsWonA >= setsNeeded || setsWonB >= setsNeeded) {
             endMatch(matchWinner);
         } else {
@@ -411,7 +412,7 @@ class MatchController {
         serveTeam = config.firstServeTeam;
 
         if (config.changeSideEachSet) {
-            _vibrateSideChange();
+            _vibrateFullOneSecond();
             // Show the text briefly using tickCount reset
             // tickCount = 0 means first 6 ticks will show "CHANGE SIDES"
             pendingSideChange = true;
@@ -431,7 +432,7 @@ class MatchController {
         if (total % interval == 0 && total > 0) {
             sidesSwapped = !sidesSwapped;
             pendingSideChange = true;
-           _vibrateSideChange();
+           _vibrateFullOneSecond();
         }
     }
 
@@ -473,11 +474,11 @@ class MatchController {
     private function _vibratePoint() as Void {
         if (!vibrationEnabled) { return; }
         if (Attention has :vibrate) {
-            Attention.vibrate([new Attention.VibeProfile(50, 100)]);
+            Attention.vibrate([new Attention.VibeProfile(75, 100)]);
         }
     }
 
-    private function _vibrateSideChange() as Void {
+    private function _vibrateFullOneSecond() as Void {
         if (!vibrationEnabled) { return; }
         if (Attention has :vibrate) {
             Attention.vibrate([new Attention.VibeProfile(100, 1000)]);
