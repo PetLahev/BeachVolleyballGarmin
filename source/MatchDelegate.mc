@@ -83,7 +83,7 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
                          WatchUi.loadResource(Rez.Strings.TouchString) as String + "Off" :
                          WatchUi.loadResource(Rez.Strings.TouchString) as String + "On";
         var menu = new WatchUi.Menu2({ :title => WatchUi.loadResource(Rez.Strings.MatchMenu) as String });
-        menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.Settings) as String, "", :adjust_serve, {}));
+        menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.AdjustServeString) as String, "", :adjust_serve, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.VibrationSetting) as String, WatchUi.loadResource(Rez.Strings.HapticFeedback) as String, :toggle_vibe,  {}));        
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.EndMatch) as String, WatchUi.loadResource(Rez.Strings.SaveAndExit) as String, :end_match, {}));
         menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(Rez.Strings.NewMatch) as String,  "reset",      :new_match,  {}));

@@ -4,10 +4,11 @@ import Toybox.WatchUi;
 import Toybox.Lang;
 
 enum ServeItem {
-    SERVE_TEAM    = 0,
+    SERVE_TEAM     = 0,
     SERVE_PLAYER_A = 1,
     SERVE_PLAYER_B = 2,
-    SERVE_COUNT    = 3
+    SERVE_CONFIRM  = 3,
+    SERVE_COUNT    = 4
 }
 
 class AdjustServeView extends WatchUi.View {
@@ -17,8 +18,7 @@ class AdjustServeView extends WatchUi.View {
     private var _team    as Number = 0;
     private var _playerA as Number = 0;
     private var _playerB as Number = 0;
-    private var _hasLocalValues as Boolean = false;
-
+        
     private const COLOR_AMBER  = 0xFFAA00;
     private const COLOR_WHITE  = 0xFFFFFF;
     private const COLOR_GRAY   = 0x888888;
@@ -29,7 +29,20 @@ class AdjustServeView extends WatchUi.View {
 
     function initialize(ctrl as MatchController) {
         View.initialize();
-        _ctrl = ctrl;
+        _ctrl    = ctrl;
+        _team = ctrl.serveTeam;
+        // Snapshot current state when screen opens
+        if (ctrl.serveTeam == 1) {
+            // Team A serving — show actual values
+            _playerA = ctrl.currentServerA;
+            // Team B not serving — show opposite (what they'll actually serve next)
+            _playerB = (ctrl.currentServerB == 1) ? 2 : 1;
+        } else {
+            // Team B serving — show actual values
+            _playerB = ctrl.currentServerB;
+            // Team A not serving — show opposite (what they'll actually serve next)
+            _playerA = (ctrl.currentServerA == 1) ? 2 : 1;
+        }  
     }
 
     function onLayout(dc as Graphics.Dc) as Void { }
@@ -60,27 +73,39 @@ class AdjustServeView extends WatchUi.View {
         dc.setColor(COLOR_AMBER, COLOR_BG);
         dc.fillRectangle(lineX, labelY, LINE_W, 52);
 
-        // Label
-        dc.setColor(COLOR_WHITE, COLOR_BG);
-        dc.drawText(textX, labelY, Graphics.FONT_XTINY,
-            labels[_selectedItem], Graphics.TEXT_JUSTIFY_LEFT);
-
-        // Value (big, amber)
-        dc.setColor(COLOR_AMBER, COLOR_BG);
-        dc.drawText(textX, valueY, Graphics.FONT_SMALL,
-            values[_selectedItem], Graphics.TEXT_JUSTIFY_LEFT);
+        // ── Active item ────────────────────────────────────────────
+        if (_selectedItem == SERVE_CONFIRM) {
+            // Confirm button style
+            dc.setColor(COLOR_GREEN, COLOR_BG);
+            dc.fillRectangle(lineX, labelY, LINE_W, 32);
+            dc.drawText(textX, labelY + 4, Graphics.FONT_MEDIUM,
+                "✓ CONFIRM", Graphics.TEXT_JUSTIFY_LEFT);
+        } else {
+            dc.setColor(COLOR_AMBER, COLOR_BG);
+            dc.fillRectangle(lineX, labelY, LINE_W, 52);
+            dc.setColor(COLOR_WHITE, COLOR_BG);
+            dc.drawText(textX, labelY, Graphics.FONT_SMALL,
+                labels[_selectedItem], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.setColor(COLOR_AMBER, COLOR_BG);
+            dc.drawText(textX, valueY, Graphics.FONT_LARGE,
+                values[_selectedItem], Graphics.TEXT_JUSTIFY_LEFT);
+        }
 
         // ── Peek of next item ──────────────────────────────────────
         var nextIdx = (_selectedItem + 1) % SERVE_COUNT;
         dc.setColor(0x333333, COLOR_BG);
         dc.drawLine(textX, 168, w - 20, 168);
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(textX, 172, Graphics.FONT_XTINY,
-            labels[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
-        dc.setColor(0x555555, COLOR_BG);
-        dc.drawText(textX, 190, Graphics.FONT_XTINY,
-            values[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
-
+        if (nextIdx == SERVE_CONFIRM) {
+            dc.drawText(textX, 172, Graphics.FONT_TINY,
+                "✓ Confirm", Graphics.TEXT_JUSTIFY_LEFT);
+        } else {
+            dc.drawText(textX, 172, Graphics.FONT_XTINY,
+                labels[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.setColor(0x555555, COLOR_BG);
+            dc.drawText(textX, 190, Graphics.FONT_XTINY,
+                values[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
+        }
         // ── Scroll dots ────────────────────────────────────────────
         _drawScrollDots(dc, cx, h - 8);
     }
@@ -89,18 +114,16 @@ class AdjustServeView extends WatchUi.View {
         return [
             WatchUi.loadResource(Rez.Strings.ServerTeam) as String,
             WatchUi.loadResource(Rez.Strings.TeamA) as String +" " + WatchUi.loadResource(Rez.Strings.ServerString) as String,
-            WatchUi.loadResource(Rez.Strings.TeamB) as String +" " + WatchUi.loadResource(Rez.Strings.ServerString) as String
+            WatchUi.loadResource(Rez.Strings.TeamB) as String +" " + WatchUi.loadResource(Rez.Strings.ServerString) as String,
+            WatchUi.loadResource(Rez.Strings.ConfirmString) as String
         ] as Array<String>;
     }
 
-    private function _buildValues() as Array<String> {
-        var team    = _hasLocalValues ? _team    : _ctrl.serveTeam;
-        var playerA = _hasLocalValues ? _playerA : _ctrl.currentServerA;
-        var playerB = _hasLocalValues ? _playerB : _ctrl.currentServerB;
+    private function _buildValues() as Array<String> {        
         return [
-            team == 1 ? WatchUi.loadResource(Rez.Strings.TeamA) as String : WatchUi.loadResource(Rez.Strings.TeamB) as String,
-            WatchUi.loadResource(Rez.Strings.PlayerString) as String + playerA.toString(),
-            WatchUi.loadResource(Rez.Strings.PlayerString) as String + playerB.toString()
+            _team == 1 ? WatchUi.loadResource(Rez.Strings.TeamA) as String : WatchUi.loadResource(Rez.Strings.TeamB) as String,
+            WatchUi.loadResource(Rez.Strings.PlayerString) as String + _playerA.toString(),
+            WatchUi.loadResource(Rez.Strings.PlayerString) as String + _playerB.toString()
         ] as Array<String>;
     }
 
@@ -125,30 +148,34 @@ class AdjustServeView extends WatchUi.View {
         if (_selectedItem >= SERVE_COUNT) { _selectedItem = 0; }
     }
 
-    function setValues(team as Number, playerA as Number, playerB as Number) as Void {
-        _team    = team;
-        _playerA = playerA;
-        _playerB = playerB;
-        _hasLocalValues = true;
+    function getTeam()    as Number { return _team; }
+    function getPlayerA() as Number { return _playerA; }
+    function getPlayerB() as Number { return _playerB; }
+
+    function toggleCurrentValue() as Void {
+        switch (_selectedItem) {
+            case SERVE_TEAM:
+                _team = (_team == 1) ? 2 : 1;
+                break;
+            case SERVE_PLAYER_A:
+                _playerA = (_playerA == 1) ? 2 : 1;
+                break;
+            case SERVE_PLAYER_B:
+                _playerB = (_playerB == 1) ? 2 : 1;
+                break;
+        }
     }
 }
 
 class AdjustServeDelegate extends WatchUi.BehaviorDelegate {
 
     private var _view as AdjustServeView;
-    private var _ctrl as MatchController;
-    private var _team as Number;
-    private var _playerA as Number;
-    private var _playerB as Number;
+    private var _ctrl as MatchController;   
 
     function initialize(view as AdjustServeView, ctrl as MatchController) {
         BehaviorDelegate.initialize();
         _view = view;
-        _ctrl = ctrl;
-        // Take a snapshot of current values when screen opens
-        _team    = ctrl.serveTeam;
-        _playerA = ctrl.currentServerA;
-        _playerB = ctrl.currentServerB;
+        _ctrl = ctrl;    
     }
 
     // UP → previous item
@@ -167,27 +194,24 @@ class AdjustServeDelegate extends WatchUi.BehaviorDelegate {
 
     // START/STOP → change value immediately
     function onSelect() as Boolean {
-        var item = _view.getSelectedItem();
-        switch (item) {
-            case SERVE_TEAM:
-                _team = (_team == 1) ? 2 : 1;
-                break;
-            case SERVE_PLAYER_A:
-                _playerA = (_playerA == 1) ? 2 : 1;
-                break;
-            case SERVE_PLAYER_B:
-                _playerB = (_playerB == 1) ? 2 : 1;
-                break;
+        if (_view.getSelectedItem() == SERVE_CONFIRM) {
+            // Apply changes
+            _ctrl.adjustServe(
+                _view.getTeam(),
+                _view.getPlayerA(),
+                _view.getPlayerB()
+            );
+            WatchUi.popView(WatchUi.SLIDE_RIGHT);
+        } else {
+            // Toggle the current item value
+            _view.toggleCurrentValue();
+            WatchUi.requestUpdate();
         }
-        // Update view to reflect local changes
-        _view.setValues(_team, _playerA, _playerB);
-        WatchUi.requestUpdate();
-        return true;        
+        return true;
     }
 
     // BACK → apply all changes at once and return
     function onBack() as Boolean {
-        _ctrl.adjustServe(_team, _playerA, _playerB);
         WatchUi.popView(WatchUi.SLIDE_RIGHT);
         return true;
     }
