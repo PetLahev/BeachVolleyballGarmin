@@ -77,9 +77,9 @@ class AdjustServeView extends WatchUi.View {
         if (_selectedItem == SERVE_CONFIRM) {
             // Confirm button style
             dc.setColor(COLOR_GREEN, COLOR_BG);
-            dc.fillRectangle(lineX, labelY, LINE_W, 32);
-            dc.drawText(textX, labelY + 4, Graphics.FONT_MEDIUM,
-                "✓ CONFIRM", Graphics.TEXT_JUSTIFY_LEFT);
+            dc.fillRectangle(lineX, labelY, LINE_W, 52);
+            dc.drawText(textX, labelY + 4, Graphics.FONT_MEDIUM,                
+                WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
             dc.setColor(COLOR_AMBER, COLOR_BG);
             dc.fillRectangle(lineX, labelY, LINE_W, 52);
@@ -98,7 +98,7 @@ class AdjustServeView extends WatchUi.View {
         dc.setColor(COLOR_GRAY, COLOR_BG);
         if (nextIdx == SERVE_CONFIRM) {
             dc.drawText(textX, 172, Graphics.FONT_TINY,
-                "✓ Confirm", Graphics.TEXT_JUSTIFY_LEFT);
+                WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
             dc.drawText(textX, 172, Graphics.FONT_XTINY,
                 labels[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
