@@ -18,10 +18,9 @@ enum SettingItem {
     SETTING_CHANGE_SIDE_TIE = 9,
     SETTING_CHANGE_SIDE_SET = 10,
     SETTING_GPS             = 11,
-    SETTING_VIBRATION       = 12,
-    SETTING_TOUCH           = 13,
-    SETTING_QUIT            = 14,
-    SETTING_COUNT           = 15
+    SETTING_VIBRATION       = 12,    
+    SETTING_QUIT            = 13,
+    SETTING_COUNT           = 14
 }
 
 class SettingsView extends WatchUi.View {
@@ -122,8 +121,7 @@ class SettingsView extends WatchUi.View {
             [WatchUi.loadResource(Rez.Strings.TiebreakSideChangeAtPoints) as String, cfg.changeSideEveryTiebreak.toString() + WatchUi.loadResource(Rez.Strings.PointsString) as String],
             [WatchUi.loadResource(Rez.Strings.ChangeSidePerSet) as String,  cfg.changeSideEachSet ? WatchUi.loadResource(Rez.Strings.YesString) as String : WatchUi.loadResource(Rez.Strings.NoString)],
             [WatchUi.loadResource(Rez.Strings.GpsTracking) as String, cfg.gpsEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],
-            [WatchUi.loadResource(Rez.Strings.VibrationSetting) as String,  cfg.vibrationEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],
-            [WatchUi.loadResource(Rez.Strings.TouchScreen) as String, cfg.touchDisabled ? WatchUi.loadResource(Rez.Strings.OffString) as String : WatchUi.loadResource(Rez.Strings.OnString) as String],
+            [WatchUi.loadResource(Rez.Strings.VibrationSetting) as String,  cfg.vibrationEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],            
             [WatchUi.loadResource(Rez.Strings.Quit) as String, ""]
         ] as Array;
     }
@@ -223,11 +221,8 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
             case SETTING_VIBRATION:
                 cfg.vibrationEnabled = !cfg.vibrationEnabled;
                 break;
-            case SETTING_TOUCH:
-                cfg.touchDisabled = !cfg.touchDisabled;
-                break;
             case SETTING_QUIT:
-                WatchUi.popView(WatchUi.SLIDE_DOWN);
+                System.exit();
                 return true;
         }
         WatchUi.requestUpdate();
