@@ -74,7 +74,7 @@ class SplashView extends WatchUi.View {
 
         // ── Author ─────────────────────────────────────────────────
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx, h - 30, Graphics.FONT_XTINY,
+        dc.drawText(cx, h - 35, Graphics.FONT_XTINY,
             WatchUi.loadResource(Rez.Strings.AppAuthor) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
     }

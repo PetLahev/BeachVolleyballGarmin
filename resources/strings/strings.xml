@@ -67,4 +67,5 @@
     <string id="ServerString">server</string>
     <string id="OffString">Off</string>
     <string id="OnString">On</string>
+    <string id="EndMatchConfirm">End match and save?</string>
 </strings>

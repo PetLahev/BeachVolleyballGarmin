@@ -8,8 +8,8 @@
 //   BACK (bot-right) → Undo last point
 //   MENU (long UP)   → Open in-match menu (pause / end match)
 //
+import Toybox.Graphics;
 import Toybox.WatchUi;
-import Toybox.System;
 import Toybox.Lang;
 
 class MatchDelegate extends WatchUi.BehaviorDelegate {
@@ -112,8 +112,11 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
             _ctrl.touchDisabled = !_ctrl.touchDisabled;
             WatchUi.popView(WatchUi.SLIDE_DOWN);
         } else if (id == :end_match) {
-            _ctrl.endMatch(0); // 0 = no winner (abandoned)
-            WatchUi.popView(WatchUi.SLIDE_DOWN); // close menu
+             // Show confirmation dialog
+             WatchUi.popView(WatchUi.SLIDE_DOWN); // close menu
+            var confirmView = new EndMatchConfirmView();
+            var confirmDelegate = new EndMatchConfirmDelegate(_ctrl);
+            WatchUi.pushView(confirmView, confirmDelegate, WatchUi.SLIDE_UP);
         } else if (id == :new_match) {
             // Pop match view AND menu → back to settings
             WatchUi.popView(WatchUi.SLIDE_DOWN);
@@ -123,5 +126,83 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
 
     function onBack() as Void {
         WatchUi.popView(WatchUi.SLIDE_DOWN);
+    }
+}
+
+class EndMatchConfirmView extends WatchUi.View {
+
+    private const COLOR_BG    = 0x000000;
+    private const COLOR_WHITE = 0xFFFFFF;
+    private const COLOR_RED   = 0xFF0000;
+    private const COLOR_GRAY  = 0x888888;
+    private const COLOR_GREEN = 0x00FF00;
+
+    function initialize() { View.initialize(); }
+    function onLayout(dc as Graphics.Dc) as Void { }
+
+    function onUpdate(dc as Graphics.Dc) as Void {
+        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.clear();
+
+        var w  = dc.getWidth();
+        var h  = dc.getHeight();
+        var cx = w / 2;
+
+        // Question
+        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.drawText(cx, 60, Graphics.FONT_SMALL,
+            "End match", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, 90, Graphics.FONT_SMALL,
+            "and save?", Graphics.TEXT_JUSTIFY_CENTER);
+
+        // Divider
+        dc.setColor(0x333333, COLOR_BG);
+        dc.drawLine(20, 130, w - 20, 130);
+
+        // UP = Cancel
+        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.drawText(cx, 140, Graphics.FONT_TINY,
+            "UP = Cancel", Graphics.TEXT_JUSTIFY_CENTER);
+
+        // DOWN = Confirm
+        dc.setColor(COLOR_GREEN, COLOR_BG);
+        dc.drawText(cx, 165, Graphics.FONT_TINY,
+            "DOWN = Confirm", Graphics.TEXT_JUSTIFY_CENTER);
+
+        // BACK = Cancel hint
+        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.drawText(cx, h - 30, Graphics.FONT_XTINY,
+            "BACK to return", Graphics.TEXT_JUSTIFY_CENTER);
+    }
+}
+
+class EndMatchConfirmDelegate extends WatchUi.BehaviorDelegate {
+
+    private var _ctrl as MatchController;
+
+    function initialize(ctrl as MatchController) {
+        BehaviorDelegate.initialize();
+        _ctrl = ctrl;
+    }
+
+    // UP → Cancel
+    function onPreviousPage() as Boolean {
+        WatchUi.popView(WatchUi.SLIDE_DOWN);
+        return true;
+    }
+
+    // DOWN → Confirm end match
+    function onNextPage() as Boolean {
+        _ctrl.endMatch(0);
+        WatchUi.popView(WatchUi.SLIDE_DOWN); // confirmation
+        WatchUi.popView(WatchUi.SLIDE_DOWN); // menu
+        WatchUi.popView(WatchUi.SLIDE_DOWN); // match view
+        return true;
+    }
+
+    // BACK → Cancel
+    function onBack() as Boolean {
+        WatchUi.popView(WatchUi.SLIDE_DOWN);
+        return true;
     }
 }

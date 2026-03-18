@@ -67,4 +67,5 @@
     <string id="ServerString">podávající</string>
     <string id="OffString">Vypnuto</string>
     <string id="OnString">Zapnuto</string>
+    <string id="EndMatchConfirm">Ukončit zápas a uložit?</string>
 </resources>
