@@ -5,4 +5,4 @@ base.sourcePath = source
 base.resourcePath = resources;resources-ces
 
 # Device-specific overrides (if needed)
-fenix7s.resourcePath = resources;resources-ces;resources/fenix7s
+fenix7s.resourcePath = resources;resources/fenix7s
