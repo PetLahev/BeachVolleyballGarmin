@@ -509,13 +509,23 @@ class MatchController {
 
     private function _stopFitSession() as Void {
         if (_session != null) {
-            // Write final score
+            // Build score string
+            var scoreStr = "";
+            for (var i = 0; i < setHistory.size(); i++) {
+                var s = setHistory[i] as SetStats;
+                if (i > 0) { scoreStr += ", "; }
+                scoreStr += s.pointsTeamA.toString() + "-" + s.pointsTeamB.toString();
+            }
+
+            // Set data BEFORE stopping — this is critical!
             if (_fitField_score != null) {
-                _fitField_score.setData(pointsA.toString() + "-" + pointsB.toString());
+                _fitField_score.setData(scoreStr);
             }
             if (_fitField_sets != null) {
                 _fitField_sets.setData(setsWonA.toString() + "-" + setsWonB.toString());
             }
+
+            // Stop AFTER setting data
             _session.stop();
             _session.save();
             _session = null;
