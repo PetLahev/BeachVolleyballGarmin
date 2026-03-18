@@ -83,7 +83,12 @@ class MatchController {
     private var _session as ActivityRecording.Session?;
     private var _fitField_score   as FitContributor.Field?;
     private var _fitField_sets    as FitContributor.Field?;
-
+    private var _fitField_lapScore as FitContributor.Field?;
+    private var _fitField_lapScore2 as FitContributor.Field?;
+    private var _fitField_graphA  as FitContributor.Field?;
+    private var _fitField_graphB  as FitContributor.Field?;
+    private var _fitField_graphLead as FitContributor.Field?;
+   
     // ── Pending notifications ──────────────────────────────────────────────
     var pendingSideChange as Boolean = false;
     var matchWinner       as Number  = 0; // 0=none,1=A,2=B
@@ -210,18 +215,29 @@ class MatchController {
         if (pendingSideChange && tickCount % 2 == 0) {
             pendingSideChange = false;
         }
+        // Update graph fields every tick
+        _updateGraphFields();
         WatchUi.requestUpdate();
+    }
+
+    private function _updateGraphFields() as Void {
+        if (_fitField_graphA != null) {
+            _fitField_graphA.setData(pointsA);
+        }
+        if (_fitField_graphB != null) {
+            _fitField_graphB.setData(pointsB);
+        }
+        if (_fitField_graphLead != null) {
+            _fitField_graphLead.setData(pointsA - pointsB);
+        }
     }
 
     function endMatch(winner as Number) as Void {
         matchFinished = true;
         matchWinner   = winner;
-        _updateTimer.stop();        
+        _updateTimer.stop();
         _stopFitSession();
-         // Push summary view
-        var summaryView = new SummaryView(self);
-        var summaryDelegate = new SummaryDelegate(summaryView, self);
-        WatchUi.pushView(summaryView, summaryDelegate, WatchUi.SLIDE_UP);
+        WatchUi.requestUpdate(); // just trigger a redraw, no pushView here
     }
 
     // ══════════════════════════════════════════════════════════════════════
@@ -366,6 +382,16 @@ class MatchController {
         currentSetStats.durationMs  = now - currentSetStats.startTime;
         currentSetStats.winner      = winner;
         setHistory.add(currentSetStats);
+
+        if (_session != null) {
+            if (_fitField_lapScore != null) {
+                _fitField_lapScore.setData(pointsA);
+            }
+            if (_fitField_lapScore2 != null) {
+                _fitField_lapScore2.setData(pointsB);
+            }
+            _session.addLap();
+        }
     }
 
     private function _startNewSet() as Void {
@@ -483,59 +509,92 @@ class MatchController {
     // ══════════════════════════════════════════════════════════════════════
     // FIT SESSION (Garmin Connect integration)
     // ══════════════════════════════════════════════════════════════════════
-
     private function _startFitSession() as Void {
-        
         var sport    = ActivityRecording.SPORT_GENERIC;
         var subSport = ActivityRecording.SUB_SPORT_GENERIC;
 
-        // Use volleyball sport type if supported, fallback to generic
         if (ActivityRecording has :SPORT_VOLLEYBALL) {
-            sport = ActivityRecording.SPORT_VOLLEYBALL;
-            subSport = ActivityRecording.SUB_SPORT_EXERCISE;
+            sport    = ActivityRecording.SPORT_VOLLEYBALL;
+            if (ActivityRecording has :SUB_SPORT_MATCH) {
+                subSport = ActivityRecording.SUB_SPORT_MATCH;
+            }
         }
-
+        
         var opts = {
-            :name    => "Beach Volleyball",
-            :sport   => Activity.SPORT_GENERIC,
-            :subSport => Activity.SUB_SPORT_GENERIC
+            :name     => "Beach Volleyball",
+            :sport    => sport,
+            :subSport => subSport
         };
         _session = ActivityRecording.createSession(opts);
         if (_session != null) {
-            // Custom fields for score tracking
-            _fitField_score = _session.createField(
-                WatchUi.loadResource(Rez.Strings.ScoreString) as String, 0,
+            // Use same field names as the Volleyball app
+            // so Garmin Connect recognizes and displays them
+            _fitField_graphA = _session.createField("team1GraphScore", 0,    // record, uint8
+                FitContributor.DATA_TYPE_UINT8,
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_RECORD });
+
+            _fitField_graphB = _session.createField("team2GraphScore", 1,    // record, uint8
+                FitContributor.DATA_TYPE_UINT8,
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_RECORD });
+
+            _fitField_lapScore = _session.createField("team1score", 2,    // lap, uint8
+                FitContributor.DATA_TYPE_UINT8,
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_LAP });
+
+            _fitField_lapScore2 = _session.createField("team2score", 3,    // lap, uint8
+                FitContributor.DATA_TYPE_UINT8,
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_LAP });
+
+            _fitField_score = _session.createField("team1GameScore", 4,    // session, string
                 FitContributor.DATA_TYPE_STRING,
-                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 15 }
-            );
-            _fitField_sets = _session.createField(
-                WatchUi.loadResource(Rez.Strings.SetsString) as String, 1,
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 40 });
+
+            _fitField_sets = _session.createField("team2GameScore", 5,    // session, string
                 FitContributor.DATA_TYPE_STRING,
-                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 15 }
-            );
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_SESSION, :count => 40 });
+
+            _fitField_graphLead = _session.createField("team1LeadGraphScore", 6,    // record, sint16
+                FitContributor.DATA_TYPE_SINT16,
+                { :nativeNum => 0, :mesgType => FitContributor.MESG_TYPE_RECORD });
             _session.start();
         }
     }
 
-    private function _stopFitSession() as Void {
+   private function _stopFitSession() as Void {
         if (_session != null) {
-            // Build score string
-            var scoreStr = "";
+            // Format: "2 (21, 14, 15)" = setsWon (set1score, set2score, ...)
+            var scoresA = "";
+            var scoresB = "";
             for (var i = 0; i < setHistory.size(); i++) {
                 var s = setHistory[i] as SetStats;
-                if (i > 0) { scoreStr += ", "; }
-                scoreStr += s.pointsTeamA.toString() + "-" + s.pointsTeamB.toString();
+                if (i > 0) {
+                    scoresA += ", ";
+                    scoresB += ", ";
+                }
+                scoresA += s.pointsTeamA.format("%02d");
+                scoresB += s.pointsTeamB.format("%02d");
             }
+            var team1Str = setsWonA.toString() + " (" + scoresA + ")";
+            var team2Str = setsWonB.toString() + " (" + scoresB + ")";
 
-            // Set data BEFORE stopping — this is critical!
             if (_fitField_score != null) {
-                _fitField_score.setData(scoreStr);
+                _fitField_score.setData(team1Str);
             }
             if (_fitField_sets != null) {
-                _fitField_sets.setData(setsWonA.toString() + "-" + setsWonB.toString());
+                _fitField_sets.setData(team2Str);
             }
 
-            // Stop AFTER setting data
+            // Final lap scores
+            if (setHistory.size() > 0) {
+                var last = setHistory[setHistory.size() - 1] as SetStats;
+                if (_fitField_lapScore != null) {
+                    _fitField_lapScore.setData(last.pointsTeamA);
+                }
+                if (_fitField_lapScore2 != null) {
+                    _fitField_lapScore2.setData(last.pointsTeamB);
+                }
+            }
+
             _session.stop();
             _session.save();
             _session = null;

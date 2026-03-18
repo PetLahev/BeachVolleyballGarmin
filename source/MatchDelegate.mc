@@ -27,7 +27,11 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
     function onPreviousPage() as Boolean {
         if (_ctrl.setJustEnded) {
             _ctrl.confirmSetEnd();
-            return true;
+            // Check if match just finished after confirming set end
+            if (_ctrl.matchFinished) {
+                _pushSummary();
+            }
+        return true;
         }
         _ctrl.addPointA();
         return true;
@@ -35,12 +39,21 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
 
     // DOWN → Team B scores
     function onNextPage() as Boolean {
-       if (_ctrl.setJustEnded) {
+        if (_ctrl.setJustEnded) {
             _ctrl.confirmSetEnd();
+            if (_ctrl.matchFinished) {
+                _pushSummary();
+            }
             return true;
         }
         _ctrl.addPointB();
         return true;
+    }
+
+    private function _pushSummary() as Void {
+        var summaryView     = new SummaryView(_ctrl);
+        var summaryDelegate = new SummaryDelegate(summaryView, _ctrl);
+        WatchUi.pushView(summaryView, summaryDelegate, WatchUi.SLIDE_UP);
     }
 
     // SELECT → acknowledge side change OR open sub-view
@@ -194,9 +207,10 @@ class EndMatchConfirmDelegate extends WatchUi.BehaviorDelegate {
     // DOWN → Confirm end match
     function onNextPage() as Boolean {
         _ctrl.endMatch(0);
-        WatchUi.popView(WatchUi.SLIDE_DOWN); // confirmation
-        WatchUi.popView(WatchUi.SLIDE_DOWN); // menu
-        WatchUi.popView(WatchUi.SLIDE_DOWN); // match view
+        // Clear entire stack back to settings
+        var settingsView     = new SettingsView(_ctrl);
+        var settingsDelegate = new SettingsDelegate(settingsView, _ctrl);
+        WatchUi.switchToView(settingsView, settingsDelegate, WatchUi.SLIDE_DOWN);
         return true;
     }
 

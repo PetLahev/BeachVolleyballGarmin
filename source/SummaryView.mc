@@ -185,13 +185,18 @@ class SummaryDelegate extends WatchUi.BehaviorDelegate {
     }
 
     function onSelect() as Boolean {
-        // Return to settings for new match
-        WatchUi.popView(WatchUi.SLIDE_DOWN);
+        _goToSettings();
         return true;
     }
 
     function onBack() as Boolean {
-        WatchUi.popView(WatchUi.SLIDE_DOWN);
+        _goToSettings();
         return true;
+    }
+
+    private function _goToSettings() as Void {
+        var settingsView     = new SettingsView(_ctrl);
+        var settingsDelegate = new SettingsDelegate(settingsView, _ctrl);
+        WatchUi.switchToView(settingsView, settingsDelegate, WatchUi.SLIDE_DOWN);
     }
 }
