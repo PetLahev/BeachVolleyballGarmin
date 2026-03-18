@@ -6,27 +6,29 @@ import Toybox.System;
 
 // ── Settings items ─────────────────────────────────────────────────────────
 enum SettingItem {
-    SETTING_START           = 0,
-    SETTING_FIRST_SERVE     = 1,
-    SETTING_FIRST_SERVER_A  = 2,
-    SETTING_FIRST_SERVER_B  = 3,
-    SETTING_MAX_SETS        = 4,
-    SETTING_POINTS_TO_WIN   = 5,
-    SETTING_LAST_SET_POINTS = 6,
-    SETTING_WIN_BY_TWO      = 7,
-    SETTING_CHANGE_SIDE_EVR = 8,
-    SETTING_CHANGE_SIDE_TIE = 9,
-    SETTING_CHANGE_SIDE_SET = 10,
-    SETTING_GPS             = 11,
-    SETTING_VIBRATION       = 12,    
-    SETTING_QUIT            = 13,
-    SETTING_COUNT           = 14
+    SETTING_PRESET          = 0,
+    SETTING_START           = 1,
+    SETTING_MAX_SETS        = 2,
+    SETTING_POINTS_TO_WIN   = 3,
+    SETTING_LAST_SET_POINTS = 4,
+    SETTING_WIN_BY_TWO      = 5,
+    SETTING_CHANGE_SIDE_EVR = 6,
+    SETTING_CHANGE_SIDE_TIE = 7,
+    SETTING_CHANGE_SIDE_SET = 8,
+    SETTING_FIRST_SERVE     = 9,
+    SETTING_FIRST_SERVER_A  = 10,
+    SETTING_FIRST_SERVER_B  = 11,
+    SETTING_GPS             = 12,
+    SETTING_VIBRATION       = 13,    
+    SETTING_QUIT            = 14,
+    SETTING_COUNT           = 15
 }
 
 class SettingsView extends WatchUi.View {
 
     private var _ctrl as MatchController;
     private var _selectedItem as Number = 0;
+    private var _currentPreset as Number = PRESET_BEACH; // default to beach
 
     // Layout constants
     private const ITEM_H        = 38;  // height per item (2 rows)
@@ -43,6 +45,10 @@ class SettingsView extends WatchUi.View {
     function initialize(ctrl as MatchController) {
         View.initialize();
         _ctrl = ctrl;
+        // Apply beach preset by default on first load
+        if (!ctrl.matchStarted) {
+            MatchPresets.applyPreset(PRESET_BEACH, _ctrl.config);
+        }
     }
 
     function onLayout(dc as Graphics.Dc) as Void { }
@@ -107,8 +113,9 @@ class SettingsView extends WatchUi.View {
     }
 
     // Returns array of [label, value] pairs for each setting
-    private function _buildItems(cfg as MatchConfig) as Array {
+    private function _buildItems(cfg as MatchConfig) as Array {      
         return [
+            [WatchUi.loadResource(Rez.Strings.PresetString) as String, MatchPresets.presetName(_currentPreset)],
             [WatchUi.loadResource(Rez.Strings.StartMatch) as String, ""],
             [WatchUi.loadResource(Rez.Strings.TeamFirstServe) as String,  cfg.firstServeTeam == 1 ? WatchUi.loadResource(Rez.Strings.TeamA) as String : WatchUi.loadResource(Rez.Strings.TeamB) as String],
             [WatchUi.loadResource(Rez.Strings.TeamAPlayerStarts) as String, WatchUi.loadResource(Rez.Strings.PlayerString) as String + " " + cfg.firstServerA.toString()],
@@ -147,6 +154,14 @@ class SettingsView extends WatchUi.View {
         if (_selectedItem < 0) { _selectedItem = SETTING_COUNT - 1; }
         if (_selectedItem >= SETTING_COUNT) { _selectedItem = 0; }
     }
+
+    function getCurrentPreset() as Number {
+        return _currentPreset;
+    }
+
+    function setPreset(preset as Number) as Void {
+        _currentPreset = preset;
+    }
 }
 
 // ── Delegate ───────────────────────────────────────────────────────────────
@@ -181,9 +196,14 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
         var cfg  = _ctrl.config;
 
         switch (item) {
+            case SETTING_PRESET:
+                var next = (_view.getCurrentPreset() + 1) % MatchPresets.presetCount();
+                _view.setPreset(next);
+                MatchPresets.applyPreset(next, _ctrl.config);
+                break;
             case SETTING_START:
                 _startMatch();
-                return true;
+                return true;                
             case SETTING_MAX_SETS:
                 cfg.maxSets = _cycle(cfg.maxSets, [1, 3, 5]);
                 break;

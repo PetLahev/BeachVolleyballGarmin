@@ -2,6 +2,7 @@
     <string id="AppName">BeachVolleyball</string>
     <string id="AppVersion">1.0.0</string>
     <string id="AppAuthor">Beach Milovice</string>
+    <string id="PresetString">Přednastavené typy</string>
     <string id="StartMatch">Začít zápas</string>
     <string id="TeamFirstServe">První servírující tým</string>
     <string id="TeamA">TÝM A</string>
