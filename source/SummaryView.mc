@@ -90,12 +90,12 @@ class SummaryView extends WatchUi.View {
     }
    
     function nextPage() as Void {
-        _page = (_page + 1) % 2;
+        _page = (_page + 1) % TOTAL_PAGES;
         WatchUi.requestUpdate();
     }
 
     function prevPage() as Void {
-        _page = (_page - 1 + 2) % 2;
+        _page = (_page - 1 + TOTAL_PAGES) % TOTAL_PAGES;
         WatchUi.requestUpdate();
     }
 
