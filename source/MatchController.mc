@@ -27,6 +27,8 @@ class MatchConfig {
     var gpsEnabled       as Boolean = true;
     var vibrationEnabled as Boolean = true;
     var touchDisabled as Boolean = true;
+    var teamColorA as Number = -1;
+    var teamColorB as Number = -1;
 }
 
 // ── Per-set statistics ─────────────────────────────────────────────────────
@@ -61,6 +63,8 @@ class MatchController {
     var teamBHasServed as Boolean = false;
     var sidesSwapped   as Boolean = false;
     var touchDisabled as Boolean = true;
+    var teamColorA as Number = -1;
+    var teamColorB as Number = -1;
     var setHistory     as Array   = [];  // Array of SetStats    
     var currentSetStats as SetStats;
     private var _history as Array = []; // for the correct undo functionality
@@ -68,7 +72,7 @@ class MatchController {
     // ── Match timer ────────────────────────────────────────────────────────
     var matchStartTimeMs  as Number = 0;
     var currentSetStartMs as Number = 0;
-    var _updateTimer      as Timer.Timer;
+    var _updateTimer      as Timer.Timer;    
 
     // ── Sensor data ────────────────────────────────────────────────────────
     var heartRate      as Number  = 0;
@@ -189,6 +193,8 @@ class MatchController {
         // so when they get serve back they correctly rotate to next player
         teamAHasServed = (config.firstServeTeam == 1);
         teamBHasServed = (config.firstServeTeam == 2);
+        teamColorA = config.teamColorA;
+        teamColorB = config.teamColorB;
 
         serveTeam = config.firstServeTeam;
 

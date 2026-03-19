@@ -116,22 +116,43 @@ class MatchView extends WatchUi.View {
         var pA = _ctrl.pointsA.toString();
         var pB = _ctrl.pointsB.toString();
 
-        // Team A (left side)
-        dc.setColor(COLOR_GREEN, COLOR_BG);
-        dc.drawText(cx - 10, y, Graphics.FONT_NUMBER_HOT, pA, Graphics.TEXT_JUSTIFY_RIGHT);
+        // ── Team A ─────────────────────────────────────────────────────
+        if (_ctrl.teamColorA != -1) {
+            dc.setColor(_ctrl.teamColorA, COLOR_BG);
+            dc.fillRoundedRectangle(cx - 90, y+5, 74, 80, 4);
+            var textColorA = (_ctrl.teamColorA == 0xFFFFFF) ? 0x000000 : 0xFFFFFF;
+            // Set text foreground=white, background=team color
+            dc.setColor(textColorA, _ctrl.teamColorA);
+        } else {
+            dc.setColor(COLOR_GREEN, COLOR_BG);
+        }
+        // Draw an invisible spacer character to force wider text box
+        // Use fixed-width approach — pad single digits with space
+        var paddedA = (pA.length() == 1) ? " " + pA + " " : pA;
+        dc.drawText(cx - 52, y + 4, Graphics.FONT_NUMBER_HOT, paddedA, Graphics.TEXT_JUSTIFY_CENTER);
+        //dc.drawText(cx - 10, y, Graphics.FONT_NUMBER_HOT, pA, Graphics.TEXT_JUSTIFY_RIGHT);
 
         // Divider
         dc.setColor(COLOR_GRAY, COLOR_BG);
         dc.drawText(cx, y + 26, Graphics.FONT_LARGE, ":", Graphics.TEXT_JUSTIFY_CENTER);
 
-        // Team B (right side)
-        dc.setColor(COLOR_RED, COLOR_BG);
-        dc.drawText(cx + 10, y, Graphics.FONT_NUMBER_HOT, pB, Graphics.TEXT_JUSTIFY_LEFT);
+        // TEAM B
+        if (_ctrl.teamColorB != -1) {
+            dc.setColor(_ctrl.teamColorB, COLOR_BG);
+            dc.fillRoundedRectangle(cx + 16, y + 5, 74, 80, 4);
+            var textColorB = (_ctrl.teamColorB == 0xFFFFFF) ? 0x000000 : 0xFFFFFF;
+            // Use rectangle color as BOTH fg background so text bg fills rectangle
+            dc.setColor(textColorB, _ctrl.teamColorB);
+        }
+        // Draw an invisible spacer character to force wider text box
+        // Use fixed-width approach — pad single digits with space
+        var paddedB = (pB.length() == 1) ? " " + pB + " " : pB;
+        dc.drawText(cx + 52, y + 4, Graphics.FONT_NUMBER_HOT, paddedB, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Team labels
         dc.setColor(COLOR_GRAY, COLOR_BG);
-        dc.drawText(cx - 50, y + 80, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamA) as String, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawText(cx + 55, y + 80, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamB) as String, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx - 50, y + 95, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamA) as String, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + 55, y + 95, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamB) as String, Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Serving player number at score corners ─────────────────
         var playerNum = (_ctrl.serveTeam == 1)

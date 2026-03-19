@@ -19,9 +19,11 @@ enum SettingItem {
     SETTING_FIRST_SERVER_A  = 10,
     SETTING_FIRST_SERVER_B  = 11,
     SETTING_GPS             = 12,
-    SETTING_VIBRATION       = 13,    
-    SETTING_QUIT            = 14,
-    SETTING_COUNT           = 15
+    SETTING_VIBRATION       = 13,
+    SETTING_COLOR_A         = 14,
+    SETTING_COLOR_B         = 15,    
+    SETTING_QUIT            = 16,
+    SETTING_COUNT           = 17
 }
 
 class SettingsView extends WatchUi.View {
@@ -129,6 +131,8 @@ class SettingsView extends WatchUi.View {
             [WatchUi.loadResource(Rez.Strings.ChangeSidePerSet) as String,  cfg.changeSideEachSet ? WatchUi.loadResource(Rez.Strings.YesString) as String : WatchUi.loadResource(Rez.Strings.NoString)],
             [WatchUi.loadResource(Rez.Strings.GpsTracking) as String, cfg.gpsEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],
             [WatchUi.loadResource(Rez.Strings.VibrationSetting) as String,  cfg.vibrationEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],            
+            ["Team A Color", _colorName(cfg.teamColorA)],
+            ["Team B Color", _colorName(cfg.teamColorB)],
             [WatchUi.loadResource(Rez.Strings.Quit) as String, ""]
         ] as Array;
     }
@@ -161,6 +165,19 @@ class SettingsView extends WatchUi.View {
 
     function setPreset(preset as Number) as Void {
         _currentPreset = preset;
+    }
+
+    private function _colorName(color as Number) as String {
+        switch (color) {
+            case 0xFF0000: return "Red";
+            case 0x0000FF: return "Blue";
+            case 0xFFFF00: return "Yellow";
+            case 0xFFFFFF: return "White";
+            case 0xFF6600: return "Orange";
+            case 0x00FF00: return "Green";
+            case 0xFF69B4: return "Pink";
+            default:       return "Default";
+        }
     }
 }
 
@@ -241,6 +258,12 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
             case SETTING_VIBRATION:
                 cfg.vibrationEnabled = !cfg.vibrationEnabled;
                 break;
+            case SETTING_COLOR_A:
+                cfg.teamColorA = _cycleColor(cfg.teamColorA);
+                break;
+            case SETTING_COLOR_B:
+                cfg.teamColorB = _cycleColor(cfg.teamColorB);
+                break;
             case SETTING_QUIT:
                 System.exit();
                 return true;
@@ -275,5 +298,16 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
         var next = current + step;
         if (next > max) { return min; }
         return next;
+    }
+
+    private function _cycleColor(current as Number) as Number {
+        var colors = [-1, 0xFF0000, 0x0000FF, 0xFFFF00, 
+                    0xFFFFFF, 0xFF6600, 0x00FF00, 0xFF69B4];
+        for (var i = 0; i < colors.size(); i++) {
+            if (colors[i] == current) {
+                return colors[(i + 1) % colors.size()];
+            }
+        }
+        return -1;
     }
 }
