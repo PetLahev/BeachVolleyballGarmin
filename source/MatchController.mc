@@ -142,6 +142,7 @@ class MatchController {
 
     // GPS callback – accumulate distance
     function onPosition(info as Position.Info) as Void {
+        if (!gpsEnabled) { return; } // extra safety guard
         if (info.accuracy < Position.QUALITY_USABLE) { return; }
         if (!matchStarted || matchFinished) {
             lastPosition = info.position;
@@ -181,6 +182,7 @@ class MatchController {
         sidesSwapped   = false;
         setHistory     = [];
         distanceM      = 0.0f;
+        lastPosition = null;
         matchWinner    = 0;
         teamAHasServed = false;
         teamBHasServed = false;
