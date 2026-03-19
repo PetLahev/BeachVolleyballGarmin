@@ -242,6 +242,16 @@ class MatchController {
         WatchUi.requestUpdate(); // just trigger a redraw, no pushView here
     }
 
+    function discardSession() as Void {
+        if (_session != null) {
+            _session.discard();
+            _session = null;
+        }
+        matchStarted  = false;
+        matchFinished = false;
+        _updateTimer.stop();
+    }
+    
     // ══════════════════════════════════════════════════════════════════════
     // SCORING
     // ══════════════════════════════════════════════════════════════════════

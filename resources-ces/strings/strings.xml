@@ -75,6 +75,8 @@
     <string id="CancelString">Zrušit</string>
     <string id="EndMatchConfirmLine1">Ukončit zápas</string>
     <string id="EndMatchConfirmLine2">a uložit?</string>
+    <string id="NewMatchConfirmLine1">Ukončit zápas </string>
+    <string id="NewMatchConfirmLine2">bez uložení?</string>
 
     <string id="RedColor">Červená</string>
     <string id="BlueColor">Modrá</string>

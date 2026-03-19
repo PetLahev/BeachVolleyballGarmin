@@ -75,7 +75,9 @@
     <string id="CancelString">Cancel</string>
     <string id="EndMatchConfirmLine1">Do you want to</string>
     <string id="EndMatchConfirmLine2">exit and save?</string>
-    
+    <string id="NewMatchConfirmLine1">Abandon match</string>
+    <string id="NewMatchConfirmLine2">without save?</string>
+
     <string id="RedColor">Red</string>
     <string id="BlueColor">Blue</string>
     <string id="YellowColor">Yellow</string>

@@ -123,12 +123,19 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
         } else if (id == :end_match) {
              // Show confirmation dialog
              WatchUi.popView(WatchUi.SLIDE_DOWN); // close menu
-            var confirmView = new EndMatchConfirmView();
-            var confirmDelegate = new EndMatchConfirmDelegate(_ctrl);
+            var confirmView = new EndMatchConfirmView(
+                WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine1) as String,
+                WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine2) as String
+            );
+            var confirmDelegate = new EndMatchConfirmDelegate(_ctrl);            
             WatchUi.pushView(confirmView, confirmDelegate, WatchUi.SLIDE_UP);
-        } else if (id == :new_match) {
-            // Pop match view AND menu → back to settings
-            WatchUi.popView(WatchUi.SLIDE_DOWN);            
+        } else if (id == :new_match) {            
+            var confirmView = new EndMatchConfirmView(
+                WatchUi.loadResource(Rez.Strings.NewMatchConfirmLine1) as String,
+                WatchUi.loadResource(Rez.Strings.NewMatchConfirmLine2) as String
+            );
+            var confirmDelegate = new NewMatchConfirmDelegate(_ctrl);            
+            WatchUi.pushView(confirmView, confirmDelegate, WatchUi.SLIDE_UP);
         }
     }
 
@@ -143,7 +150,15 @@ class EndMatchConfirmView extends WatchUi.View {
     private const COLOR_WHITE = 0xFFFFFF;
     private const COLOR_GRAY  = 0x888888;
 
-    function initialize() { View.initialize(); }
+    private var _line1 as String;
+    private var _line2 as String;
+
+    function initialize(line1 as String, line2 as String) {
+        View.initialize();
+        _line1 = line1;
+        _line2 = line2;
+    }
+    
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
@@ -168,10 +183,10 @@ class EndMatchConfirmView extends WatchUi.View {
         // ── Question text (center) ──────────────────────────────────
         dc.setColor(COLOR_WHITE, COLOR_BG);
         dc.drawText(cx, h / 2 - 30, Graphics.FONT_SMALL,
-            WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine1) as String,
+            _line1,
             Graphics.TEXT_JUSTIFY_CENTER);
         dc.drawText(cx, h / 2, Graphics.FONT_SMALL,
-            WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine2) as String,
+            _line2,
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Cancel icon + label (bottom left) ──────────────────────
@@ -198,7 +213,38 @@ class EndMatchConfirmDelegate extends WatchUi.BehaviorDelegate {
 
     // START/STOP → Confirm
     function onSelect() as Boolean {
-        _ctrl.endMatch(0);
+        _ctrl.saveSession();
+        var settingsView     = new SettingsView(_ctrl);
+        var settingsDelegate = new SettingsDelegate(settingsView, _ctrl);
+        WatchUi.switchToView(settingsView, settingsDelegate, WatchUi.SLIDE_DOWN);
+        return true;
+    }
+
+    // DOWN → Cancel
+    function onNextPage() as Boolean {
+        WatchUi.popView(WatchUi.SLIDE_DOWN);
+        return true;
+    }
+
+    // BACK → Cancel
+    function onBack() as Boolean {
+        WatchUi.popView(WatchUi.SLIDE_DOWN);
+        return true;
+    }
+}
+
+class NewMatchConfirmDelegate extends WatchUi.BehaviorDelegate {
+
+    private var _ctrl as MatchController;
+
+    function initialize(ctrl as MatchController) {
+        BehaviorDelegate.initialize();
+        _ctrl = ctrl;
+    }
+
+    // START/STOP → Confirm new match (discard current)
+    function onSelect() as Boolean {
+        _ctrl.discardSession();
         var settingsView     = new SettingsView(_ctrl);
         var settingsDelegate = new SettingsDelegate(settingsView, _ctrl);
         WatchUi.switchToView(settingsView, settingsDelegate, WatchUi.SLIDE_DOWN);
