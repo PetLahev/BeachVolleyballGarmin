@@ -50,6 +50,8 @@
     <string id="TouchString">Touch: </string>
     <string id="HapticFeedback">zpětná vazba</string>
     <string id="ScreenInputText">změna dotykem</string>
+    <string id="TeamAColorText">"TÝM A Barva"</string>
+    <string id="TeamBColorText">"TÝM B Barva"</string>
 
     <string id="YesString">Ano</string>
     <string id="NoString">Ne</string>
@@ -72,5 +74,15 @@
     <string id="ConfirmString">Uložit</string>
     <string id="CancelString">Zrušit</string>
     <string id="EndMatchConfirmLine1">Ukončit zápas</string>
-    <string id="EndMatchConfirmLine2">a uložit?</string>    
+    <string id="EndMatchConfirmLine2">a uložit?</string>
+
+    <string id="RedColor">Červená</string>
+    <string id="BlueColor">Modrá</string>
+    <string id="YellowColor">Žlutá</string>
+    <string id="WhiteColor">Bílá</string>
+    <string id="OrangeColor">Oranžová</string>
+    <string id="GreenColor">Zelená</string>
+    <string id="PinkColor">Růžová</string>
+    <string id="DefaultColor">Výchozí</string>
+
 </resources>

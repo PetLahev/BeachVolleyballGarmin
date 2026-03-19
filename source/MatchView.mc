@@ -120,7 +120,7 @@ class MatchView extends WatchUi.View {
         if (_ctrl.teamColorA != -1) {
             dc.setColor(_ctrl.teamColorA, COLOR_BG);
             dc.fillRoundedRectangle(cx - 90, y+5, 74, 80, 4);
-            var textColorA = (_ctrl.teamColorA == 0xFFFFFF) ? 0x000000 : 0xFFFFFF;
+            var textColorA = (_ctrl.teamColorA == 0xFFFFFF || _ctrl.teamColorA == 0xFFFF00) ? 0x000000 : 0xFFFFFF;
             // Set text foreground=white, background=team color
             dc.setColor(textColorA, _ctrl.teamColorA);
         } else {
@@ -140,7 +140,7 @@ class MatchView extends WatchUi.View {
         if (_ctrl.teamColorB != -1) {
             dc.setColor(_ctrl.teamColorB, COLOR_BG);
             dc.fillRoundedRectangle(cx + 16, y + 5, 74, 80, 4);
-            var textColorB = (_ctrl.teamColorB == 0xFFFFFF) ? 0x000000 : 0xFFFFFF;
+            var textColorB = (_ctrl.teamColorB == 0xFFFFFF || _ctrl.teamColorB == 0xFFFF00) ? 0x000000 : 0xFFFFFF;
             // Use rectangle color as BOTH fg background so text bg fills rectangle
             dc.setColor(textColorB, _ctrl.teamColorB);
         }

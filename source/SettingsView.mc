@@ -131,8 +131,8 @@ class SettingsView extends WatchUi.View {
             [WatchUi.loadResource(Rez.Strings.ChangeSidePerSet) as String,  cfg.changeSideEachSet ? WatchUi.loadResource(Rez.Strings.YesString) as String : WatchUi.loadResource(Rez.Strings.NoString)],
             [WatchUi.loadResource(Rez.Strings.GpsTracking) as String, cfg.gpsEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],
             [WatchUi.loadResource(Rez.Strings.VibrationSetting) as String,  cfg.vibrationEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],            
-            ["Team A Color", _colorName(cfg.teamColorA)],
-            ["Team B Color", _colorName(cfg.teamColorB)],
+            [WatchUi.loadResource(Rez.Strings.TeamAColorText) as String, _colorName(cfg.teamColorA)],
+            [WatchUi.loadResource(Rez.Strings.TeamBColorText) as String, _colorName(cfg.teamColorB)],
             [WatchUi.loadResource(Rez.Strings.Quit) as String, ""]
         ] as Array;
     }
@@ -169,14 +169,14 @@ class SettingsView extends WatchUi.View {
 
     private function _colorName(color as Number) as String {
         switch (color) {
-            case 0xFF0000: return "Red";
-            case 0x0000FF: return "Blue";
-            case 0xFFFF00: return "Yellow";
-            case 0xFFFFFF: return "White";
-            case 0xFF6600: return "Orange";
-            case 0x00FF00: return "Green";
-            case 0xFF69B4: return "Pink";
-            default:       return "Default";
+            case 0xFF0000: return WatchUi.loadResource(Rez.Strings.RedColor) as String;
+            case 0x0000FF: return WatchUi.loadResource(Rez.Strings.BlueColor) as String;
+            case 0xFFFF00: return WatchUi.loadResource(Rez.Strings.YellowColor) as String;
+            case 0xFFFFFF: return WatchUi.loadResource(Rez.Strings.WhiteColor) as String;
+            case 0xFF6600: return WatchUi.loadResource(Rez.Strings.OrangeColor) as String;
+            case 0x00FF00: return WatchUi.loadResource(Rez.Strings.GreenColor) as String;
+            case 0xFF69B4: return WatchUi.loadResource(Rez.Strings.PinkColor) as String;
+            default:       return WatchUi.loadResource(Rez.Strings.DefaultColor) as String;
         }
     }
 }

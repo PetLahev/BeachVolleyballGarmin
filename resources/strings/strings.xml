@@ -50,6 +50,8 @@
     <string id="TouchString">Touch: </string>
     <string id="HapticFeedback">haptic feedback</string>
     <string id="ScreenInputText">screen input</string>
+    <string id="TeamAColorText">"Team A Color"</string>
+    <string id="TeamBColorText">"Team B Color"</string>
 
     <string id="YesString">Yes</string>
     <string id="NoString">No</string>
@@ -72,5 +74,15 @@
     <string id="ConfirmString">Confirm</string>
     <string id="CancelString">Cancel</string>
     <string id="EndMatchConfirmLine1">Do you want to</string>
-    <string id="EndMatchConfirmLine2">exit and save?</string>    
+    <string id="EndMatchConfirmLine2">exit and save?</string>
+    
+    <string id="RedColor">Red</string>
+    <string id="BlueColor">Blue</string>
+    <string id="YellowColor">Yellow</string>
+    <string id="WhiteColor">White</string>
+    <string id="OrangeColor">Orange</string>
+    <string id="GreenColor">Orange</string>
+    <string id="PinkColor">Pink</string>
+    <string id="DefaultColor">Default</string>
+    
 </strings>
