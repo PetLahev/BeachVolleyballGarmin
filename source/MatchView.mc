@@ -143,7 +143,10 @@ class MatchView extends WatchUi.View {
             var textColorB = (_ctrl.teamColorB == 0xFFFFFF || _ctrl.teamColorB == 0xFFFF00) ? 0x000000 : 0xFFFFFF;
             // Use rectangle color as BOTH fg background so text bg fills rectangle
             dc.setColor(textColorB, _ctrl.teamColorB);
+        } else {
+            dc.setColor(COLOR_RED, COLOR_BG);
         }
+
         // Draw an invisible spacer character to force wider text box
         // Use fixed-width approach — pad single digits with space
         var paddedB = (pB.length() == 1) ? " " + pB + " " : pB;
