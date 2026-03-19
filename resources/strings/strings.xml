@@ -87,4 +87,11 @@
     <string id="PinkColor">Pink</string>
     <string id="DefaultColor">Default</string>
     
+    <string id="PresetBeach">"Beach Standard</string>
+    <string id="PresetFree">Free play</string>
+    <string id="PresetCustom">Custom</string>
+    <string id="Preset3To15">5 sets 15pts</string>
+    <string id="Preset2To15_11">3 sets 15/11pts</string>
+    <string id="Preset1To21">1 set 21pts</string>
+
 </strings>

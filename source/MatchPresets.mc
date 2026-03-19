@@ -2,13 +2,14 @@
 // Predefined match configurations
 import Toybox.Lang;
 import Toybox.System;
-
+import Toybox.WatchUi;
 
 const PRESET_CUSTOM = 0;
 const PRESET_BEACH  = 1;
 const PRESET_3_15 = 2;
 const PRESET_2_15 = 3;
 const PRESET_1_21 = 4;
+const PRESET_FREE = 5;
 
 class MatchPresets {
 
@@ -50,21 +51,31 @@ class MatchPresets {
                 config.changeSideEveryTiebreak = 0;
                 config.changeSideEachSet       = true;
                 break;
+            case PRESET_FREE:
+                config.maxSets                 = 1;
+                config.pointsToWin             = 99;
+                config.lastSetPoints           = 99;
+                config.mustWinByTwo            = true;
+                config.changeSideEvery         = 0;
+                config.changeSideEveryTiebreak = 0;
+                config.changeSideEachSet       = false;
+                break;
             // PRESET_CUSTOM — do nothing, keep whatever user set
         }
     }
 
     static function presetName(preset as Number) as String {
         switch (preset) {
-            case PRESET_BEACH:  return "Beach Standard";
-            case PRESET_3_15:   return "5 sets 15pts";
-            case PRESET_2_15:   return "3 sets 15/11pts";
-            case PRESET_1_21:   return "1 set 21pts";
-            default:            return "Custom";
+            case PRESET_BEACH:  return WatchUi.loadResource(Rez.Strings.PresetBeach) as String;
+            case PRESET_3_15:   return WatchUi.loadResource(Rez.Strings.Preset3To15) as String;
+            case PRESET_2_15:   return WatchUi.loadResource(Rez.Strings.Preset2To15_11) as String;
+            case PRESET_1_21:   return WatchUi.loadResource(Rez.Strings.Preset1To21) as String;
+            case PRESET_FREE:   return WatchUi.loadResource(Rez.Strings.PresetFree) as String;
+            default:            return WatchUi.loadResource(Rez.Strings.PresetCustom) as String;
         }
     }
 
     static function presetCount() as Number {
-        return 5; // ADJUST when changed!
+        return 6; // ADJUST when changed!
     }
 }
