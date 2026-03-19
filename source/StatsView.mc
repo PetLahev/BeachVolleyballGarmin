@@ -35,8 +35,8 @@ class StatsView extends WatchUi.View {
 
         switch (_page) {
             case 0: _drawScorePage(dc, w, h, cx);    break;
-            case 1: _sensorHelper.drawCaloriesPage(dc, w, h, cx, _ctrl.calories); break;
-            case 2: _sensorHelper.drawDistancePage(dc, w, h, cx, _ctrl.distanceM); break;
+            case 1: _sensorHelper.drawDistancePage(dc, w, h, cx, _ctrl.distanceM); break;            
+            case 2: _sensorHelper.drawCaloriesPage(dc, w, h, cx, _ctrl.calories); break;
             case 3: _sensorHelper.drawHRPage(dc, w, h, cx, _ctrl.heartRate); break;
         }
 
