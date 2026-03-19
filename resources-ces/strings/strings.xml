@@ -50,8 +50,8 @@
     <string id="TouchString">Touch: </string>
     <string id="HapticFeedback">zpětná vazba</string>
     <string id="ScreenInputText">změna dotykem</string>
-    <string id="TeamAColorText">"TÝM A Barva"</string>
-    <string id="TeamBColorText">"TÝM B Barva"</string>
+    <string id="TeamAColorText">TÝM A Barva</string>
+    <string id="TeamBColorText">TÝM B Barva</string>
 
     <string id="YesString">Ano</string>
     <string id="NoString">Ne</string>

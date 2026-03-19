@@ -50,8 +50,8 @@
     <string id="TouchString">Touch: </string>
     <string id="HapticFeedback">haptic feedback</string>
     <string id="ScreenInputText">screen input</string>
-    <string id="TeamAColorText">"Team A Color"</string>
-    <string id="TeamBColorText">"Team B Color"</string>
+    <string id="TeamAColorText">Team A Color</string>
+    <string id="TeamBColorText">Team B Color</string>
 
     <string id="YesString">Yes</string>
     <string id="NoString">No</string>

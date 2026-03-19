@@ -128,8 +128,7 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
             WatchUi.pushView(confirmView, confirmDelegate, WatchUi.SLIDE_UP);
         } else if (id == :new_match) {
             // Pop match view AND menu → back to settings
-            WatchUi.popView(WatchUi.SLIDE_DOWN);
-            WatchUi.popView(WatchUi.SLIDE_DOWN);
+            WatchUi.popView(WatchUi.SLIDE_DOWN);            
         }
     }
 
