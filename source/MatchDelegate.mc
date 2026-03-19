@@ -65,7 +65,15 @@ class MatchDelegate extends WatchUi.BehaviorDelegate {
     }
 
     // BACK → undo last point (short press)
-    function onBack() as Boolean {       
+    function onBack() as Boolean {
+        if (_ctrl.setJustEnded) {
+            // Cancel the set end — undo the winning point
+            _ctrl.setJustEnded = false;
+            _ctrl.setJustEndedWinner = 0;
+            _ctrl.undoLastPoint();
+            WatchUi.requestUpdate();
+            return true;
+        }
         _ctrl.undoLastPoint();
         return true;
     }

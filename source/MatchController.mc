@@ -251,7 +251,7 @@ class MatchController {
         matchFinished = false;
         _updateTimer.stop();
     }
-    
+
     // ══════════════════════════════════════════════════════════════════════
     // SCORING
     // ══════════════════════════════════════════════════════════════════════
@@ -350,26 +350,21 @@ class MatchController {
 
         if (!aWon && !bWon) { return; }
 
+        // Just flag it — don't record or increment yet
+        // this will allow UNDO et the end of set/match
         var winner = aWon ? 1 : 2;
-        _recordSetEnd(winner);
-
-        if (winner == 1) { setsWonA++; } else { setsWonB++; }
-
-        var setsNeeded = (config.maxSets / 2) + 1;
-        if (setsWonA >= setsNeeded || setsWonB >= setsNeeded) {
-            setJustEnded = true;
-            setJustEndedWinner = winner;
-            matchWinner = setsWonA >= setsNeeded ? 1 : 2;
-        } else {
-            setJustEnded = true;
-            setJustEndedWinner = winner;
-            matchWinner = 0;
-        }
+        setJustEnded = true;
+        setJustEndedWinner = winner;
+        matchWinner = 0;// will be calculated in confirmSetEnd
     }
 
     function confirmSetEnd() as Void {
         if (!setJustEnded) { return; }
         setJustEnded = false;
+
+        // record the set and increment wins here so user can undo the last point
+        _recordSetEnd(setJustEndedWinner);
+        if (setJustEndedWinner == 1) { setsWonA++; } else { setsWonB++; }
 
         var setsNeeded = (config.maxSets / 2) + 1;
         _vibrateFullOneSecond();
