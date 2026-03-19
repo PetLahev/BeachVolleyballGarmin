@@ -8,6 +8,7 @@ const PRESET_CUSTOM = 0;
 const PRESET_BEACH  = 1;
 const PRESET_3_15 = 2;
 const PRESET_2_15 = 3;
+const PRESET_1_21 = 4;
 
 class MatchPresets {
 
@@ -40,6 +41,15 @@ class MatchPresets {
                 config.changeSideEveryTiebreak = 0;
                 config.changeSideEachSet       = true;
                 break;
+            case PRESET_1_21:
+                config.maxSets                 = 1;
+                config.pointsToWin             = 21;
+                config.lastSetPoints           = 21;
+                config.mustWinByTwo            = true;
+                config.changeSideEvery         = 0;
+                config.changeSideEveryTiebreak = 0;
+                config.changeSideEachSet       = true;
+                break;
             // PRESET_CUSTOM — do nothing, keep whatever user set
         }
     }
@@ -49,11 +59,12 @@ class MatchPresets {
             case PRESET_BEACH:  return "Beach Standard";
             case PRESET_3_15:   return "5 sets 15pts";
             case PRESET_2_15:   return "3 sets 15/11pts";
+            case PRESET_1_21:   return "1 set 21pts";
             default:            return "Custom";
         }
     }
 
     static function presetCount() as Number {
-        return 4; // ADJUST when changed!
+        return 5; // ADJUST when changed!
     }
 }
