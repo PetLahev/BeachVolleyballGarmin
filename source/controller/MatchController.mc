@@ -613,6 +613,7 @@ class MatchController {
 
     function saveSession() as Void {
         // Called on app exit; ensure session is saved even if match wasn't finished
+        stopSensors(); // stops _updateTimer, HR, and GPS before touching session fields
         if (_session != null) {
             _session.stop();
             _session.save();
