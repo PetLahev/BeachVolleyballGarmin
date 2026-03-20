@@ -180,7 +180,7 @@ class MatchView extends WatchUi.View {
 
     // ── Heart rate ────────────────────────────────────────────────
     private function _drawHeartRate(dc as Graphics.Dc, cx as Number, h as Number) as Void {
-        var hrStr = (_ctrl.heartRate > 0) ? _ctrl.heartRate.toString() + " bpm" : "-- bpm";
+        var hrStr = (_ctrl.sensors.heartRate > 0) ? _ctrl.sensors.heartRate.toString() + " bpm" : "-- bpm";
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx + 10, h - 46, Graphics.FONT_TINY, hrStr, Graphics.TEXT_JUSTIFY_CENTER);
         var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
