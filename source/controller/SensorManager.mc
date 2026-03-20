@@ -64,9 +64,16 @@ class SensorManager {
         }
         if (lastPosition != null) {
             var d = _calcDistanceM(lastPosition, info.position);
-            distanceM += d;
+            if (d > 2.0f) {
+                // Only move reference point when we actually moved
+                distanceM += d;
+                lastPosition = info.position;
+            }
+            // If d <= 2.0f, keep lastPosition fixed — don't update it!
+            // This prevents drift accumulation
+        } else {
+            lastPosition = info.position;
         }
-        lastPosition = info.position;
     }
 
     // Simple Haversine distance (metres)
