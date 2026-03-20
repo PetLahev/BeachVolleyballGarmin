@@ -1,7 +1,7 @@
 project.manifest = manifest.xml
 
 # Source files
-base.sourcePath = source
+base.sourcePath = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui
 base.resourcePath = resources;resources-ces
 
 # Device-specific overrides (if needed)
