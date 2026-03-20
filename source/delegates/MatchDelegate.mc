@@ -134,13 +134,14 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
                 WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine1) as String,
                 WatchUi.loadResource(Rez.Strings.EndMatchConfirmLine2) as String
             );
-            WatchUi.pushView(confirmView, new EndMatchConfirmDelegate(_ctrl), WatchUi.SLIDE_UP);
+            WatchUi.pushView(confirmView, new MatchConfirmDelegate(_ctrl, true), WatchUi.SLIDE_UP);
         } else if (id == :new_match) {
+            WatchUi.popView(WatchUi.SLIDE_DOWN); // close menu
             var confirmView = new ConfirmCancelView(
                 WatchUi.loadResource(Rez.Strings.NewMatchConfirmLine1) as String,
                 WatchUi.loadResource(Rez.Strings.NewMatchConfirmLine2) as String
             );
-            WatchUi.pushView(confirmView, new NewMatchConfirmDelegate(_ctrl), WatchUi.SLIDE_UP);
+            WatchUi.pushView(confirmView, new MatchConfirmDelegate(_ctrl, false), WatchUi.SLIDE_UP);
         }
     }
 
@@ -149,52 +150,26 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
     }
 }
 
-// ── End match: save session and return to settings ─────────────────────────
-class EndMatchConfirmDelegate extends WatchUi.BehaviorDelegate {
+// ── Confirm/cancel delegate for end-match and new-match dialogs ────────────
+// save=true  → save session and return to settings
+// save=false → discard session and return to settings
+class MatchConfirmDelegate extends WatchUi.BehaviorDelegate {
 
     private var _ctrl as MatchController;
+    private var _save as Boolean;
 
-    function initialize(ctrl as MatchController) {
+    function initialize(ctrl as MatchController, save as Boolean) {
         BehaviorDelegate.initialize();
         _ctrl = ctrl;
+        _save = save;
     }
 
     // SELECT → Confirm
     function onSelect() as Boolean {
-        _ctrl.saveSession();
+        if (_save) { _ctrl.saveSession(); }
+        else       { _ctrl.discardSession(); }
         WatchUi.popView(WatchUi.SLIDE_DOWN); // pop ConfirmCancelView → MatchView
         WatchUi.popView(WatchUi.SLIDE_DOWN); // pop MatchView → original SettingsView
-        return true;
-    }
-
-    // DOWN / BACK → Cancel
-    function onNextPage() as Boolean {
-        WatchUi.popView(WatchUi.SLIDE_DOWN);
-        return true;
-    }
-
-    function onBack() as Boolean {
-        WatchUi.popView(WatchUi.SLIDE_DOWN);
-        return true;
-    }
-}
-
-// ── New match: discard current session and return to settings ──────────────
-class NewMatchConfirmDelegate extends WatchUi.BehaviorDelegate {
-
-    private var _ctrl as MatchController;
-
-    function initialize(ctrl as MatchController) {
-        BehaviorDelegate.initialize();
-        _ctrl = ctrl;
-    }
-
-    // SELECT → Confirm
-    function onSelect() as Boolean {
-        _ctrl.discardSession();
-        var settingsView     = new SettingsView(_ctrl);
-        var settingsDelegate = new SettingsDelegate(settingsView, _ctrl);
-        WatchUi.switchToView(settingsView, settingsDelegate, WatchUi.SLIDE_DOWN);
         return true;
     }
 
