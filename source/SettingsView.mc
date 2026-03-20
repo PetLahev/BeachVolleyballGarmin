@@ -33,16 +33,10 @@ class SettingsView extends WatchUi.View {
     private var _currentPreset as Number = PRESET_BEACH; // default to beach
 
     // Layout constants
-    private const ITEM_H        = 38;  // height per item (2 rows)
-    private const ITEM_MARGIN   = 4;   // gap between items
-    private const START_Y       = 10;  // first item Y
-    private const LINE_W        = 4;   // active indicator line width
-    private const COLOR_AMBER   = 0xFFBB00;
-    private const COLOR_WHITE   = 0xFFFFFF;
-    private const COLOR_GRAY    = 0xAAAAAA;
-    private const COLOR_GREEN   = 0x00FF00;
-    private const COLOR_RED     = 0xFF4444;
-    private const COLOR_BG      = 0x000000;
+    private const ITEM_H      = 38;  // height per item (2 rows)
+    private const ITEM_MARGIN = 4;   // gap between items
+    private const START_Y     = 10;  // first item Y
+    private const LINE_W      = 4;   // active indicator line width
 
     function initialize(ctrl as MatchController) {
         View.initialize();
@@ -56,7 +50,7 @@ class SettingsView extends WatchUi.View {
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
-        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.setColor(AppColors.COLOR_BG, AppColors.COLOR_BG);
         dc.clear();
 
         var w  = dc.getWidth();
@@ -73,39 +67,39 @@ class SettingsView extends WatchUi.View {
         var valueY = 114;  // label + ~28px gap
 
         // Amber vertical line
-        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.fillRectangle(lineX, labelY, LINE_W, 62);
 
         // Label
-        var labelColor = COLOR_WHITE;
+        var labelColor = AppColors.COLOR_WHITE;
         if (_selectedItem == SETTING_START) {
-            labelColor = COLOR_GREEN;
-            dc.setColor(labelColor, COLOR_BG);
+            labelColor = AppColors.COLOR_GREEN;
+            dc.setColor(labelColor, AppColors.COLOR_BG);
             dc.drawText(textX, 100, Graphics.FONT_SMALL, item[0], Graphics.TEXT_JUSTIFY_LEFT);
         }
         else if (_selectedItem == SETTING_QUIT) {
-             labelColor = COLOR_RED;
-             dc.setColor(labelColor, COLOR_BG);
+             labelColor = AppColors.COLOR_RED;
+             dc.setColor(labelColor, AppColors.COLOR_BG);
              dc.drawText(textX, 100, Graphics.FONT_SMALL, item[0], Graphics.TEXT_JUSTIFY_LEFT);
         }
         else {
-            dc.setColor(labelColor, COLOR_BG);
+            dc.setColor(labelColor, AppColors.COLOR_BG);
             dc.drawText(textX, labelY, Graphics.FONT_TINY, item[0], Graphics.TEXT_JUSTIFY_LEFT);
         }
 
         // Value
-        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(textX, valueY, Graphics.FONT_SMALL, item[1], Graphics.TEXT_JUSTIFY_LEFT);
 
         // ── Peek of next item at bottom ────────────────────────────────
         if (_selectedItem < SETTING_COUNT - 1) {
             var nextItem = items[_selectedItem + 1];
-            dc.setColor(0xAAAAAA, COLOR_BG);
+            dc.setColor(AppColors.COLOR_GRAY_LIGHT, AppColors.COLOR_BG);
             dc.drawLine(textX, 168, w - 20, 168);
-            dc.setColor(0xCCCCCC, COLOR_BG);
+            dc.setColor(AppColors.COLOR_GRAY_PEEK, AppColors.COLOR_BG);
             dc.drawText(textX, 172, Graphics.FONT_TINY, nextItem[0], Graphics.TEXT_JUSTIFY_LEFT);
             if (nextItem[1].length() > 0) {
-                dc.setColor(0x888888, COLOR_BG);
+                dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
                 dc.drawText(textX, 190, Graphics.FONT_XTINY, nextItem[1], Graphics.TEXT_JUSTIFY_LEFT);
             }
         }
@@ -115,7 +109,7 @@ class SettingsView extends WatchUi.View {
     }
 
     // Returns array of [label, value] pairs for each setting
-    private function _buildItems(cfg as MatchConfig) as Array {      
+    private function _buildItems(cfg as MatchConfig) as Array {
         return [
             [WatchUi.loadResource(Rez.Strings.PresetString) as String, MatchPresets.presetName(_currentPreset)],
             [WatchUi.loadResource(Rez.Strings.StartMatch) as String, ""],
@@ -132,7 +126,7 @@ class SettingsView extends WatchUi.View {
             [WatchUi.loadResource(Rez.Strings.TiebreakSideChangeAtPoints) as String, cfg.changeSideEveryTiebreak.toString() + WatchUi.loadResource(Rez.Strings.PointsString) as String],
             [WatchUi.loadResource(Rez.Strings.ChangeSidePerSet) as String,  cfg.changeSideEachSet ? WatchUi.loadResource(Rez.Strings.YesString) as String : WatchUi.loadResource(Rez.Strings.NoString)],
             [WatchUi.loadResource(Rez.Strings.GpsTracking) as String, cfg.gpsEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],
-            [WatchUi.loadResource(Rez.Strings.VibrationSetting) as String,  cfg.vibrationEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],            
+            [WatchUi.loadResource(Rez.Strings.VibrationSetting) as String,  cfg.vibrationEnabled ? WatchUi.loadResource(Rez.Strings.OnString) as String : WatchUi.loadResource(Rez.Strings.OffString) as String],
             [WatchUi.loadResource(Rez.Strings.Quit) as String, ""]
         ] as Array;
     }
@@ -143,10 +137,10 @@ class SettingsView extends WatchUi.View {
         var startX = cx - (total * dotSpacing) / 2;
         for (var i = 0; i < total; i++) {
             if (i == _selectedItem) {
-                dc.setColor(COLOR_AMBER, COLOR_BG);
+                dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
                 dc.fillCircle(startX + i * dotSpacing, y, 3);
             } else {
-                dc.setColor(0x444444, COLOR_BG);
+                dc.setColor(AppColors.COLOR_DOT_IDLE, AppColors.COLOR_BG);
                 dc.fillCircle(startX + i * dotSpacing, y, 2);
             }
         }
@@ -169,14 +163,14 @@ class SettingsView extends WatchUi.View {
 
     private function _colorName(color as Number) as String {
         switch (color) {
-            case 0xFF0000: return WatchUi.loadResource(Rez.Strings.RedColor) as String;
-            case 0x0000FF: return WatchUi.loadResource(Rez.Strings.BlueColor) as String;
-            case 0xFFFF00: return WatchUi.loadResource(Rez.Strings.YellowColor) as String;
-            case 0xFFFFFF: return WatchUi.loadResource(Rez.Strings.WhiteColor) as String;
-            case 0xFF6600: return WatchUi.loadResource(Rez.Strings.OrangeColor) as String;
-            case 0x00FF00: return WatchUi.loadResource(Rez.Strings.GreenColor) as String;
-            case 0xFF69B4: return WatchUi.loadResource(Rez.Strings.PinkColor) as String;
-            default:       return WatchUi.loadResource(Rez.Strings.DefaultColor) as String;
+            case AppColors.TEAM_COLOR_RED:    return WatchUi.loadResource(Rez.Strings.RedColor) as String;
+            case AppColors.TEAM_COLOR_BLUE:   return WatchUi.loadResource(Rez.Strings.BlueColor) as String;
+            case AppColors.TEAM_COLOR_YELLOW: return WatchUi.loadResource(Rez.Strings.YellowColor) as String;
+            case AppColors.TEAM_COLOR_WHITE:  return WatchUi.loadResource(Rez.Strings.WhiteColor) as String;            
+            case AppColors.TEAM_COLOR_GREEN:  return WatchUi.loadResource(Rez.Strings.GreenColor) as String;
+            case AppColors.TEAM_COLOR_PINK:   return WatchUi.loadResource(Rez.Strings.PinkColor) as String;
+            case AppColors.TEAM_COLOR_PURPLE: return WatchUi.loadResource(Rez.Strings.PurpleColor) as String;
+            default:                          return WatchUi.loadResource(Rez.Strings.DefaultColor) as String;
         }
     }
 }
@@ -220,7 +214,7 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
                 break;
             case SETTING_START:
                 _startMatch();
-                return true;                
+                return true;
             case SETTING_MAX_SETS:
                 cfg.maxSets = _cycle(cfg.maxSets, [1, 3, 5]);
                 break;
@@ -301,13 +295,21 @@ class SettingsDelegate extends WatchUi.BehaviorDelegate {
     }
 
     private function _cycleColor(current as Number) as Number {
-        var colors = [-1, 0xFF0000, 0x0000FF, 0xFFFF00, 
-                    0xFFFFFF, 0xFF6600, 0x00FF00, 0xFF69B4];
+        var colors = [
+            AppColors.TEAM_COLOR_NONE,
+            AppColors.TEAM_COLOR_RED,
+            AppColors.TEAM_COLOR_BLUE,
+            AppColors.TEAM_COLOR_YELLOW,
+            AppColors.TEAM_COLOR_WHITE,            
+            AppColors.TEAM_COLOR_GREEN,
+            AppColors.TEAM_COLOR_PINK,
+            AppColors.TEAM_COLOR_PURPLE
+        ];
         for (var i = 0; i < colors.size(); i++) {
             if (colors[i] == current) {
                 return colors[(i + 1) % colors.size()];
             }
         }
-        return -1;
+        return AppColors.TEAM_COLOR_NONE;
     }
 }

@@ -10,13 +10,6 @@ class SummaryView extends WatchUi.View {
     private var _page as Number = 0;
     private const TOTAL_PAGES = 4;
 
-    private const COLOR_BG     = 0x000000;
-    private const COLOR_AMBER  = 0xFFBB00;
-    private const COLOR_WHITE  = 0xFFFFFF;
-    private const COLOR_GRAY   = 0xAAAAAA;
-    private const COLOR_GREEN  = 0x00FF00;
-    private const COLOR_RED    = 0xFF0000;
-
     function initialize(ctrl as MatchController) {
         View.initialize();
         _ctrl = ctrl;
@@ -25,7 +18,7 @@ class SummaryView extends WatchUi.View {
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
-        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.setColor(AppColors.COLOR_BG, AppColors.COLOR_BG);
         dc.clear();
 
         var w  = dc.getWidth();
@@ -34,7 +27,7 @@ class SummaryView extends WatchUi.View {
 
         switch (_page) {
             case 0: _drawPage1(dc, w, h, cx);    break;
-            case 1: _sensorHelper.drawDistancePage(dc, w, h, cx, _ctrl.distanceM); break;            
+            case 1: _sensorHelper.drawDistancePage(dc, w, h, cx, _ctrl.distanceM); break;
             case 2: _sensorHelper.drawCaloriesPage(dc, w, h, cx, _ctrl.calories); break;
             case 3: _sensorHelper.drawHRPage(dc, w, h, cx, _ctrl.heartRate); break;
         }
@@ -48,13 +41,13 @@ class SummaryView extends WatchUi.View {
                                  h as Number, cx as Number) as Void {
         // ── TOP: Match result (big sets score) ─────────────────────
         var resultY = 10;
-        dc.setColor(COLOR_GREEN, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GREEN, AppColors.COLOR_BG);
         dc.drawText(cx - 20, resultY, Graphics.FONT_NUMBER_HOT,
             _ctrl.setsWonA.toString(), Graphics.TEXT_JUSTIFY_RIGHT);
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY_LIGHT, AppColors.COLOR_BG);
         dc.drawText(cx, resultY + 25, Graphics.FONT_LARGE,
             ":", Graphics.TEXT_JUSTIFY_CENTER);
-        dc.setColor(COLOR_RED, COLOR_BG);
+        dc.setColor(AppColors.COLOR_RED, AppColors.COLOR_BG);
         dc.drawText(cx + 20, resultY, Graphics.FONT_NUMBER_HOT,
             _ctrl.setsWonB.toString(), Graphics.TEXT_JUSTIFY_LEFT);
 
@@ -72,7 +65,7 @@ class SummaryView extends WatchUi.View {
         for (var i = 0; i < setsCount; i++) {
             var s = _ctrl.setHistory[i] as SetStats;
             var dur = MatchController.formatMs(s.durationMs);
-            dc.setColor(s.winner == 1 ? COLOR_GREEN : COLOR_RED, COLOR_BG);
+            dc.setColor(s.winner == 1 ? AppColors.COLOR_GREEN : AppColors.COLOR_RED, AppColors.COLOR_BG);
             dc.drawText(cx, setsStartY + i * rowH, Graphics.FONT_XTINY,
                 "Set " + (i+1) + ": " + s.pointsTeamA + "-" + s.pointsTeamB +
                 " (" + dur + ")",
@@ -80,15 +73,15 @@ class SummaryView extends WatchUi.View {
         }
 
         // ── BOTTOM: Total match time ────────────────────────────────
-        dc.setColor(0x333333, COLOR_BG);
+        dc.setColor(AppColors.COLOR_DIVIDER, AppColors.COLOR_BG);
         dc.drawLine(20, h - 60, w - 20, h - 60);
-        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, h - 54, Graphics.FONT_TINY,
             WatchUi.loadResource(Rez.Strings.MatchTimeLabel) as String +
             ": " + MatchController.formatMs(_ctrl.elapsedMatchMs()),
             Graphics.TEXT_JUSTIFY_CENTER);
     }
-   
+
     function nextPage() as Void {
         _page = (_page + 1) % TOTAL_PAGES;
         WatchUi.requestUpdate();

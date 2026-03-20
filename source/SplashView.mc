@@ -9,11 +9,6 @@ class SplashView extends WatchUi.View {
     private var _timer as Timer.Timer;
     private var _ctrl  as MatchController;
 
-    private const COLOR_BG    = 0x000000;
-    private const COLOR_AMBER = 0xFFBB00;
-    private const COLOR_WHITE = 0xFFFFFF;
-    private const COLOR_GRAY  = 0x888888;
-
     function initialize(ctrl as MatchController) {
         View.initialize();
         _ctrl  = ctrl;
@@ -39,7 +34,7 @@ class SplashView extends WatchUi.View {
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
-        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.setColor(AppColors.COLOR_BG, AppColors.COLOR_BG);
         dc.clear();
 
         var w  = dc.getWidth();
@@ -55,25 +50,25 @@ class SplashView extends WatchUi.View {
         }
 
         // ── App name ───────────────────────────────────────────────
-        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, cy - 30, Graphics.FONT_MEDIUM,
             WatchUi.loadResource(Rez.Strings.AppName) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Tagline ────────────────────────────────────────────────
-        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx, cy + 9, Graphics.FONT_TINY,
             "Beach Volleyball Tracker",
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Version ────────────────────────────────────────────────
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx, cy + 46, Graphics.FONT_XTINY,
             "v" + (WatchUi.loadResource(Rez.Strings.AppVersion) as String),
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Author ─────────────────────────────────────────────────
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx, h - 45, Graphics.FONT_XTINY,
             WatchUi.loadResource(Rez.Strings.AppAuthor) as String,
             Graphics.TEXT_JUSTIFY_CENTER);

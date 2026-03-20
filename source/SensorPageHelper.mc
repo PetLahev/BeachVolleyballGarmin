@@ -6,12 +6,6 @@ import Toybox.Lang;
 
 class SensorPageHelper {
 
-    private const COLOR_BG    = 0x000000;
-    private const COLOR_GRAY  = 0x888888;
-    private const COLOR_AMBER = 0xFFBB00;
-    private const COLOR_RED   = 0xFF0000;
-    private const COLOR_BLUE  = 0x3399FF;
-
     // ── Calories page ──────────────────────────────────────────────
     function drawCaloriesPage(dc as Graphics.Dc, w as Number,
                                h as Number, cx as Number,
@@ -20,7 +14,7 @@ class SensorPageHelper {
             "CALORIES",
             calories.toString(),
             "kcal",
-            COLOR_AMBER,
+            AppColors.COLOR_AMBER,
             Rez.Drawables.CaloriesIcon);
     }
 
@@ -36,7 +30,7 @@ class SensorPageHelper {
             "DISTANCE",
             distStr,
             unit,
-            COLOR_BLUE,
+            AppColors.COLOR_BLUE,
             Rez.Drawables.DistanceIcon);
     }
 
@@ -49,7 +43,7 @@ class SensorPageHelper {
             "HEART RATE",
             hrStr,
             "bpm",
-            COLOR_RED,
+            AppColors.COLOR_RED,
             Rez.Drawables.HeartIcon);
     }
 
@@ -68,17 +62,17 @@ class SensorPageHelper {
         }
 
         // Label above
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx, cy - 58, Graphics.FONT_TINY,
             label, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Big number centered
-        dc.setColor(color, COLOR_BG);
+        dc.setColor(color, AppColors.COLOR_BG);
         dc.drawText(cx, cy - 30, Graphics.FONT_NUMBER_HOT,
             value, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Unit below
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx, cy + 52, Graphics.FONT_SMALL,
             unit, Graphics.TEXT_JUSTIFY_CENTER);
     }
@@ -90,10 +84,10 @@ class SensorPageHelper {
         var startX  = cx - (totalPages * spacing) / 2;
         for (var i = 0; i < totalPages; i++) {
             if (i == currentPage) {
-                dc.setColor(COLOR_AMBER, COLOR_BG);
+                dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
                 dc.fillCircle(startX + i * spacing, y, 4);
             } else {
-                dc.setColor(0x444444, COLOR_BG);
+                dc.setColor(AppColors.COLOR_DOT_IDLE, AppColors.COLOR_BG);
                 dc.fillCircle(startX + i * spacing, y, 2);
             }
         }

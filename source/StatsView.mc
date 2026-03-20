@@ -9,13 +9,6 @@ class StatsView extends WatchUi.View {
     private var _sensorHelper as SensorPageHelper = new SensorPageHelper();
     private var _page  as Number = 0;
 
-    private const COLOR_BG    = 0x000000;
-    private const COLOR_AMBER = 0xFFBB00;
-    private const COLOR_WHITE = 0xFFFFFF;
-    private const COLOR_GRAY  = 0x888888;
-    private const COLOR_GREEN = 0x00FF00;
-    private const COLOR_RED   = 0xFF0000;
-    private const COLOR_BLUE  = 0x3399FF;
     private const TOTAL_PAGES = 4;
 
     function initialize(ctrl as MatchController) {
@@ -26,7 +19,7 @@ class StatsView extends WatchUi.View {
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
-        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.setColor(AppColors.COLOR_BG, AppColors.COLOR_BG);
         dc.clear();
 
         var w  = dc.getWidth();
@@ -35,7 +28,7 @@ class StatsView extends WatchUi.View {
 
         switch (_page) {
             case 0: _drawScorePage(dc, w, h, cx);    break;
-            case 1: _sensorHelper.drawDistancePage(dc, w, h, cx, _ctrl.distanceM); break;            
+            case 1: _sensorHelper.drawDistancePage(dc, w, h, cx, _ctrl.distanceM); break;
             case 2: _sensorHelper.drawCaloriesPage(dc, w, h, cx, _ctrl.calories); break;
             case 3: _sensorHelper.drawHRPage(dc, w, h, cx, _ctrl.heartRate); break;
         }
@@ -49,13 +42,13 @@ class StatsView extends WatchUi.View {
         var y = 14;
 
         // Title
-        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, y, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.LiveStats) as String, Graphics.TEXT_JUSTIFY_CENTER);
         dc.drawLine(20, y + 20, w - 20, y + 20);
         y += 26;
 
         // Current set score
-        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx, y, Graphics.FONT_SMALL,
             "Set " + _ctrl.currentSet + ":  " +
             _ctrl.pointsA + " - " + _ctrl.pointsB,
@@ -65,7 +58,7 @@ class StatsView extends WatchUi.View {
         // Previous set scores
         for (var i = 0; i < _ctrl.setHistory.size(); i++) {
             var s = _ctrl.setHistory[i] as SetStats;
-            dc.setColor(s.winner == 1 ? COLOR_GREEN : COLOR_RED, COLOR_BG);
+            dc.setColor(s.winner == 1 ? AppColors.COLOR_GREEN : AppColors.COLOR_RED, AppColors.COLOR_BG);
             dc.drawText(cx, y, Graphics.FONT_XTINY,
                 "Set " + (i+1) + ": " + s.pointsTeamA +
                 "-" + s.pointsTeamB +
@@ -75,30 +68,30 @@ class StatsView extends WatchUi.View {
         }
 
         // Divider
-        dc.setColor(0x333333, COLOR_BG);
+        dc.setColor(AppColors.COLOR_DIVIDER, AppColors.COLOR_BG);
         dc.drawLine(20, y + 2, w - 20, y + 2);
         y += 12;
 
         // Match time + set time
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx - 10, y, Graphics.FONT_XTINY,
             WatchUi.loadResource(Rez.Strings.MatchTime) as String, Graphics.TEXT_JUSTIFY_RIGHT);
-        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx + 10, y, Graphics.FONT_XTINY,
             MatchController.formatMs(_ctrl.elapsedMatchMs()),
             Graphics.TEXT_JUSTIFY_LEFT);
         y += 16;
 
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx - 10, y, Graphics.FONT_XTINY,
             "SET:", Graphics.TEXT_JUSTIFY_RIGHT);
-        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx + 10, y, Graphics.FONT_XTINY,
             MatchController.formatMs(_ctrl.elapsedSetMs()),
             Graphics.TEXT_JUSTIFY_LEFT);
 
         // Footer
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx, h - 40, Graphics.FONT_XTINY,
             WatchUi.loadResource(Rez.Strings.BackToReturn) as String, Graphics.TEXT_JUSTIFY_CENTER);
     }

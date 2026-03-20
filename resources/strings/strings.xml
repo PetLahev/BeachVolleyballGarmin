@@ -3,7 +3,7 @@
     <string id="AppVersion">1.0.0</string>
     <string id="AppAuthor">Beach Milovice</string>
     <string id="PresetString">Preset settings</string>
-    <string id="StartMatch">Start Match</string>
+    <string id="StartMatch">START MATCH</string>
     <string id="TeamFirstServe">Team First serve</string>
     <string id="TeamA">Team A</string>
     <string id="TeamB">Team B</string>
@@ -83,8 +83,9 @@
     <string id="YellowColor">Yellow</string>
     <string id="WhiteColor">White</string>
     <string id="OrangeColor">Orange</string>
-    <string id="GreenColor">Orange</string>
+    <string id="GreenColor">Green</string>
     <string id="PinkColor">Pink</string>
+    <string id="PurpleColor">Purple</string>
     <string id="DefaultColor">Default</string>
     
     <string id="PresetBeach">Beach Standard</string>

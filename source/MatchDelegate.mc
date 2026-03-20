@@ -154,10 +154,6 @@ class InMatchMenuDelegate extends WatchUi.Menu2InputDelegate {
 
 class EndMatchConfirmView extends WatchUi.View {
 
-    private const COLOR_BG    = 0x000000;
-    private const COLOR_WHITE = 0xFFFFFF;
-    private const COLOR_GRAY  = 0x888888;
-
     private var _line1 as String;
     private var _line2 as String;
 
@@ -170,7 +166,7 @@ class EndMatchConfirmView extends WatchUi.View {
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
-        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.setColor(AppColors.COLOR_BG, AppColors.COLOR_BG);
         dc.clear();
 
         var w  = dc.getWidth();
@@ -183,13 +179,13 @@ class EndMatchConfirmView extends WatchUi.View {
         if (confirmIcon != null) {
             dc.drawBitmap(w - 60, 40, confirmIcon);
         }
-        dc.setColor(0x00CC00, COLOR_BG);
+        dc.setColor(AppColors.COLOR_CONFIRM, AppColors.COLOR_BG);
         dc.drawText(w - 70, 37, Graphics.FONT_TINY,
             WatchUi.loadResource(Rez.Strings.ConfirmString) as String,
             Graphics.TEXT_JUSTIFY_RIGHT);
 
         // ── Question text (center) ──────────────────────────────────
-        dc.setColor(COLOR_WHITE, COLOR_BG);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx, h / 2 - 30, Graphics.FONT_SMALL,
             _line1,
             Graphics.TEXT_JUSTIFY_CENTER);
@@ -203,7 +199,7 @@ class EndMatchConfirmView extends WatchUi.View {
         if (cancelIcon != null) {
             dc.drawBitmap(26, h - 70, cancelIcon);
         }
-        dc.setColor(0xFF3333, COLOR_BG);
+        dc.setColor(AppColors.COLOR_CANCEL, AppColors.COLOR_BG);
         dc.drawText(58, h - 72, Graphics.FONT_TINY,
             WatchUi.loadResource(Rez.Strings.CancelString) as String,
             Graphics.TEXT_JUSTIFY_LEFT);

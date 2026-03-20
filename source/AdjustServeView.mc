@@ -18,14 +18,8 @@ class AdjustServeView extends WatchUi.View {
     private var _team    as Number = 0;
     private var _playerA as Number = 0;
     private var _playerB as Number = 0;
-        
-    private const COLOR_AMBER  = 0xFFAA00;
-    private const COLOR_WHITE  = 0xFFFFFF;
-    private const COLOR_GRAY   = 0x888888;
-    private const COLOR_GREEN  = 0x00CC44;
-    private const COLOR_RED    = 0xFF3333;
-    private const COLOR_BG     = 0x000000;
-    private const LINE_W       = 4;
+
+    private const LINE_W = 4;
 
     function initialize(ctrl as MatchController) {
         View.initialize();
@@ -42,13 +36,13 @@ class AdjustServeView extends WatchUi.View {
             _playerB = ctrl.currentServerB;
             // Team A not serving — show opposite (what they'll actually serve next)
             _playerA = (ctrl.currentServerA == 1) ? 2 : 1;
-        }  
+        }
     }
 
     function onLayout(dc as Graphics.Dc) as Void { }
 
     function onUpdate(dc as Graphics.Dc) as Void {
-        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.setColor(AppColors.COLOR_BG, AppColors.COLOR_BG);
         dc.clear();
 
         var w  = dc.getWidth();
@@ -56,7 +50,7 @@ class AdjustServeView extends WatchUi.View {
         var cx = w / 2;
 
         // ── Title ──────────────────────────────────────────────────
-        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, 20, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.AdjustServeString) as String, Graphics.TEXT_JUSTIFY_CENTER);
         dc.drawLine(20, 42, w - 20, 42);
 
@@ -70,39 +64,39 @@ class AdjustServeView extends WatchUi.View {
         var values = _buildValues();
 
         // Amber vertical line
-        dc.setColor(COLOR_AMBER, COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.fillRectangle(lineX, labelY, LINE_W, 52);
 
         // ── Active item ────────────────────────────────────────────
         if (_selectedItem == SERVE_CONFIRM) {
             // Confirm button style
-            dc.setColor(COLOR_GREEN, COLOR_BG);
+            dc.setColor(AppColors.COLOR_GREEN, AppColors.COLOR_BG);
             dc.fillRectangle(lineX, labelY, LINE_W, 52);
-            dc.drawText(textX, labelY + 4, Graphics.FONT_MEDIUM,                
+            dc.drawText(textX, labelY + 4, Graphics.FONT_MEDIUM,
                 WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
-            dc.setColor(COLOR_AMBER, COLOR_BG);
+            dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
             dc.fillRectangle(lineX, labelY, LINE_W, 52);
-            dc.setColor(COLOR_WHITE, COLOR_BG);
+            dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
             dc.drawText(textX, labelY, Graphics.FONT_SMALL,
                 labels[_selectedItem], Graphics.TEXT_JUSTIFY_LEFT);
-            dc.setColor(COLOR_AMBER, COLOR_BG);
+            dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
             dc.drawText(textX, valueY, Graphics.FONT_LARGE,
                 values[_selectedItem], Graphics.TEXT_JUSTIFY_LEFT);
         }
 
         // ── Peek of next item ──────────────────────────────────────
         var nextIdx = (_selectedItem + 1) % SERVE_COUNT;
-        dc.setColor(0x333333, COLOR_BG);
+        dc.setColor(AppColors.COLOR_DIVIDER, AppColors.COLOR_BG);
         dc.drawLine(textX, 168, w - 20, 168);
-        dc.setColor(COLOR_GRAY, COLOR_BG);
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         if (nextIdx == SERVE_CONFIRM) {
             dc.drawText(textX, 172, Graphics.FONT_TINY,
                 WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
             dc.drawText(textX, 172, Graphics.FONT_XTINY,
                 labels[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
-            dc.setColor(0x555555, COLOR_BG);
+            dc.setColor(AppColors.COLOR_GRAY_DIM, AppColors.COLOR_BG);
             dc.drawText(textX, 190, Graphics.FONT_XTINY,
                 values[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
         }
@@ -119,7 +113,7 @@ class AdjustServeView extends WatchUi.View {
         ] as Array<String>;
     }
 
-    private function _buildValues() as Array<String> {        
+    private function _buildValues() as Array<String> {
         return [
             _team == 1 ? WatchUi.loadResource(Rez.Strings.TeamA) as String : WatchUi.loadResource(Rez.Strings.TeamB) as String,
             WatchUi.loadResource(Rez.Strings.PlayerString) as String + _playerA.toString(),
@@ -132,10 +126,10 @@ class AdjustServeView extends WatchUi.View {
         var startX = cx - (SERVE_COUNT * dotSpacing) / 2;
         for (var i = 0; i < SERVE_COUNT; i++) {
             if (i == _selectedItem) {
-                dc.setColor(COLOR_AMBER, COLOR_BG);
+                dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
                 dc.fillCircle(startX + i * dotSpacing, y, 3);
             } else {
-                dc.setColor(0x444444, COLOR_BG);
+                dc.setColor(AppColors.COLOR_DOT_IDLE, AppColors.COLOR_BG);
                 dc.fillCircle(startX + i * dotSpacing, y, 2);
             }
         }
@@ -170,12 +164,12 @@ class AdjustServeView extends WatchUi.View {
 class AdjustServeDelegate extends WatchUi.BehaviorDelegate {
 
     private var _view as AdjustServeView;
-    private var _ctrl as MatchController;   
+    private var _ctrl as MatchController;
 
     function initialize(view as AdjustServeView, ctrl as MatchController) {
         BehaviorDelegate.initialize();
         _view = view;
-        _ctrl = ctrl;    
+        _ctrl = ctrl;
     }
 
     // UP → previous item
