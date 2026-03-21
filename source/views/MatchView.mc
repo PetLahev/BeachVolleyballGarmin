@@ -36,16 +36,18 @@ class MatchView extends WatchUi.View {
         _drawRotatingTime(dc, cx, 30, w);
         _drawSetPips(dc, cx, 64, w);
         _drawServeArc(dc, w, h, cx, cy);
-        _drawScore(dc, cx, (h * 30) / 100, w, h);
+        if (_ctrl.pendingSideChange) {
+            _drawChangeSidesIcon(dc, cx, cy);
+        } else {
+            _drawScore(dc, cx, (h * 30) / 100, w, h);
+        }
         _drawHeartRate(dc, cx, h);
     }
 
     private function _drawSetLabel(dc as Graphics.Dc, cx as Number, y as Number) as Void {
-        var setLabel = (_ctrl.pendingSideChange && (_ctrl.tickCount % 2 == 0))
-            ? WatchUi.loadResource(Rez.Strings.ChangeSide) as String
-            : WatchUi.loadResource(Rez.Strings.SetCapital) as String
+        var setLabel = WatchUi.loadResource(Rez.Strings.SetCapital) as String
             + " " + _ctrl.currentSet + "/" + _ctrl.config.maxSets;
-        dc.setColor(_ctrl.pendingSideChange ? AppColors.COLOR_RED : AppColors.COLOR_AMBER, AppColors.COLOR_BG);
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, y, Graphics.FONT_TINY, setLabel, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
@@ -80,7 +82,7 @@ class MatchView extends WatchUi.View {
         for (var i = 0; i < setsNeeded; i++) {
             var px = cx - 30 - i * spacing;
             if (i < _ctrl.setsWonA) {
-                dc.setColor(AppColors.COLOR_GREEN, AppColors.COLOR_BG);
+                dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
                 dc.fillCircle(px, y, r);
             } else {
                 dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
@@ -92,7 +94,7 @@ class MatchView extends WatchUi.View {
         for (var i = 0; i < setsNeeded; i++) {
             var px = cx + 30 + i * spacing;
             if (i < _ctrl.setsWonB) {
-                dc.setColor(AppColors.COLOR_RED, AppColors.COLOR_BG);
+                dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
                 dc.fillCircle(px, y, r);
             } else {
                 dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
@@ -114,7 +116,7 @@ class MatchView extends WatchUi.View {
             // Set text foreground=white, background=team color
             dc.setColor(textColorA, _ctrl.teamColorA);
         } else {
-            dc.setColor(AppColors.COLOR_GREEN, AppColors.COLOR_BG);
+            dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         }
         // Draw an invisible spacer character to force wider text box
         // Use fixed-width approach — pad single digits with space
@@ -133,7 +135,7 @@ class MatchView extends WatchUi.View {
             // Use rectangle color as BOTH fg background so text bg fills rectangle
             dc.setColor(textColorB, _ctrl.teamColorB);
         } else {
-            dc.setColor(AppColors.COLOR_RED, AppColors.COLOR_BG);
+            dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         }
 
         // Draw an invisible spacer character to force wider text box
@@ -159,11 +161,26 @@ class MatchView extends WatchUi.View {
 
         // Player 1 = top of score, Player 2 = bottom of score
         var numY = (_ctrl.serveTeam == 1)
-            ? ((_ctrl.currentServerA == 1) ? y : y + 56)
-            : ((_ctrl.currentServerB == 1) ? y : y + 56);
+            ? ((_ctrl.currentServerA == 1) ? y-30 : y + 86)
+            : ((_ctrl.currentServerB == 1) ? y-30 : y + 86);
 
         dc.setColor(AppColors.COLOR_SERVE_IND, AppColors.COLOR_BG);
         dc.drawText(numX, numY, Graphics.FONT_LARGE, playerNum, justify);
+    }
+
+    // ── Change sides icon (replaces score for 1 second) ───────────────────
+    private function _drawChangeSidesIcon(dc as Graphics.Dc, cx as Number, cy as Number) as Void {
+        dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
+        dc.drawText(cx, cy - 60, Graphics.FONT_SMALL,
+            WatchUi.loadResource(Rez.Strings.ChangeSide) as String,
+            Graphics.TEXT_JUSTIFY_CENTER);
+
+        var icon = WatchUi.loadResource(Rez.Drawables.ChangeSidesIcon) as WatchUi.BitmapResource;
+        if (icon != null) {
+            var iw = icon.getWidth();
+            var ih = icon.getHeight();
+            dc.drawBitmap(cx - iw / 2, cy - ih / 2, icon);
+        }
     }
 
     // ── Serve indicator: glowing arc on serving side ───────────────────────
@@ -196,16 +213,7 @@ class MatchView extends WatchUi.View {
     function prevSummaryPage() as Void {
         _summaryPage = (_summaryPage - 1 + 2) % 2;
     }
-
-    function onTimerTick() as Void {
-        _timeToggleCount++;
-        // Every 10 seconds switch to set time for 2 seconds
-        // Timer ticks every 1s, so: show set time on counts 10 and 11, then back
-        var mod = _timeToggleCount % 12;
-        _showSetTime = (mod == 10 || mod == 11);
-        WatchUi.requestUpdate();
-    }
-
+   
     private function _drawSetEndBanner(dc as Graphics.Dc, w as Number,
                                         h as Number, cx as Number) as Void {
         // Same layout as match view

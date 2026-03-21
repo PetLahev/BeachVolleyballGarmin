@@ -106,7 +106,8 @@ class MatchController {
 
     function onTimerTick() as Void {
         tickCount++;
-        if (pendingSideChange && tickCount % 2 == 0) {
+        // Icon shows for 2 seconds (tickCount resets to 0 on new set)
+        if (pendingSideChange && tickCount >= 2) {
             pendingSideChange = false;
         }
         _fit.updateGraphFields();
