@@ -74,6 +74,7 @@ class MatchController {
         pointsB        = 0;
         sidesSwapped   = false;
         setHistory     = [];
+        _history       = []; 
         matchWinner    = 0;
         teamAHasServed = false;
         teamBHasServed = false;
@@ -227,6 +228,7 @@ class MatchController {
         if (!aWon && !bWon) { return; }
 
         setJustEnded       = true;
+        _vibrateFullOneSecond();
         setJustEndedWinner = aWon ? 1 : 2;
         matchWinner        = 0; // recalculated in confirmSetEnd
     }
@@ -281,8 +283,9 @@ class MatchController {
         currentServerB = config.firstServerB;
         teamAHasServed = (config.firstServeTeam == 1);
         teamBHasServed = (config.firstServeTeam == 2);
-        serveTeam      = config.firstServeTeam;
-
+        serveTeam      = config.firstServeTeam;        
+        _history = [];
+        
         if (config.changeSideEachSet) {
             _vibrateFullOneSecond();
             pendingSideChange = true;
