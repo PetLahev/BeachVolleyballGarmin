@@ -268,10 +268,11 @@ class MatchController {
 
     private function _startNewSet() as Void {
         currentSet++;
-        pointsA      = 0;
-        pointsB      = 0;
-        sidesSwapped = !sidesSwapped;
-        tickCount    = 0;
+        pointsA           = 0;
+        pointsB           = 0;
+        sidesSwapped      = !sidesSwapped;
+        tickCount         = 0;
+        pendingSideChange = false;
 
         currentSetStats           = new SetStats();
         currentSetStats.startTime = System.getTimer();

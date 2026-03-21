@@ -171,7 +171,7 @@ class MatchView extends WatchUi.View {
     // ── Change sides icon (replaces score for 1 second) ───────────────────
     private function _drawChangeSidesIcon(dc as Graphics.Dc, cx as Number, cy as Number) as Void {
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.drawText(cx, cy - 60, Graphics.FONT_SMALL,
+        dc.drawText(cx, cy - 40, Graphics.FONT_SMALL,
             WatchUi.loadResource(Rez.Strings.ChangeSide) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
 

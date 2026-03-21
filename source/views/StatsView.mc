@@ -41,6 +41,9 @@ class StatsView extends WatchUi.View {
                                      h as Number, cx as Number) as Void {
         var y = 14;
 
+        var setsCount = _ctrl.setHistory.size();
+        var fontForSets = setsCount <= 3 ? Graphics.FONT_TINY : Graphics.FONT_XTINY;
+
         // Title
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, y, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.LiveStats) as String, Graphics.TEXT_JUSTIFY_CENTER);
@@ -58,13 +61,13 @@ class StatsView extends WatchUi.View {
         // Previous set scores
         for (var i = 0; i < _ctrl.setHistory.size(); i++) {
             var s = _ctrl.setHistory[i] as SetStats;
-            dc.setColor(s.winner == 1 ? AppColors.COLOR_GREEN : AppColors.COLOR_RED, AppColors.COLOR_BG);
-            dc.drawText(cx, y, Graphics.FONT_XTINY,
+            dc.setColor(s.winner == 1 ? AppColors.COLOR_GRAY : AppColors.COLOR_GRAY, AppColors.COLOR_BG);
+            dc.drawText(cx, y, fontForSets,
                 "Set " + (i+1) + ": " + s.pointsTeamA +
                 "-" + s.pointsTeamB +
                 " (" + MatchController.formatMs(s.durationMs) + ")",
                 Graphics.TEXT_JUSTIFY_CENTER);
-            y += 20;
+            y += setsCount <= 3 ? 28 : 18;
         }
 
         // Divider
