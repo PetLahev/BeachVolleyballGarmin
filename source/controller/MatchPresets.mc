@@ -22,7 +22,7 @@ class MatchPresets {
                 config.mustWinByTwo            = true;
                 config.changeSideEvery         = 7;
                 config.changeSideEveryTiebreak = 5;
-                config.changeSideEachSet       = true;
+                config.changeSideEachSet       = false;
                 break;
             case PRESET_3_15:
                 config.maxSets                 = 5;
@@ -49,7 +49,7 @@ class MatchPresets {
                 config.mustWinByTwo            = true;
                 config.changeSideEvery         = 0;
                 config.changeSideEveryTiebreak = 0;
-                config.changeSideEachSet       = true;
+                config.changeSideEachSet       = false;
                 break;
             case PRESET_FREE:
                 config.maxSets                 = 1;
