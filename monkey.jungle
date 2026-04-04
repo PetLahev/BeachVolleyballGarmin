@@ -6,3 +6,6 @@ base.resourcePath = resources;resources-ces
 
 # Device-specific overrides (if needed)
 fenix7s.resourcePath = resources;resources/fenix7s
+vivoactive3.resourcePath = resources;resources-ces
+vivoactive3m.resourcePath = resources;resources-ces
+vivoactive3d.resourcePath = resources;resources-ces

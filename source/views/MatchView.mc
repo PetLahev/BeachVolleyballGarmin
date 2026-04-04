@@ -118,10 +118,7 @@ class MatchView extends WatchUi.View {
         } else {
             dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         }
-        // Draw an invisible spacer character to force wider text box
-        // Use fixed-width approach — pad single digits with space
-        var paddedA = (pA.length() == 1) ? " " + pA + " " : pA;
-        dc.drawText(cx - 52, y + 4, Graphics.FONT_NUMBER_HOT, paddedA, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx - 52, y + 4, Graphics.FONT_NUMBER_HOT, pA, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Divider
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
@@ -138,10 +135,7 @@ class MatchView extends WatchUi.View {
             dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         }
 
-        // Draw an invisible spacer character to force wider text box
-        // Use fixed-width approach — pad single digits with space
-        var paddedB = (pB.length() == 1) ? " " + pB + " " : pB;
-        dc.drawText(cx + 52, y + 4, Graphics.FONT_NUMBER_HOT, paddedB, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + 52, y + 4, Graphics.FONT_NUMBER_HOT, pB, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Team labels
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
