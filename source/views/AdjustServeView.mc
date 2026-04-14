@@ -51,27 +51,27 @@ class AdjustServeView extends WatchUi.View {
 
         // ── Title ──────────────────────────────────────────────────
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.drawText(cx, 20, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.AdjustServeString) as String, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawLine(20, 42, w - 20, 42);
+        dc.drawText(cx, AppLayout.ADJUST_TITLE_Y, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.AdjustServeString) as String, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawLine(20, AppLayout.ADJUST_LINE_Y, w - 20, AppLayout.ADJUST_LINE_Y);
 
         // ── Current item ───────────────────────────────────────────
         var lineX = 20;
         var textX = 32;
-        var labelY = 90;
-        var valueY = 118;
+        var labelY = AppLayout.ADJUST_LABEL_Y;
+        var valueY = AppLayout.ADJUST_VALUE_Y;
 
         var labels = _buildLabels();
         var values = _buildValues();
 
         // Amber vertical line
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.fillRectangle(lineX, labelY, LINE_W, 52);
+        dc.fillRectangle(lineX, labelY, LINE_W, AppLayout.ADJUST_INDICATOR_H);
 
         // ── Active item ────────────────────────────────────────────
         if (_selectedItem == SERVE_CONFIRM) {
             // Confirm button style
             dc.setColor(AppColors.COLOR_GREEN, AppColors.COLOR_BG);
-            dc.fillRectangle(lineX, labelY, LINE_W, 52);
+            dc.fillRectangle(lineX, labelY, LINE_W, AppLayout.ADJUST_INDICATOR_H);
             dc.drawText(textX, labelY + 4, Graphics.FONT_MEDIUM,
                 WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
@@ -88,16 +88,16 @@ class AdjustServeView extends WatchUi.View {
         // ── Peek of next item ──────────────────────────────────────
         var nextIdx = (_selectedItem + 1) % SERVE_COUNT;
         dc.setColor(AppColors.COLOR_DIVIDER, AppColors.COLOR_BG);
-        dc.drawLine(textX, 168, w - 20, 168);
+        dc.drawLine(textX, AppLayout.MENU_PEEK_LINE_Y, w - 20, AppLayout.MENU_PEEK_LINE_Y);
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         if (nextIdx == SERVE_CONFIRM) {
-            dc.drawText(textX, 172, Graphics.FONT_TINY,
+            dc.drawText(textX, AppLayout.MENU_PEEK_LABEL_Y, Graphics.FONT_TINY,
                 WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
-            dc.drawText(textX, 172, Graphics.FONT_XTINY,
+            dc.drawText(textX, AppLayout.MENU_PEEK_LABEL_Y, Graphics.FONT_XTINY,
                 labels[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
             dc.setColor(AppColors.COLOR_GRAY_DIM, AppColors.COLOR_BG);
-            dc.drawText(textX, 190, Graphics.FONT_XTINY,
+            dc.drawText(textX, AppLayout.MENU_PEEK_VALUE_Y, Graphics.FONT_XTINY,
                 values[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
         }
         // ── Scroll dots ────────────────────────────────────────────

@@ -1,11 +1,25 @@
 project.manifest = manifest.xml
 
 # Source files
-base.sourcePath = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui
+base.sourcePath = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout
 base.resourcePath = resources;resources-ces
 
-# Device-specific overrides (if needed)
-fenix7s.resourcePath = resources;resources/fenix7s
+# Medium screens: 390px (vivoactive5, epix2pro42mm, venu441mm)
+vivoactive5.sourcePath   = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-medium
+epix2pro42mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-medium
+venu441mm.sourcePath     = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-medium
+
+# Large screens: 416px+ (epix2, epix2pro47mm, epix2pro51mm, fr965, fenix8pro47mm, fenix8solar51mm, venu445mm)
+epix2.sourcePath         = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
+epix2pro47mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
+epix2pro51mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
+fr965.sourcePath         = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
+fenix8pro47mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
+fenix8solar51mm.sourcePath = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
+venu445mm.sourcePath     = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
+
+# Resource overrides
+fenix7s.resourcePath     = resources;resources/fenix7s
 vivoactive3.resourcePath = resources;resources-ces
 vivoactive3m.resourcePath = resources;resources-ces
 vivoactive3d.resourcePath = resources;resources-ces

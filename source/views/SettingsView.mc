@@ -63,24 +63,24 @@ class SettingsView extends WatchUi.View {
         var item = items[_selectedItem];
         var lineX = 20;
         var textX = 32;
-        var labelY = 86;   // hardcoded - works perfectly
-        var valueY = 114;  // label + ~28px gap
+        var labelY = AppLayout.SETTINGS_LABEL_Y;
+        var valueY = AppLayout.SETTINGS_VALUE_Y;
 
         // Amber vertical line
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.fillRectangle(lineX, labelY, LINE_W, 62);
+        dc.fillRectangle(lineX, labelY, LINE_W, AppLayout.SETTINGS_INDICATOR_H);
 
         // Label
         var labelColor = AppColors.COLOR_WHITE;
         if (_selectedItem == SETTING_START) {
             labelColor = AppColors.COLOR_GREEN;
             dc.setColor(labelColor, AppColors.COLOR_BG);
-            dc.drawText(textX, 100, Graphics.FONT_SMALL, item[0], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.drawText(textX, AppLayout.SETTINGS_ACTION_Y, Graphics.FONT_SMALL, item[0], Graphics.TEXT_JUSTIFY_LEFT);
         }
         else if (_selectedItem == SETTING_QUIT) {
              labelColor = AppColors.COLOR_RED;
              dc.setColor(labelColor, AppColors.COLOR_BG);
-             dc.drawText(textX, 100, Graphics.FONT_SMALL, item[0], Graphics.TEXT_JUSTIFY_LEFT);
+             dc.drawText(textX, AppLayout.SETTINGS_ACTION_Y, Graphics.FONT_SMALL, item[0], Graphics.TEXT_JUSTIFY_LEFT);
         }
         else {
             dc.setColor(labelColor, AppColors.COLOR_BG);
@@ -95,12 +95,12 @@ class SettingsView extends WatchUi.View {
         if (_selectedItem < SETTING_COUNT - 1) {
             var nextItem = items[_selectedItem + 1];
             dc.setColor(AppColors.COLOR_GRAY_LIGHT, AppColors.COLOR_BG);
-            dc.drawLine(textX, 168, w - 20, 168);
+            dc.drawLine(textX, AppLayout.MENU_PEEK_LINE_Y, w - 20, AppLayout.MENU_PEEK_LINE_Y);
             dc.setColor(AppColors.COLOR_GRAY_PEEK, AppColors.COLOR_BG);
-            dc.drawText(textX, 172, Graphics.FONT_TINY, nextItem[0], Graphics.TEXT_JUSTIFY_LEFT);
+            dc.drawText(textX, AppLayout.MENU_PEEK_LABEL_Y, Graphics.FONT_TINY, nextItem[0], Graphics.TEXT_JUSTIFY_LEFT);
             if (nextItem[1].length() > 0) {
                 dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-                dc.drawText(textX, 190, Graphics.FONT_XTINY, nextItem[1], Graphics.TEXT_JUSTIFY_LEFT);
+                dc.drawText(textX, AppLayout.MENU_PEEK_VALUE_Y, Graphics.FONT_XTINY, nextItem[1], Graphics.TEXT_JUSTIFY_LEFT);
             }
         }
 

@@ -39,47 +39,44 @@ class SummaryView extends WatchUi.View {
     // ── Page 1: Result + Sets + Time ──────────────────────────────
     private function _drawPage1(dc as Graphics.Dc, w as Number,
                                  h as Number, cx as Number) as Void {
-        
+
         // ── TOP: Match result (big sets score) ─────────────────────
         var setsCount = _ctrl.setHistory.size();
-        var fontForFinalScore = setsCount <= 3 ? Graphics.FONT_NUMBER_HOT : Graphics.FONT_NUMBER_MEDIUM;
-        var resultY = 10;
+        var few = setsCount <= 3;
+        var fontForFinalScore = few ? Graphics.FONT_NUMBER_HOT : Graphics.FONT_NUMBER_MEDIUM;
+        var resultY = AppLayout.SUMMARY_RESULT_Y;
+        var scoreOff = AppLayout.SUMMARY_SCORE_OFFSET;
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
-        dc.drawText(cx - 20, resultY, fontForFinalScore,
+        dc.drawText(cx - scoreOff, resultY, fontForFinalScore,
             _ctrl.setsWonA.toString(), Graphics.TEXT_JUSTIFY_RIGHT);
-        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
-        dc.drawText(cx, resultY + (setsCount <= 3 ? 25 : 17), Graphics.FONT_LARGE,
-            "-", Graphics.TEXT_JUSTIFY_CENTER);
-        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
-        dc.drawText(cx + 20, resultY, fontForFinalScore,
+        dc.drawText(cx, resultY + (few ? AppLayout.SUMMARY_DASH_Y_FEW : AppLayout.SUMMARY_DASH_Y_MANY),
+            Graphics.FONT_LARGE, "-", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + scoreOff, resultY, fontForFinalScore,
             _ctrl.setsWonB.toString(), Graphics.TEXT_JUSTIFY_LEFT);
 
         // ── MIDDLE: Set scores ──────────────────────────────────────
-        // Calculate vertical space available between score and time
-        // Score bottom ≈ y+85, time at bottom ≈ h-40, available ≈ 130px
-        // Each row = 130 / maxSets
-        var setsStartY = setsCount <= 3 ? 85 : 65;
-        var availableH = (h - 40) - setsStartY; // between score bottom and time
-        var rowH = setsCount > 0 ? availableH / setsCount : 20;
-        if (rowH > 24) { rowH = 24; }
-        if (rowH < 16) { rowH = 16; }
+        var setsStartY = few ? AppLayout.SUMMARY_SETS_FEW_Y : AppLayout.SUMMARY_SETS_MANY_Y;
+        var availableH = (h - AppLayout.SUMMARY_TIME_AREA_H) - setsStartY;
+        var rowH = setsCount > 0 ? availableH / setsCount : AppLayout.SUMMARY_ROW_H_MIN;
+        if (rowH > AppLayout.SUMMARY_ROW_H_MAX) { rowH = AppLayout.SUMMARY_ROW_H_MAX; }
+        if (rowH < AppLayout.SUMMARY_ROW_H_MIN) { rowH = AppLayout.SUMMARY_ROW_H_MIN; }
 
-        var fontForSets = setsCount <= 3 ? Graphics.FONT_TINY : Graphics.FONT_XTINY;       
+        var fontForSets = few ? Graphics.FONT_TINY : Graphics.FONT_XTINY;
+        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         for (var i = 0; i < setsCount; i++) {
             var s = _ctrl.setHistory[i] as SetStats;
-            var dur = MatchController.formatMs(s.durationMs);
-            dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);            
             dc.drawText(cx, setsStartY + i * rowH, fontForSets,
                 "Set " + (i+1) + ": " + s.pointsTeamA + "-" + s.pointsTeamB +
-                " (" + dur + ")",
+                " (" + MatchController.formatMs(s.durationMs) + ")",
                 Graphics.TEXT_JUSTIFY_CENTER);
         }
 
         // ── BOTTOM: Total match time ────────────────────────────────
+        var lx = AppLayout.SUMMARY_LINE_X;
         dc.setColor(AppColors.COLOR_DIVIDER, AppColors.COLOR_BG);
-        dc.drawLine(20, h - 60, w - 20, h - 60);
+        dc.drawLine(lx, h - AppLayout.SUMMARY_DIVIDER_FROM_BOT, w - lx, h - AppLayout.SUMMARY_DIVIDER_FROM_BOT);
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.drawText(cx, h - 54, Graphics.FONT_TINY,
+        dc.drawText(cx, h - AppLayout.SUMMARY_TIME_FROM_BOT, Graphics.FONT_TINY,
             WatchUi.loadResource(Rez.Strings.MatchTimeLabel) as String +
             ": " + MatchController.formatMs(_ctrl.elapsedMatchMs()),
             Graphics.TEXT_JUSTIFY_CENTER);

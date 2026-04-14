@@ -39,7 +39,9 @@ class StatsView extends WatchUi.View {
     // ── Page 1: Score + sets + times ──────────────────────────────
     private function _drawScorePage(dc as Graphics.Dc, w as Number,
                                      h as Number, cx as Number) as Void {
-        var y = 14;
+        var y = AppLayout.STATS_TITLE_Y;
+        var lx = AppLayout.STATS_LINE_X;
+        var toff = AppLayout.STATS_TIME_OFFSET;
 
         var setsCount = _ctrl.setHistory.size();
         var fontForSets = setsCount <= 3 ? Graphics.FONT_TINY : Graphics.FONT_XTINY;
@@ -47,8 +49,8 @@ class StatsView extends WatchUi.View {
         // Title
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, y, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.LiveStats) as String, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawLine(20, y + 20, w - 20, y + 20);
-        y += 26;
+        dc.drawLine(lx, y + AppLayout.STATS_TITLE_LINE_PAD, w - lx, y + AppLayout.STATS_TITLE_LINE_PAD);
+        y += AppLayout.STATS_TITLE_STEP;
 
         // Current set score
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
@@ -56,46 +58,48 @@ class StatsView extends WatchUi.View {
             "Set " + _ctrl.currentSet + ":  " +
             _ctrl.pointsA + " - " + _ctrl.pointsB,
             Graphics.TEXT_JUSTIFY_CENTER);
-        y += 28;
+        y += AppLayout.STATS_SCORE_STEP;
 
         // Previous set scores
-        for (var i = 0; i < _ctrl.setHistory.size(); i++) {
+        var rowFew  = AppLayout.STATS_SET_ROW_FEW;
+        var rowMany = AppLayout.STATS_SET_ROW_MANY;
+        for (var i = 0; i < setsCount; i++) {
             var s = _ctrl.setHistory[i] as SetStats;
-            dc.setColor(s.winner == 1 ? AppColors.COLOR_GRAY : AppColors.COLOR_GRAY, AppColors.COLOR_BG);
+            dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
             dc.drawText(cx, y, fontForSets,
                 "Set " + (i+1) + ": " + s.pointsTeamA +
                 "-" + s.pointsTeamB +
                 " (" + MatchController.formatMs(s.durationMs) + ")",
                 Graphics.TEXT_JUSTIFY_CENTER);
-            y += setsCount <= 3 ? 28 : 18;
+            y += setsCount <= 3 ? rowFew : rowMany;
         }
 
         // Divider
         dc.setColor(AppColors.COLOR_DIVIDER, AppColors.COLOR_BG);
-        dc.drawLine(20, y + 2, w - 20, y + 2);
-        y += 12;
+        dc.drawLine(lx, y + AppLayout.STATS_DIVIDER_PAD, w - lx, y + AppLayout.STATS_DIVIDER_PAD);
+        y += AppLayout.STATS_DIVIDER_STEP;
 
         // Match time + set time
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx - 10, y, Graphics.FONT_XTINY,
+        dc.drawText(cx - toff, y, Graphics.FONT_XTINY,
             WatchUi.loadResource(Rez.Strings.MatchTime) as String, Graphics.TEXT_JUSTIFY_RIGHT);
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
-        dc.drawText(cx + 10, y, Graphics.FONT_XTINY,
+        dc.drawText(cx + toff, y, Graphics.FONT_XTINY,
             MatchController.formatMs(_ctrl.elapsedMatchMs()),
             Graphics.TEXT_JUSTIFY_LEFT);
-        y += 16;
+        y += AppLayout.STATS_TIME_STEP;
 
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx - 10, y, Graphics.FONT_XTINY,
+        dc.drawText(cx - toff, y, Graphics.FONT_XTINY,
             "SET:", Graphics.TEXT_JUSTIFY_RIGHT);
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
-        dc.drawText(cx + 10, y, Graphics.FONT_XTINY,
+        dc.drawText(cx + toff, y, Graphics.FONT_XTINY,
             MatchController.formatMs(_ctrl.elapsedSetMs()),
             Graphics.TEXT_JUSTIFY_LEFT);
 
         // Footer
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx, h - 40, Graphics.FONT_XTINY,
+        dc.drawText(cx, h - AppLayout.STATS_FOOTER_FROM_BOT, Graphics.FONT_XTINY,
             WatchUi.loadResource(Rez.Strings.BackToReturn) as String, Graphics.TEXT_JUSTIFY_CENTER);
     }
 

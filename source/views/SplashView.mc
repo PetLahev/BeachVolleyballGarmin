@@ -45,31 +45,30 @@ class SplashView extends WatchUi.View {
         // ── Logo image ─────────────────────────────────────────────
         var logo = WatchUi.loadResource(Rez.Drawables.SplashLogo) as WatchUi.BitmapResource;
         if (logo != null) {
-            // Center the image — assuming 80x80px logo
-            dc.drawBitmap(cx-25, cy - 85, logo);
+            dc.drawBitmap(cx + AppLayout.SPLASH_LOGO_CX, cy + AppLayout.SPLASH_LOGO_CY, logo);
         }
 
         // ── App name ───────────────────────────────────────────────
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.drawText(cx, cy - 30, Graphics.FONT_MEDIUM,
+        dc.drawText(cx, cy + AppLayout.SPLASH_NAME_CY, Graphics.FONT_MEDIUM,
             WatchUi.loadResource(Rez.Strings.AppName) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Tagline ────────────────────────────────────────────────
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
-        dc.drawText(cx, cy + 9, Graphics.FONT_TINY,
+        dc.drawText(cx, cy + AppLayout.SPLASH_TAGLINE_CY, Graphics.FONT_TINY,
             "Beach Volleyball Tracker",
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Version ────────────────────────────────────────────────
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx, cy + 46, Graphics.FONT_XTINY,
+        dc.drawText(cx, cy + AppLayout.SPLASH_VERSION_CY, Graphics.FONT_XTINY,
             "v" + (WatchUi.loadResource(Rez.Strings.AppVersion) as String),
             Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Author ─────────────────────────────────────────────────
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx, h - 45, Graphics.FONT_XTINY,
+        dc.drawText(cx, h - AppLayout.SPLASH_AUTHOR_FROM_BOT, Graphics.FONT_XTINY,
             WatchUi.loadResource(Rez.Strings.AppAuthor) as String,
             Graphics.TEXT_JUSTIFY_CENTER);
     }

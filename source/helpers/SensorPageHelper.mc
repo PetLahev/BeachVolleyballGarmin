@@ -58,22 +58,22 @@ class SensorPageHelper {
         // Icon
         var icon = WatchUi.loadResource(iconRes) as WatchUi.BitmapResource;
         if (icon != null) {
-            dc.drawBitmap(cx - 8, cy - 80, icon);
+            dc.drawBitmap(cx + AppLayout.SENSOR_ICON_CX, cy + AppLayout.SENSOR_ICON_CY, icon);
         }
 
         // Label above
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx, cy - 58, Graphics.FONT_TINY,
+        dc.drawText(cx, cy + AppLayout.SENSOR_LABEL_CY, Graphics.FONT_TINY,
             label, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Big number centered
         dc.setColor(color, AppColors.COLOR_BG);
-        dc.drawText(cx, cy - 30, Graphics.FONT_NUMBER_HOT,
+        dc.drawText(cx, cy + AppLayout.SENSOR_VALUE_CY, Graphics.FONT_NUMBER_HOT,
             value, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Unit below
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx, cy + 52, Graphics.FONT_SMALL,
+        dc.drawText(cx, cy + AppLayout.SENSOR_UNIT_CY, Graphics.FONT_SMALL,
             unit, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
