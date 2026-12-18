@@ -40,26 +40,72 @@ The SDK's Monkey Graph tool shows how the charts will look in Garmin Connect:
 
 ## 1. Beta release (check that the fields are populated)
 
-1. Bump `version` in `manifest.xml` if this version was uploaded before (the portal rejects a
-   version it has already seen).
-2. `powershell -ExecutionPolicy Bypass -File tools\build.ps1 beta`
-   - The beta build uses its own app ID (`$BetaAppId` in `tools/build.ps1`), so it never
-     collides with the future store app. Keep that ID unchanged for all beta uploads.
-3. Open the Connect IQ developer portal (<https://apps.garmin.com/developer/>), sign in with
-   your Garmin account and upload `bin\release\BeachVolleyball-<version>-beta.iq`.
-   **Tick "Beta App"** and fill in the required listing fields.
-4. Delete the sideloaded `BeachVolleyball*.prg` from your watch (`GARMIN\Apps` over USB), so you
-   don't end up with two apps of the same name.
-5. Install the beta on the watch: it shows up among your uploaded apps in the Connect IQ Store,
-   but only when you are signed in with the same Garmin account.
-6. Play a short match. On the summary press START (save), then sync the watch.
-7. Check the activity in **Garmin Connect on the web** first (the phone app shows fewer
-   Connect IQ fields):
-   - Charts: *Team A score*, *Team B score*, *Team A lead*
-   - Laps: one lap per set with *Team A* / *Team B* points
-   - Summary: *Team A result* / *Team B result*, for example `2 (21, 18, 15)`
+A beta is a real store upload that only your Garmin account can see and install. It's the only
+way to check the Garmin Connect fields before the public release.
 
-For an updated beta, bump the version, build `beta` again and upload it to the same beta app.
+### Prepare (once)
+
+- **Garmin account:** the same account your watch is paired with in Garmin Connect. The beta
+  only shows up for the account that uploaded it.
+- **Screenshots:** the upload form asks for at least one. Take them in the simulator (F5 in
+  VS Code), with the simulator's own screenshot option or the Windows Snipping Tool
+  (Win+Shift+S). Useful ones: the match screen, the set-end banner, the stats page.
+- **Short description**, e.g. *"Score keeper for beach volleyball: points with the side buttons,
+  serve and side-change tracking, set history, Garmin Connect charts."*
+
+### Build
+
+1. Check `version` in `manifest.xml`. The first beta can use the current version (1.1.0).
+   **Every later upload needs a higher version**, because the portal rejects one it has
+   already seen.
+2. In the VS Code terminal:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File tools\build.ps1 beta
+   ```
+   The result is `bin\release\BeachVolleyball-<version>-beta.iq` (about 1 MB; it contains the
+   app for every supported watch). The beta build uses its own app ID (`$BetaAppId` in
+   `tools/build.ps1`), so it never collides with the future store app. Keep that ID
+   unchanged for all beta uploads.
+
+### Upload
+
+3. Open the Garmin developer site (<https://apps.garmin.com/developer/>), sign in and choose
+   **Submit an App** (the upload form).
+4. Select the `.iq` file. The portal validates it first; if it complains about the version,
+   bump it (step 1) and build again.
+5. **Tick the "Beta App" checkbox.** This is what keeps it private. Without it the upload
+   goes to Garmin's review and later becomes public.
+6. Fill in the form: app name, description, category (sports / fitness), screenshots. For a
+   beta these are only seen by you, so short is fine. Submit.
+
+### Install on your watch
+
+7. Delete any copied-in `BeachVolleyball*.prg` from the watch first (USB → `GARMIN\Apps`), so
+   you don't have two apps with the same name.
+8. Find the beta under your uploaded apps on the developer site and open its store page while
+   signed in. Install it from there to your watch. It's delivered at the next sync, via the
+   Garmin Connect phone app or Garmin Express.
+   - You can also look in the Connect IQ Store on your phone, signed in with the same account.
+     The beta is not listed for anyone else.
+
+### Test
+
+9. Play a short match, for example with the "1 set 21 pts" preset. On the summary press
+   **START** (save).
+10. Sync the watch, then open the activity in **Garmin Connect on the web** first (the phone
+    app shows fewer Connect IQ fields):
+    - Charts: *Team A score*, *Team B score*, *Team A lead*
+    - Laps: one lap per set with *Team A* / *Team B* points
+    - Summary: *Team A result* / *Team B result*, for example `2 (21, 18, 15)`
+11. If the charts are there but labels are missing (or the other way round), check
+    `resources/fit/fitcontributions.xml` against the field IDs in `FitRecorder.mc`.
+
+### Updating the beta
+
+Bump the version in all three places: `version` in `manifest.xml`, and `AppVersion` in
+`resources/strings/strings.xml` and `resources-ces/strings/strings.xml` (shown on the splash
+screen). Then build `beta` again and upload it to the **same beta app** (update, don't create a new one).
+The watch gets the new version at the next sync.
 
 ## 2. Testing with friends (sideload)
 

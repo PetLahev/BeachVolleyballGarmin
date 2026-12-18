@@ -5,7 +5,5 @@
     <bitmap id="CaloriesIcon" filename="calories_icon.png"/>
     <bitmap id="DistanceIcon" filename="distance_icon.png"/>
     <bitmap id="ChangeSidesIcon" filename="changeSide_icon.png"/>    
-    <bitmap id="LauncherIcon" filename="launcher_icon.svg" dithering="none" />
-    <!-- <bitmap id="SplashLogo" filename="splash_logo.png"/> -->
     <bitmap id="SplashLogo" filename="ball.png"/>
 </drawables>
