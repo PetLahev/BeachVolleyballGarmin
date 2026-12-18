@@ -7,7 +7,8 @@ srcCommon = source/app;source/controller;source/views;source/delegates;source/he
 # Small MIP screens (default): 240–280px
 # (fenix7s, fenix7, fenix7x, fenix8solar51mm, vivoactive3*)
 base.sourcePath = $(srcCommon);source/layout
-base.resourcePath = resources;resources-ces
+base.resourcePath = resources
+base.lang.ces = resources-ces
 
 # Medium AMOLED screens: 390px (vivoactive5, epix2pro42mm, venu441mm)
 vivoactive5.sourcePath   = $(srcCommon);source/layout-medium
