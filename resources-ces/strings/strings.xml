@@ -1,6 +1,6 @@
 <resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
     <string id="AppName">BeachVolleyball</string>
-    <string id="AppVersion">1.0.0</string>
+    <string id="AppVersion">1.1.0</string>
     <string id="AppAuthor">Beach Milovice</string>
     <string id="PresetString">Přednastavené typy</string>
     <string id="StartMatch">ZAČÍT ZÁPAS</string>
