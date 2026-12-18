@@ -1,0 +1,34 @@
+<resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <!--
+        Tells Garmin Connect how to display the developer fields created in
+        FitRecorder.mc (ids must match the FIT_ID_* constants there).
+        Garmin Connect reads this metadata from the app package uploaded to
+        the Connect IQ Store, so it only takes effect for store-installed
+        builds (a private beta upload is enough). Sideloaded builds never
+        show these fields in Garmin Connect.
+    -->
+    <fitContributions>
+        <!-- Charts (record messages, written every second) -->
+        <fitField id="0" displayInChart="true" sortOrder="0" precision="0"
+                  chartTitle="@Strings.FitChartScoreA" dataLabel="@Strings.FitScoreA"
+                  unitLabel="@Strings.FitUnitPoints" fillColor="#3399FF" />
+        <fitField id="1" displayInChart="true" sortOrder="1" precision="0"
+                  chartTitle="@Strings.FitChartScoreB" dataLabel="@Strings.FitScoreB"
+                  unitLabel="@Strings.FitUnitPoints" fillColor="#FF3333" />
+        <fitField id="6" displayInChart="true" sortOrder="2" precision="0"
+                  chartTitle="@Strings.FitChartLead" dataLabel="@Strings.FitLead"
+                  unitLabel="@Strings.FitUnitPoints" fillColor="#FFAA00" />
+
+        <!-- Laps (one lap per set) -->
+        <fitField id="2" displayInActivityLaps="true" sortOrder="3" precision="0"
+                  dataLabel="@Strings.FitScoreA" unitLabel="@Strings.FitUnitPoints" />
+        <fitField id="3" displayInActivityLaps="true" sortOrder="4" precision="0"
+                  dataLabel="@Strings.FitScoreB" unitLabel="@Strings.FitUnitPoints" />
+
+        <!-- Activity summary: "sets won (set scores)" -->
+        <fitField id="4" displayInActivitySummary="true" sortOrder="5"
+                  dataLabel="@Strings.FitResultA" unitLabel="@Strings.FitUnitSets" />
+        <fitField id="5" displayInActivitySummary="true" sortOrder="6"
+                  dataLabel="@Strings.FitResultB" unitLabel="@Strings.FitUnitSets" />
+    </fitContributions>
+</resources>

@@ -29,8 +29,7 @@
     <string id="TeamAWinsMatch">TÝM A vyhrál</string>
     <string id="TeamBWinsMatch">TÝM B vyhrál</string>
     <string id="SavedToGarmin">Uloženo do Garmin Connect</string>
-    <string id="MatchTime">M:</string>
-    <string id="SetTime">S:</string>
+    <string id="SetTime">Čas setu:</string>
     <string id="SetLabel">SET</string>
     <string id="ContinueHint">UP nebo DOWN pro pokračování</string>
     <string id="SetOver">KONEC SETU</string>
@@ -39,9 +38,9 @@
     <string id="LiveStats">STATISTIKY</string>
     <string id="MatchTimeLabel">Čas zápasu</string>
     <string id="SetTimeLabel">Čas setu</string>
-    <string id="DistanceLabel">Distance</string>
-    <string id="CaloriesLabel">Kalorie</string>
-    <string id="HeartRateLabel">Srdeční tep</string>
+    <string id="DistanceLabel">VZDÁLENOST</string>
+    <string id="CaloriesLabel">KALORIE</string>
+    <string id="HeartRateLabel">TEP</string>
     <string id="BackToReturn">Zpět</string>
     <string id="MatchTime">Čas zápasu:</string>
     <string id="GpsTracking">GPS povoleno</string>
@@ -85,13 +84,28 @@
     <string id="OrangeColor">Oranžová</string>
     <string id="GreenColor">Zelená</string>
     <string id="PinkColor">Růžová</string>
+    <string id="PurpleColor">Fialová</string>
     <string id="DefaultColor">Výchozí</string>
 
     <string id="PresetBeach">Beach Standard</string>
     <string id="PresetFree">Volná hra</string>
     <string id="PresetCustom">Vlastní</string>
     <string id="Preset3To15">5 setů 15bodů</string>
-    <string id="Preset2To15_11">3 setz 15/11b</string>
+    <string id="Preset2To15_11">3 sety 15/11b</string>
     <string id="Preset1To21">1 set 21 bodů</string>
+
+    <string id="SetEndHint">START ok  BACK zpět</string>
+
+    <!-- Popisky v Garmin Connect (resources/fit/fitcontributions.xml) -->
+    <string id="FitChartScoreA">Skóre týmu A</string>
+    <string id="FitChartScoreB">Skóre týmu B</string>
+    <string id="FitChartLead">Vedení týmu A</string>
+    <string id="FitScoreA">Tým A</string>
+    <string id="FitScoreB">Tým B</string>
+    <string id="FitLead">Vedení týmu A</string>
+    <string id="FitResultA">Výsledek týmu A</string>
+    <string id="FitResultB">Výsledek týmu B</string>
+    <string id="FitUnitPoints">b.</string>
+    <string id="FitUnitSets">sety</string>
 
 </resources>

@@ -29,8 +29,7 @@
     <string id="TeamAWinsMatch">TEAM A WON</string>
     <string id="TeamBWinsMatch">TEAM B WON</string>
     <string id="SavedToGarmin">Saved to Garmin Connect</string>
-    <string id="MatchTime">M:</string>
-    <string id="SetTime">S:</string>
+    <string id="SetTime">Set time:</string>
     <string id="SetLabel">SET</string>
     <string id="ContinueHint">UP or DOWN to continue</string>
     <string id="SetOver">SET OVER</string>
@@ -39,9 +38,9 @@
     <string id="LiveStats">LIVE STATS</string>
     <string id="MatchTimeLabel">Match Time</string>
     <string id="SetTimeLabel">Set Time</string>
-    <string id="DistanceLabel">Distance</string>
-    <string id="CaloriesLabel">Calories</string>
-    <string id="HeartRateLabel">Heart Rate</string>
+    <string id="DistanceLabel">DISTANCE</string>
+    <string id="CaloriesLabel">CALORIES</string>
+    <string id="HeartRateLabel">HEART RATE</string>
     <string id="BackToReturn">BACK to return</string>
     <string id="MatchTime">Match time:</string>
     <string id="GpsTracking">GPS Tracking</string>
@@ -94,5 +93,19 @@
     <string id="Preset3To15">5 sets 15pts</string>
     <string id="Preset2To15_11">3 sets 15/11pts</string>
     <string id="Preset1To21">1 set 21pts</string>
+
+    <string id="SetEndHint">START ok  BACK undo</string>
+
+    <!-- Garmin Connect labels (resources/fit/fitcontributions.xml) -->
+    <string id="FitChartScoreA">Team A score</string>
+    <string id="FitChartScoreB">Team B score</string>
+    <string id="FitChartLead">Team A lead</string>
+    <string id="FitScoreA">Team A</string>
+    <string id="FitScoreB">Team B</string>
+    <string id="FitLead">Team A lead</string>
+    <string id="FitResultA">Team A result</string>
+    <string id="FitResultB">Team B result</string>
+    <string id="FitUnitPoints">pts</string>
+    <string id="FitUnitSets">sets</string>
 
 </strings>

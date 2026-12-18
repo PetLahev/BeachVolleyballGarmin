@@ -76,12 +76,10 @@ class SplashView extends WatchUi.View {
 
 class SplashDelegate extends WatchUi.BehaviorDelegate {
 
-    private var _view as SplashView;
     private var _ctrl as MatchController;
 
-    function initialize(view as SplashView, ctrl as MatchController) {
+    function initialize(ctrl as MatchController) {
         BehaviorDelegate.initialize();
-        _view = view;
         _ctrl = ctrl;
     }
 

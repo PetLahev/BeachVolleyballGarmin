@@ -6,14 +6,23 @@ import Toybox.Lang;
 class StatsView extends WatchUi.View {
 
     private var _ctrl  as MatchController;
-    private var _sensorHelper as SensorPageHelper = new SensorPageHelper();
+    private var _sensorHelper as SensorPageHelper;
     private var _page  as Number = 0;
+
+    // Loaded once: the view is redrawn every second
+    private var _strMatchTime as String;
+    private var _strSetTime   as String;
+    private var _strBack      as String;
 
     private const TOTAL_PAGES = 4;
 
     function initialize(ctrl as MatchController) {
         View.initialize();
         _ctrl = ctrl;
+        _sensorHelper = new SensorPageHelper();
+        _strMatchTime = WatchUi.loadResource(Rez.Strings.MatchTime) as String;
+        _strSetTime   = WatchUi.loadResource(Rez.Strings.SetTime) as String;
+        _strBack      = WatchUi.loadResource(Rez.Strings.BackToReturn) as String;
     }
 
     function onLayout(dc as Graphics.Dc) as Void { }
@@ -36,21 +45,24 @@ class StatsView extends WatchUi.View {
         _sensorHelper.drawPageDots(dc, cx, h - 10, _page, TOTAL_PAGES);
     }
 
-    // ── Page 1: Score + sets + times ──────────────────────────────
+    // ── Page 1: Clock + score + sets + times ──────────────────────
     private function _drawScorePage(dc as Graphics.Dc, w as Number,
                                      h as Number, cx as Number) as Void {
-        var y = AppLayout.STATS_TITLE_Y;
         var lx = AppLayout.STATS_LINE_X;
         var toff = AppLayout.STATS_TIME_OFFSET;
 
         var setsCount = _ctrl.setHistory.size();
         var fontForSets = setsCount <= 3 ? Graphics.FONT_TINY : Graphics.FONT_XTINY;
 
-        // Title
+        // Time of day first: it's what you most often need between rallies.
+        // Sits in the old "LIVE STATS" title slot, a little higher and larger.
+        var clockY = AppLayout.STATS_TITLE_Y - 4;
+        var lineY  = clockY + dc.getFontHeight(Graphics.FONT_TINY);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
+        dc.drawText(cx, clockY, Graphics.FONT_TINY, MatchController.formatClock(false), Graphics.TEXT_JUSTIFY_CENTER);
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.drawText(cx, y, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.LiveStats) as String, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.drawLine(lx, y + AppLayout.STATS_TITLE_LINE_PAD, w - lx, y + AppLayout.STATS_TITLE_LINE_PAD);
-        y += AppLayout.STATS_TITLE_STEP;
+        dc.drawLine(lx, lineY, w - lx, lineY);
+        var y = lineY + (AppLayout.STATS_TITLE_STEP - AppLayout.STATS_TITLE_LINE_PAD);
 
         // Current set score
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
@@ -65,7 +77,7 @@ class StatsView extends WatchUi.View {
         var rowMany = AppLayout.STATS_SET_ROW_MANY;
         for (var i = 0; i < setsCount; i++) {
             var s = _ctrl.setHistory[i] as SetStats;
-            dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
+            dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
             dc.drawText(cx, y, fontForSets,
                 "Set " + (i+1) + ": " + s.pointsTeamA +
                 "-" + s.pointsTeamB +
@@ -81,8 +93,7 @@ class StatsView extends WatchUi.View {
 
         // Match time + set time
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx - toff, y, Graphics.FONT_XTINY,
-            WatchUi.loadResource(Rez.Strings.MatchTime) as String, Graphics.TEXT_JUSTIFY_RIGHT);
+        dc.drawText(cx - toff, y, Graphics.FONT_XTINY, _strMatchTime, Graphics.TEXT_JUSTIFY_RIGHT);
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx + toff, y, Graphics.FONT_XTINY,
             MatchController.formatMs(_ctrl.elapsedMatchMs()),
@@ -90,8 +101,7 @@ class StatsView extends WatchUi.View {
         y += AppLayout.STATS_TIME_STEP;
 
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx - toff, y, Graphics.FONT_XTINY,
-            "SET:", Graphics.TEXT_JUSTIFY_RIGHT);
+        dc.drawText(cx - toff, y, Graphics.FONT_XTINY, _strSetTime, Graphics.TEXT_JUSTIFY_RIGHT);
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx + toff, y, Graphics.FONT_XTINY,
             MatchController.formatMs(_ctrl.elapsedSetMs()),
@@ -99,8 +109,7 @@ class StatsView extends WatchUi.View {
 
         // Footer
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-        dc.drawText(cx, h - AppLayout.STATS_FOOTER_FROM_BOT, Graphics.FONT_XTINY,
-            WatchUi.loadResource(Rez.Strings.BackToReturn) as String, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, h - AppLayout.STATS_FOOTER_FROM_BOT, Graphics.FONT_XTINY, _strBack, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     function nextPage() as Void {
@@ -117,12 +126,10 @@ class StatsView extends WatchUi.View {
 class StatsDelegate extends WatchUi.BehaviorDelegate {
 
     private var _view as StatsView;
-    private var _ctrl as MatchController;
 
-    function initialize(view as StatsView, ctrl as MatchController) {
+    function initialize(view as StatsView) {
         BehaviorDelegate.initialize();
         _view = view;
-        _ctrl = ctrl;
     }
 
     function onNextPage() as Boolean {

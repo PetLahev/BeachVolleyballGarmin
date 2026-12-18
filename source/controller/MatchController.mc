@@ -44,6 +44,7 @@ class MatchController {
 
     // ── Timers and notifications ────────────────────────────────────────────
     var matchStartTimeMs  as Number = 0;
+    var matchEndTimeMs    as Number = 0; // 0 while the match is running
     var currentSetStartMs as Number = 0;
     var pendingSideChange as Boolean = false;
     var matchWinner       as Number  = 0; // 0=none,1=A,2=B
@@ -67,6 +68,11 @@ class MatchController {
     function startMatch() as Void {
         matchStarted   = true;
         matchFinished  = false;
+        setJustEnded       = false;
+        setJustEndedWinner = 0;
+        pendingSideChange  = false;
+        tickCount          = 0;
+        matchEndTimeMs     = 0;
         setsWonA       = 0;
         setsWonB       = 0;
         currentSet     = 1;
@@ -115,16 +121,42 @@ class MatchController {
         WatchUi.requestUpdate();
     }
 
+    // The match is over, but the activity is only paused, not saved yet:
+    // the summary screen lets the user undo the winning point (reopenMatch)
+    // or confirm the result (saveSession).
     function endMatch(winner as Number) as Void {
-        matchFinished = true;
-        matchWinner   = winner;
+        matchFinished  = true;
+        matchWinner    = winner;
+        matchEndTimeMs = System.getTimer();
         _updateTimer.stop();
-        _fit.stopAndSave();
+        _fit.pause();
         WatchUi.requestUpdate();
     }
 
+    // Undo a confirmed match end: back to the "set won" banner with the
+    // winning point still on the board, so one more BACK removes the point.
+    function reopenMatch() as Void {
+        if (!matchFinished || !_fit.isOpen() || setHistory.size() == 0) { return; }
+
+        var last = setHistory[setHistory.size() - 1] as SetStats;
+        setHistory = setHistory.slice(0, setHistory.size() - 1);
+        if (last.winner == 1) { setsWonA--; } else { setsWonB--; }
+
+        currentSetStats    = last;
+        currentSetStartMs  = last.startTime;
+        matchFinished      = false;
+        matchWinner        = 0;
+        matchEndTimeMs     = 0;
+        setJustEnded       = true;
+        setJustEndedWinner = last.winner;
+
+        _fit.resume();
+        _updateTimer.start(method(:onTimerTick), 1000, true);
+        WatchUi.requestUpdate();
+    }
+
+    // Writes the FIT summary and saves the activity. Safe to call more than once.
     function saveSession() as Void {
-        // Manual save on app exit (match may not be finished)
         stopSensors();
         _fit.save();
     }
@@ -134,6 +166,7 @@ class MatchController {
         _fit.discard();
         matchStarted  = false;
         matchFinished = false;
+        setJustEnded  = false;
     }
 
     function stopSensors() as Void {
@@ -179,11 +212,20 @@ class MatchController {
         WatchUi.requestUpdate();
     }
 
-    function undoLastPoint() as Void {
-        if (!matchStarted || matchFinished) { return; }
-        if (_history.size() == 0) { return; }
+    function canUndo() as Boolean {
+        return matchStarted && !matchFinished && _history.size() > 0;
+    }
 
-        var prev = _history[_history.size() - 1];
+    // True when no point has been played yet in this match
+    function isMatchUntouched() as Boolean {
+        return matchStarted && !matchFinished && currentSet == 1
+            && pointsA == 0 && pointsB == 0 && setHistory.size() == 0;
+    }
+
+    function undoLastPoint() as Void {
+        if (!canUndo()) { return; }
+
+        var prev = _history[_history.size() - 1] as Dictionary;
         _history = _history.slice(0, _history.size() - 1);
 
         pointsA        = prev[:pointsA];
@@ -233,18 +275,37 @@ class MatchController {
         matchWinner        = 0; // recalculated in confirmSetEnd
     }
 
+    // Sets a team needs to win the match
+    function setsNeededToWin() as Number {
+        return (config.maxSets / 2) + 1;
+    }
+
+    // True while the set-end banner is shown for the set that decides the match
+    function setEndDecidesMatch() as Boolean {
+        if (!setJustEnded) { return false; }
+        var won = (setJustEndedWinner == 1) ? setsWonA : setsWonB;
+        return won + 1 >= setsNeededToWin();
+    }
+
+    // BACK on the set-end banner: the winning point was a mistake
+    function cancelSetEnd() as Void {
+        if (!setJustEnded) { return; }
+        setJustEnded       = false;
+        setJustEndedWinner = 0;
+        undoLastPoint();
+    }
+
     function confirmSetEnd() as Void {
         if (!setJustEnded) { return; }
+        var endsMatch = setEndDecidesMatch();
         setJustEnded = false;
 
-        _recordSetEnd(setJustEndedWinner);
+        _recordSetEnd(setJustEndedWinner, endsMatch);
         if (setJustEndedWinner == 1) { setsWonA++; } else { setsWonB++; }
 
-        var setsNeeded = (config.maxSets / 2) + 1;
         _vibrateFullOneSecond();
-        if (setsWonA >= setsNeeded || setsWonB >= setsNeeded) {
-            matchWinner = (setsWonA >= setsNeeded) ? 1 : 2;
-            endMatch(matchWinner);
+        if (endsMatch) {
+            endMatch(setJustEndedWinner);
         } else {
             _startNewSet();
         }
@@ -256,14 +317,14 @@ class MatchController {
         return myPts >= target && (myPts - oppPts) >= 2;
     }
 
-    private function _recordSetEnd(winner as Number) as Void {
+    private function _recordSetEnd(winner as Number, isLastSet as Boolean) as Void {
         var now = System.getTimer();
         currentSetStats.pointsTeamA = pointsA;
         currentSetStats.pointsTeamB = pointsB;
         currentSetStats.durationMs  = now - currentSetStats.startTime;
         currentSetStats.winner      = winner;
         setHistory.add(currentSetStats);
-        _fit.recordSetEnd();
+        _fit.recordSetEnd(isLastSet);
     }
 
     private function _startNewSet() as Void {
@@ -360,19 +421,42 @@ class MatchController {
     // TIMERS
     // ══════════════════════════════════════════════════════════════════════
 
+    // Clock frozen at the moment the match ended
+    private function _clockMs() as Number {
+        return (matchEndTimeMs != 0) ? matchEndTimeMs : System.getTimer();
+    }
+
     function elapsedMatchMs() as Number {
         if (!matchStarted) { return 0; }
-        return System.getTimer() - matchStartTimeMs;
+        return _clockMs() - matchStartTimeMs;
     }
 
     function elapsedSetMs() as Number {
         if (!matchStarted) { return 0; }
-        return System.getTimer() - currentSetStartMs;
+        return _clockMs() - currentSetStartMs;
     }
 
     // ══════════════════════════════════════════════════════════════════════
     // HELPERS
     // ══════════════════════════════════════════════════════════════════════
+
+    // Time of day, following the watch's 12/24-hour setting:
+    // "14:05" / "2:05" (withSeconds: "14:05:09" / "2:05:09")
+    static function formatClock(withSeconds as Boolean) as String {
+        var ct = System.getClockTime();
+        var hour = ct.hour;
+        var hourStr;
+        if (System.getDeviceSettings().is24Hour) {
+            hourStr = hour.format("%02d");
+        } else {
+            hour = hour % 12;
+            if (hour == 0) { hour = 12; }
+            hourStr = hour.format("%d");
+        }
+        var s = hourStr + ":" + ct.min.format("%02d");
+        if (withSeconds) { s += ":" + ct.sec.format("%02d"); }
+        return s;
+    }
 
     // Format milliseconds → "H:MM:SS" or "MM:SS"
     static function formatMs(ms as Number) as String {

@@ -8,13 +8,32 @@ import Toybox.System;
 class MatchView extends WatchUi.View {
 
     private var _ctrl as MatchController;
-    private var _showSetTime as Boolean = false;
-    private var _timeToggleCount as Number = 0;
-    private var _summaryPage as Number = 0; // 0 = sets/time, 1 = sensors/winner
+
+    // Loaded once: onUpdate runs every second during a match
+    private var _heartIcon      as WatchUi.BitmapResource;
+    private var _changeSideIcon as WatchUi.BitmapResource;
+    private var _strSet         as String;
+    private var _strTeamA       as String;
+    private var _strTeamB       as String;
+    private var _strChangeSide  as String;
+    private var _strSetEndHint  as String;
+    private var _strWinsSet     as Array<String>; // [team A, team B]
+    private var _strWinsMatch   as Array<String>; // [team A, team B]
 
     function initialize(ctrl as MatchController) {
         View.initialize();
         _ctrl = ctrl;
+        _heartIcon      = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
+        _changeSideIcon = WatchUi.loadResource(Rez.Drawables.ChangeSidesIcon) as WatchUi.BitmapResource;
+        _strSet         = WatchUi.loadResource(Rez.Strings.SetCapital) as String;
+        _strTeamA       = WatchUi.loadResource(Rez.Strings.TeamA) as String;
+        _strTeamB       = WatchUi.loadResource(Rez.Strings.TeamB) as String;
+        _strChangeSide  = WatchUi.loadResource(Rez.Strings.ChangeSide) as String;
+        _strSetEndHint  = WatchUi.loadResource(Rez.Strings.SetEndHint) as String;
+        _strWinsSet     = [WatchUi.loadResource(Rez.Strings.TeamAWins) as String,
+                           WatchUi.loadResource(Rez.Strings.TeamBWins) as String];
+        _strWinsMatch   = [WatchUi.loadResource(Rez.Strings.TeamAWinsMatch) as String,
+                           WatchUi.loadResource(Rez.Strings.TeamBWinsMatch) as String];
     }
 
     function onLayout(dc as Graphics.Dc) as Void { }
@@ -45,8 +64,7 @@ class MatchView extends WatchUi.View {
     }
 
     private function _drawSetLabel(dc as Graphics.Dc, cx as Number) as Void {
-        var setLabel = WatchUi.loadResource(Rez.Strings.SetCapital) as String
-            + " " + _ctrl.currentSet + "/" + _ctrl.config.maxSets;
+        var setLabel = _strSet + " " + _ctrl.currentSet + "/" + _ctrl.config.maxSets;
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, AppLayout.MATCH_SET_LABEL_Y, Graphics.FONT_TINY, setLabel, Graphics.TEXT_JUSTIFY_CENTER);
     }
@@ -57,8 +75,7 @@ class MatchView extends WatchUi.View {
         var timeStr = "";
 
         if (phase == 0) {
-            var ct = System.getClockTime();
-            timeStr = ct.hour.format("%02d") + ":" + ct.min.format("%02d") + ":" + ct.sec.format("%02d");
+            timeStr = MatchController.formatClock(true);
         } else if (phase == 1) {
             timeStr = MatchController.formatMs(_ctrl.elapsedSetMs());
         } else {
@@ -70,30 +87,21 @@ class MatchView extends WatchUi.View {
 
     // ── Set pip dots (●/○) ─────────────────────────────────────────────────
     private function _drawSetPips(dc as Graphics.Dc, cx as Number, w as Number) as Void {
-        var setsNeeded = (_ctrl.config.maxSets / 2) + 1;
-
-        // Team A pips (left of center)
+        var setsNeeded = _ctrl.setsNeededToWin();
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
+        dc.setPenWidth(2);
         for (var i = 0; i < setsNeeded; i++) {
-            var px = cx - 30 - i * AppLayout.MATCH_PIPS_SPACING;
-            if (i < _ctrl.setsWonA) {
-                dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-                dc.fillCircle(px, AppLayout.MATCH_PIPS_Y, AppLayout.MATCH_PIPS_R);
-            } else {
-                dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-                dc.drawCircle(px, AppLayout.MATCH_PIPS_Y, AppLayout.MATCH_PIPS_R);
-            }
+            _drawPip(dc, cx - 30 - i * AppLayout.MATCH_PIPS_SPACING, i < _ctrl.setsWonA); // Team A, left
+            _drawPip(dc, cx + 30 + i * AppLayout.MATCH_PIPS_SPACING, i < _ctrl.setsWonB); // Team B, right
         }
+        dc.setPenWidth(1);
+    }
 
-        // Team B pips (right of center)
-        for (var i = 0; i < setsNeeded; i++) {
-            var px = cx + 30 + i * AppLayout.MATCH_PIPS_SPACING;
-            if (i < _ctrl.setsWonB) {
-                dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-                dc.fillCircle(px, AppLayout.MATCH_PIPS_Y, AppLayout.MATCH_PIPS_R);
-            } else {
-                dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
-                dc.drawCircle(px, AppLayout.MATCH_PIPS_Y, AppLayout.MATCH_PIPS_R);
-            }
+    private function _drawPip(dc as Graphics.Dc, x as Number, won as Boolean) as Void {
+        if (won) {
+            dc.fillCircle(x, AppLayout.MATCH_PIPS_Y, AppLayout.MATCH_PIPS_R);
+        } else {
+            dc.drawCircle(x, AppLayout.MATCH_PIPS_Y, AppLayout.MATCH_PIPS_R);
         }
     }
 
@@ -107,8 +115,7 @@ class MatchView extends WatchUi.View {
             dc.setColor(_ctrl.teamColorA, AppColors.COLOR_BG);
             dc.fillRoundedRectangle(cx + AppLayout.MATCH_SCORE_BOX_L_X, y + AppLayout.MATCH_SCORE_BOX_Y_PAD,
                 AppLayout.MATCH_SCORE_BOX_W, AppLayout.MATCH_SCORE_BOX_H, AppLayout.MATCH_SCORE_BOX_RADIUS);
-            var textColorA = (_ctrl.teamColorA == AppColors.COLOR_WHITE || _ctrl.teamColorA == AppColors.COLOR_SERVE_IND) ? AppColors.COLOR_BG : AppColors.COLOR_WHITE;
-            dc.setColor(textColorA, _ctrl.teamColorA);
+            dc.setColor(AppColors.textColorOn(_ctrl.teamColorA), _ctrl.teamColorA);
         } else {
             dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         }
@@ -116,7 +123,7 @@ class MatchView extends WatchUi.View {
             Graphics.FONT_NUMBER_HOT, pA, Graphics.TEXT_JUSTIFY_CENTER);
 
         // Divider
-        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx, y + AppLayout.MATCH_SCORE_COLON_Y_PAD, Graphics.FONT_LARGE, ":", Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Team B ─────────────────────────────────────────────────────
@@ -124,8 +131,7 @@ class MatchView extends WatchUi.View {
             dc.setColor(_ctrl.teamColorB, AppColors.COLOR_BG);
             dc.fillRoundedRectangle(cx + AppLayout.MATCH_SCORE_BOX_R_X, y + AppLayout.MATCH_SCORE_BOX_Y_PAD,
                 AppLayout.MATCH_SCORE_BOX_W, AppLayout.MATCH_SCORE_BOX_H, AppLayout.MATCH_SCORE_BOX_RADIUS);
-            var textColorB = (_ctrl.teamColorB == AppColors.COLOR_WHITE || _ctrl.teamColorB == AppColors.COLOR_SERVE_IND) ? AppColors.COLOR_BG : AppColors.COLOR_WHITE;
-            dc.setColor(textColorB, _ctrl.teamColorB);
+            dc.setColor(AppColors.textColorOn(_ctrl.teamColorB), _ctrl.teamColorB);
         } else {
             dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         }
@@ -135,9 +141,9 @@ class MatchView extends WatchUi.View {
         // Team labels
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         dc.drawText(cx + AppLayout.MATCH_SCORE_LABEL_L_X, y + AppLayout.MATCH_SCORE_LABEL_Y_PAD,
-            Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamA) as String, Graphics.TEXT_JUSTIFY_CENTER);
+            Graphics.FONT_XTINY, _strTeamA, Graphics.TEXT_JUSTIFY_CENTER);
         dc.drawText(cx + AppLayout.MATCH_SCORE_LABEL_R_X, y + AppLayout.MATCH_SCORE_LABEL_Y_PAD,
-            Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.TeamB) as String, Graphics.TEXT_JUSTIFY_CENTER);
+            Graphics.FONT_XTINY, _strTeamB, Graphics.TEXT_JUSTIFY_CENTER);
 
         // ── Serving player number at score corners ─────────────────
         var playerNum = (_ctrl.serveTeam == 1)
@@ -161,15 +167,8 @@ class MatchView extends WatchUi.View {
     private function _drawChangeSidesIcon(dc as Graphics.Dc, cx as Number, cy as Number) as Void {
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, cy + AppLayout.MATCH_CHANGE_SIDE_CY, Graphics.FONT_SMALL,
-            WatchUi.loadResource(Rez.Strings.ChangeSide) as String,
-            Graphics.TEXT_JUSTIFY_CENTER);
-
-        var icon = WatchUi.loadResource(Rez.Drawables.ChangeSidesIcon) as WatchUi.BitmapResource;
-        if (icon != null) {
-            var iw = icon.getWidth();
-            var ih = icon.getHeight();
-            dc.drawBitmap(cx - iw / 2, cy - ih / 2, icon);
-        }
+            _strChangeSide, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawBitmap(cx - _changeSideIcon.getWidth() / 2, cy - _changeSideIcon.getHeight() / 2, _changeSideIcon);
     }
 
     // ── Serve indicator: glowing arc on serving side ───────────────────────
@@ -191,18 +190,7 @@ class MatchView extends WatchUi.View {
         dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         dc.drawText(cx + AppLayout.MATCH_HR_TEXT_X, h - AppLayout.MATCH_HR_Y_FROM_BOT,
             Graphics.FONT_TINY, hrStr, Graphics.TEXT_JUSTIFY_CENTER);
-        var heartImg = WatchUi.loadResource(Rez.Drawables.HeartIcon) as WatchUi.BitmapResource;
-        if (heartImg != null) {
-            dc.drawBitmap(cx + AppLayout.MATCH_HR_ICON_X, h - AppLayout.MATCH_HR_ICON_Y_FROM_BOT, heartImg);
-        }
-    }
-
-    function nextSummaryPage() as Void {
-        _summaryPage = (_summaryPage + 1) % 2;
-    }
-
-    function prevSummaryPage() as Void {
-        _summaryPage = (_summaryPage - 1 + 2) % 2;
+        dc.drawBitmap(cx + AppLayout.MATCH_HR_ICON_X, h - AppLayout.MATCH_HR_ICON_Y_FROM_BOT, _heartIcon);
     }
 
     private function _drawSetEndBanner(dc as Graphics.Dc, w as Number,
@@ -211,12 +199,15 @@ class MatchView extends WatchUi.View {
         _drawSetPips(dc, cx, w);
         _drawScore(dc, cx, (h * 30) / 100, w, h);
 
-        var winnerStr = (_ctrl.setJustEndedWinner == 1)
-            ? WatchUi.loadResource(Rez.Strings.TeamAWins) as String
-            : WatchUi.loadResource(Rez.Strings.TeamBWins) as String;
+        var winnerIdx = (_ctrl.setJustEndedWinner == 1) ? 0 : 1;
+        var winnerStr = _ctrl.setEndDecidesMatch() ? _strWinsMatch[winnerIdx] : _strWinsSet[winnerIdx];
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, h - AppLayout.MATCH_BANNER_Y_FROM_BOT, Graphics.FONT_TINY, winnerStr, Graphics.TEXT_JUSTIFY_CENTER);
-        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
+
+        // Button hint in the (unused) clock row, where the round screen is wide:
+        // START confirms, BACK undoes the winning point
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
+        dc.drawText(cx, AppLayout.MATCH_TIME_Y, Graphics.FONT_XTINY, _strSetEndHint, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
 }
