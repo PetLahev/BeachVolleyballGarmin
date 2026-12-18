@@ -69,8 +69,8 @@ way to check the Garmin Connect fields before the public release.
 
 ### Upload
 
-3. Open the Garmin developer site (<https://apps.garmin.com/developer/>), sign in and choose
-   **Submit an App** (the upload form).
+3. Open the upload form at <https://apps.garmin.com/en-US/developer/upload> (the target of the
+   "Submit an App" button on <https://developer.garmin.com/connect-iq/submit-an-app>) and sign in.
 4. Select the `.iq` file. The portal validates it first; if it complains about the version,
    bump it (step 1) and build again.
 5. **Tick the "Beta App" checkbox.** This is what keeps it private. Without it the upload
@@ -82,11 +82,16 @@ way to check the Garmin Connect fields before the public release.
 
 7. Delete any copied-in `BeachVolleyball*.prg` from the watch first (USB → `GARMIN\Apps`), so
    you don't have two apps with the same name.
-8. Find the beta under your uploaded apps on the developer site and open its store page while
-   signed in. Install it from there to your watch. It's delivered at the next sync, via the
-   Garmin Connect phone app or Garmin Express.
-   - You can also look in the Connect IQ Store on your phone, signed in with the same account.
-     The beta is not listed for anyone else.
+8. Open your developer dashboard (<https://apps-developer.garmin.com>, or the older
+   <https://apps.garmin.com/en-US/developer/dashboard>) and open the beta app. A beta is **not
+   listed** in the Connect IQ Store, not even for you, so install it from its page:
+   - Use the dashboard's **download** button and pick your watch. The app arrives at the next
+     sync through the Connect IQ / Garmin Connect phone app.
+   - Or open the beta app's page link **on your phone**, signed in with the same Garmin account
+     in the Connect IQ app, and install it there. A beta may stay marked as "pending"; that's
+     normal.
+   - If neither works: copy the app ID from the end of the dashboard URL and open
+     `https://apps.garmin.com/en-US/apps/<app-id>` on the phone.
 
 ### Test
 
