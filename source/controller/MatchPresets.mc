@@ -78,4 +78,30 @@ class MatchPresets {
     static function presetCount() as Number {
         return 6; // ADJUST when changed!
     }
+
+    // Which preset the current rules correspond to; PRESET_CUSTOM when the
+    // user changed a rule so that no preset matches any more.
+    static function detectPreset(config as MatchConfig) as Number {
+        var probe = new MatchConfig();
+        for (var p = PRESET_CUSTOM + 1; p < presetCount(); p++) {
+            applyPreset(p, probe);
+            if (probe.maxSets                 == config.maxSets &&
+                probe.pointsToWin             == config.pointsToWin &&
+                probe.lastSetPoints           == config.lastSetPoints &&
+                probe.mustWinByTwo            == config.mustWinByTwo &&
+                probe.changeSideEvery         == config.changeSideEvery &&
+                probe.changeSideEveryTiebreak == config.changeSideEveryTiebreak &&
+                probe.changeSideEachSet       == config.changeSideEachSet) {
+                return p;
+            }
+        }
+        return PRESET_CUSTOM;
+    }
+
+    // Next preset when cycling with START. "Custom" is skipped: choosing it
+    // changes nothing, it only appears when the rules were edited by hand.
+    static function nextPreset(current as Number) as Number {
+        var next = current + 1;
+        return (next >= presetCount()) ? PRESET_CUSTOM + 1 : next;
+    }
 }

@@ -13,17 +13,35 @@ enum ServeItem {
 
 class AdjustServeView extends WatchUi.View {
 
-    private var _ctrl as MatchController;
     private var _selectedItem as Number = 0;
     private var _team    as Number = 0;
     private var _playerA as Number = 0;
     private var _playerB as Number = 0;
 
+    // Loaded once: during a match this view is redrawn every second
+    private var _labels     as Array<String>;
+    private var _strTitle   as String;
+    private var _strConfirm as String;
+    private var _strTeamA   as String;
+    private var _strTeamB   as String;
+    private var _strPlayer  as String;
+
     private const LINE_W = 4;
 
     function initialize(ctrl as MatchController) {
         View.initialize();
-        _ctrl    = ctrl;
+        _strTitle   = WatchUi.loadResource(Rez.Strings.AdjustServeString) as String;
+        _strConfirm = WatchUi.loadResource(Rez.Strings.ConfirmString) as String;
+        _strTeamA   = WatchUi.loadResource(Rez.Strings.TeamA) as String;
+        _strTeamB   = WatchUi.loadResource(Rez.Strings.TeamB) as String;
+        _strPlayer  = WatchUi.loadResource(Rez.Strings.PlayerString) as String;
+        var server  = WatchUi.loadResource(Rez.Strings.ServerString) as String;
+        _labels = [
+            WatchUi.loadResource(Rez.Strings.ServerTeam) as String,
+            _strTeamA + " " + server,
+            _strTeamB + " " + server,
+            _strConfirm
+        ];
         _team = ctrl.serveTeam;
         // Snapshot current state when screen opens
         if (ctrl.serveTeam == 1) {
@@ -51,7 +69,7 @@ class AdjustServeView extends WatchUi.View {
 
         // ── Title ──────────────────────────────────────────────────
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
-        dc.drawText(cx, AppLayout.ADJUST_TITLE_Y, Graphics.FONT_XTINY, WatchUi.loadResource(Rez.Strings.AdjustServeString) as String, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx, AppLayout.ADJUST_TITLE_Y, Graphics.FONT_XTINY, _strTitle, Graphics.TEXT_JUSTIFY_CENTER);
         dc.drawLine(20, AppLayout.ADJUST_LINE_Y, w - 20, AppLayout.ADJUST_LINE_Y);
 
         // ── Current item ───────────────────────────────────────────
@@ -60,7 +78,7 @@ class AdjustServeView extends WatchUi.View {
         var labelY = AppLayout.ADJUST_LABEL_Y;
         var valueY = AppLayout.ADJUST_VALUE_Y;
 
-        var labels = _buildLabels();
+        var labels = _labels;
         var values = _buildValues();
 
         // Amber vertical line
@@ -73,7 +91,7 @@ class AdjustServeView extends WatchUi.View {
             dc.setColor(AppColors.COLOR_GREEN, AppColors.COLOR_BG);
             dc.fillRectangle(lineX, labelY, LINE_W, AppLayout.ADJUST_INDICATOR_H);
             dc.drawText(textX, labelY + 4, Graphics.FONT_MEDIUM,
-                WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
+                _strConfirm, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
             dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
             dc.fillRectangle(lineX, labelY, LINE_W, 52);
@@ -92,7 +110,7 @@ class AdjustServeView extends WatchUi.View {
         dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
         if (nextIdx == SERVE_CONFIRM) {
             dc.drawText(textX, AppLayout.MENU_PEEK_LABEL_Y, Graphics.FONT_TINY,
-                WatchUi.loadResource(Rez.Strings.ConfirmString) as String, Graphics.TEXT_JUSTIFY_LEFT);
+                _strConfirm, Graphics.TEXT_JUSTIFY_LEFT);
         } else {
             dc.drawText(textX, AppLayout.MENU_PEEK_LABEL_Y, Graphics.FONT_XTINY,
                 labels[nextIdx], Graphics.TEXT_JUSTIFY_LEFT);
@@ -104,21 +122,12 @@ class AdjustServeView extends WatchUi.View {
         _drawScrollDots(dc, cx, h - 8);
     }
 
-    private function _buildLabels() as Array<String> {
-        return [
-            WatchUi.loadResource(Rez.Strings.ServerTeam) as String,
-            WatchUi.loadResource(Rez.Strings.TeamA) as String +" " + WatchUi.loadResource(Rez.Strings.ServerString) as String,
-            WatchUi.loadResource(Rez.Strings.TeamB) as String +" " + WatchUi.loadResource(Rez.Strings.ServerString) as String,
-            WatchUi.loadResource(Rez.Strings.ConfirmString) as String
-        ] as Array<String>;
-    }
-
     private function _buildValues() as Array<String> {
         return [
-            _team == 1 ? WatchUi.loadResource(Rez.Strings.TeamA) as String : WatchUi.loadResource(Rez.Strings.TeamB) as String,
-            WatchUi.loadResource(Rez.Strings.PlayerString) as String + _playerA.toString(),
-            WatchUi.loadResource(Rez.Strings.PlayerString) as String + _playerB.toString()
-        ] as Array<String>;
+            _team == 1 ? _strTeamA : _strTeamB,
+            _strPlayer + _playerA.toString(),
+            _strPlayer + _playerB.toString()
+        ];
     }
 
     private function _drawScrollDots(dc as Graphics.Dc, cx as Number, y as Number) as Void {

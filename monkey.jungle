@@ -1,25 +1,26 @@
 project.manifest = manifest.xml
 
-# Source files
-base.sourcePath = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout
+# Shared source folders; each device adds exactly one AppLayout folder.
+# source/tests only contains (:test) code, which is stripped from release builds.
+srcCommon = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/tests
+
+# Small MIP screens (default): 240–280px
+# (fenix7s, fenix7, fenix7x, fenix8solar51mm, vivoactive3*)
+base.sourcePath = $(srcCommon);source/layout
 base.resourcePath = resources;resources-ces
 
-# Medium screens: 390px (vivoactive5, epix2pro42mm, venu441mm)
-vivoactive5.sourcePath   = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-medium
-epix2pro42mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-medium
-venu441mm.sourcePath     = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-medium
+# Medium AMOLED screens: 390px (vivoactive5, epix2pro42mm, venu441mm)
+vivoactive5.sourcePath   = $(srcCommon);source/layout-medium
+epix2pro42mm.sourcePath  = $(srcCommon);source/layout-medium
+venu441mm.sourcePath     = $(srcCommon);source/layout-medium
 
-# Large screens: 416px+ (epix2, epix2pro47mm, epix2pro51mm, fr965, fenix8pro47mm, fenix8solar51mm, venu445mm)
-epix2.sourcePath         = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
-epix2pro47mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
-epix2pro51mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
-fr965.sourcePath         = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
-fenix8pro47mm.sourcePath  = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
-fenix8solar51mm.sourcePath = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
-venu445mm.sourcePath     = source/app;source/controller;source/views;source/delegates;source/helpers;source/ui;source/layout-large
-
-# Resource overrides
-fenix7s.resourcePath     = resources;resources/fenix7s
-vivoactive3.resourcePath = resources;resources-ces
-vivoactive3m.resourcePath = resources;resources-ces
-vivoactive3d.resourcePath = resources;resources-ces
+# Large AMOLED screens: 416–454px
+# (epix2, epix2pro47mm, fenix843mm = 416; epix2pro51mm, fr965, fenix847mm, fenix8pro47mm, venu445mm = 454)
+epix2.sourcePath           = $(srcCommon);source/layout-large
+epix2pro47mm.sourcePath    = $(srcCommon);source/layout-large
+epix2pro51mm.sourcePath    = $(srcCommon);source/layout-large
+fr965.sourcePath           = $(srcCommon);source/layout-large
+fenix843mm.sourcePath      = $(srcCommon);source/layout-large
+fenix847mm.sourcePath      = $(srcCommon);source/layout-large
+fenix8pro47mm.sourcePath   = $(srcCommon);source/layout-large
+venu445mm.sourcePath       = $(srcCommon);source/layout-large

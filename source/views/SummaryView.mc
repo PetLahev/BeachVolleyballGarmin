@@ -6,13 +6,16 @@ import Toybox.Lang;
 class SummaryView extends WatchUi.View {
 
     private var _ctrl as MatchController;
-    private var _sensorHelper as SensorPageHelper = new SensorPageHelper();
+    private var _sensorHelper as SensorPageHelper;
     private var _page as Number = 0;
+    private var _strMatchTime as String;
     private const TOTAL_PAGES = 4;
 
     function initialize(ctrl as MatchController) {
         View.initialize();
         _ctrl = ctrl;
+        _sensorHelper = new SensorPageHelper();
+        _strMatchTime = WatchUi.loadResource(Rez.Strings.MatchTimeLabel) as String;
     }
 
     function onLayout(dc as Graphics.Dc) as Void { }
@@ -62,7 +65,7 @@ class SummaryView extends WatchUi.View {
         if (rowH < AppLayout.SUMMARY_ROW_H_MIN) { rowH = AppLayout.SUMMARY_ROW_H_MIN; }
 
         var fontForSets = few ? Graphics.FONT_TINY : Graphics.FONT_XTINY;
-        dc.setColor(AppColors.COLOR_GRAY, AppColors.COLOR_BG);
+        dc.setColor(AppColors.COLOR_WHITE, AppColors.COLOR_BG);
         for (var i = 0; i < setsCount; i++) {
             var s = _ctrl.setHistory[i] as SetStats;
             dc.drawText(cx, setsStartY + i * rowH, fontForSets,
@@ -77,7 +80,7 @@ class SummaryView extends WatchUi.View {
         dc.drawLine(lx, h - AppLayout.SUMMARY_DIVIDER_FROM_BOT, w - lx, h - AppLayout.SUMMARY_DIVIDER_FROM_BOT);
         dc.setColor(AppColors.COLOR_AMBER, AppColors.COLOR_BG);
         dc.drawText(cx, h - AppLayout.SUMMARY_TIME_FROM_BOT, Graphics.FONT_TINY,
-            WatchUi.loadResource(Rez.Strings.MatchTimeLabel) as String +
+            _strMatchTime +
             ": " + MatchController.formatMs(_ctrl.elapsedMatchMs()),
             Graphics.TEXT_JUSTIFY_CENTER);
     }
@@ -119,19 +122,20 @@ class SummaryDelegate extends WatchUi.BehaviorDelegate {
         return true;
     }
 
+    // START → save the activity and return to the settings screen
+    // (view stack: SettingsView → MatchView → SummaryView)
     function onSelect() as Boolean {
-        _goToSettings();
+        _ctrl.saveSession();
+        WatchUi.popView(WatchUi.SLIDE_IMMEDIATE); // SummaryView
+        WatchUi.popView(WatchUi.SLIDE_DOWN);      // MatchView → SettingsView
         return true;
     }
 
+    // BACK → the match end was a mistake: back to the set-end banner,
+    // where BACK once more removes the winning point.
     function onBack() as Boolean {
-        _goToSettings();
+        _ctrl.reopenMatch();
+        WatchUi.popView(WatchUi.SLIDE_DOWN);
         return true;
-    }
-
-    private function _goToSettings() as Void {
-        var settingsView     = new SettingsView(_ctrl);
-        var settingsDelegate = new SettingsDelegate(settingsView, _ctrl);
-        WatchUi.switchToView(settingsView, settingsDelegate, WatchUi.SLIDE_DOWN);
     }
 }
