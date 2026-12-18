@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
-    <iq:application entry="BeachVolleyballApp" id="a3d9a2b1-c4e5-4f6a-8b9c-0d1e2f3a4b5c" launcherIcon="@Drawables.SplashLogo" minSdkVersion="3.0.0" name="@Strings.AppName" type="watch-app" version="1.1.0">
+    <iq:application entry="BeachVolleyballApp" id="a3d9a2b1-c4e5-4f6a-8b9c-0d1e2f3a4b5c" launcherIcon="@Drawables.SplashLogo" minSdkVersion="3.0.0" name="@Strings.AppName" type="watch-app" version="1.1.1">
         <iq:products>
             <iq:product id="epix2"/>
             <iq:product id="epix2pro42mm"/>
